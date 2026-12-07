@@ -1774,6 +1774,30 @@ namespace TC2.Base.Components
 											break;
 										}
 
+										if (args.count > 0)
+										{
+											var ent_character = context.h_character.GetEntity(ref region);
+											if (ent_character.IsAlive())
+											{
+												var ev = new Character.BuildEvent
+												{
+													//ent_target = default,
+													
+													h_recipe = build.recipe,
+													h_block = args.block,
+
+													amount = args.count,
+
+													// TODO: add simplified crafting options for wrenches?
+													//selected_options = build.selected_options,
+													
+													pos_a = pos_a,
+													pos_b = pos_b
+												};
+												ent_character.TriggerEvent(ref ev);
+											}
+										}
+
 										//var ent_character = player.GetControlledCharacter().entity;
 										//if (ent_character.IsValid())
 										//{
