@@ -235,6 +235,44 @@ namespace TC2.Base.Components
 			}
 		}
 
+		public static Sound.Handle h_sound_explode_steam = "explosion.steam.01";
+
+
+#if CLIENT
+		[Shitcode]
+		public static void ExplodeSteamFX(ref Region.Data region, ref XorRandom random, Vec2f pos, float intensity, float max_radius)
+		{
+			Sound.Play(region: ref region, sound: h_sound_explode_steam, world_position: pos, volume: 1.50f, size: 1.00f, priority: 0.70f, dist_multiplier: 2.20f);
+			Shake.Emit(ref region, pos, 1.00f, 1.00f, max_radius * 2.00f);
+
+			var smoke_count = (int)Maths.Clamp(intensity, 10.00f, 50.00f);
+			for (var i = 0; i < smoke_count; i++)
+			{
+				Particle.Spawn(ref region, new Particle.Data()
+				{
+					texture = texture_smoke,
+					lifetime = random.NextFloatRange(12.00f, 30.00f),
+					pos = pos + random.NextVector2(0.40f),
+					vel = random.NextUnitVector2Range(0.00f, 15.00f) + new Vector2(random.NextFloatRange(-40, 40), random.NextFloatRange(-30, 10)),
+					force = random.NextUnitVector2Range(0.00f, 2.00f) + new Vector2(random.NextFloatRange(0, 2), -random.NextFloatRange(1, 2)),
+					fps = random.NextByteRange(3, 8),
+					frame_count = 64,
+					frame_count_total = 64,
+					frame_offset = random.NextByteRange(0, 64),
+					scale = random.NextFloatRange(1.50f, 2.00f),
+					//rotation = random.NextFloat(4.00f),
+					angular_velocity = random.NextFloat(1.00f),
+					growth = random.NextFloatRange(0.05f, 0.20f),
+					drag = random.NextFloatRange(0.05f, 0.10f),
+					color_a = random.NextColor32Range(new Color32BGRA(200, 255, 255, 255), new Color32BGRA(140, 240, 240, 240)),
+					color_b = new Color32BGRA(0, 240, 240, 240),
+					stretch = new Vector2(random.NextFloatRange(0.40f, 1.00f), random.NextFloatRange(0.40f, 1.00f)),
+					face_dir_ratio = random.NextFloatRange(0.00f, 1.00f),
+				});
+			}
+		}
+#endif
+
 		public const float interval_ambient = 0.23f;
 		public const float interval_properties = 0.77f;
 
