@@ -1,10 +1,17 @@
 ﻿{
-	$version: "0.1.63.8"
+	$version: "0.1.76.0"
 	name: "Concrete Slabs"
 	desc:
 		'''
 		Durable concrete slabs.
 		'''
+	
+	icon:
+	{
+		texture: block_icons
+		size: [16, 16]
+		frame: [2, 0]
+	}
 	
 	material_type: concrete
 	tile_flags: non_empty
@@ -38,6 +45,8 @@
 			material: brick.concrete
 			quantity: 0.075
 		}
+		null
+		null
 		null
 	]
 	

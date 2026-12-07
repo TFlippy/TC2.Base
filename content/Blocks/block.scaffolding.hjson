@@ -1,10 +1,17 @@
 ﻿{
-	$version: "0.1.72.1"
+	$version: "0.1.76.0"
 	name: "Scaffolding"
 	desc:
 		'''
 		TODO: Desc
 		'''
+	
+	icon:
+	{
+		texture: block_icons
+		size: [16, 16]
+		frame: [6, 0]
+	}
 	
 	material_type: metal_frame
 	tile_flags: non_empty
@@ -17,7 +24,6 @@
 	strength_compressive: 25.200
 	
 	mass: 0.443
-	density: 0.000
 	friction: 0.950
 	elasticity: 0.430
 	fall_damage_mult: 1.590
@@ -39,6 +45,8 @@
 			material: steel.frames
 			quantity: 0.03125
 		}
+		null
+		null
 		null
 	]
 	
