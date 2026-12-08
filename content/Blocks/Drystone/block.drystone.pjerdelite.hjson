@@ -1,0 +1,63 @@
+﻿{
+	$version: "0.1.77.0"
+	name: "Pjerdelite Drystone"
+	desc:
+		'''
+		Pjerdelite chunks arranged into an especially heavy wall.
+		'''
+	
+	icon:
+	{
+		texture: block_icons
+		size: [16, 16]
+	}
+	
+	material_type: rubble
+	tile_flags: non_empty
+	flags: artificial, masonry, construction
+	
+	max_health: 34500.000
+	smoothing: 0.110
+	stability: 0.300
+	strength_tensile: 0.400
+	strength_compressive: 8.200
+	
+	mass: 3.600
+	friction: 0.910
+	elasticity: 0.610
+	fall_damage_mult: 1.100
+	collision_layer: none
+	collision_mask: none
+	
+	texture: terrain.drystone.pjerdelite
+	pattern: pattern.drystone.pjerdelite
+	texture_scale: 1.490
+	texture_overshoot: -0.465
+	texture_offset: -0.205
+	
+	color_preview: "0xff80775f"
+	color_fill: "0xff140e08"
+	
+	resources:
+	[
+		{
+			material: pjerdelite
+			quantity: 0.424965
+		}
+		null
+		null
+		null
+	]
+	
+	mappings:
+	[
+		{
+			color: "0xff4a4c4c"
+			tile_flags: solid, non_empty
+		}
+		{
+			color: "0xff1f2020"
+			tile_flags: non_empty
+		}
+	]
+}
