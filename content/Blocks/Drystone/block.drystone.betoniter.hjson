@@ -1,0 +1,63 @@
+﻿{
+	$version: "0.1.77.0"
+	name: "Betoniter Drystone"
+	desc:
+		'''
+		Betoniter pieces arranged into a simple wall.
+		'''
+	
+	icon:
+	{
+		texture: block_icons
+		size: [16, 16]
+	}
+	
+	material_type: rubble
+	tile_flags: non_empty
+	flags: artificial, masonry, construction
+	
+	max_health: 24400.000
+	smoothing: 0.101
+	stability: 0.300
+	strength_tensile: 0.400
+	strength_compressive: 8.200
+	
+	mass: 3.600
+	friction: 0.940
+	elasticity: 0.580
+	fall_damage_mult: 1.330
+	collision_layer: none
+	collision_mask: none
+	
+	texture: terrain.drystone.betoniter
+	pattern: pattern.drystone.betoniter
+	texture_scale: 1.507
+	texture_overshoot: -0.450
+	texture_offset: -0.187
+	
+	color_preview: "0xff80775f"
+	color_fill: "0xff140e08"
+	
+	resources:
+	[
+		{
+			material: betoniter
+			quantity: 0.424965
+		}
+		null
+		null
+		null
+	]
+	
+	mappings:
+	[
+		{
+			color: "0xff4a4c4c"
+			tile_flags: solid, non_empty
+		}
+		{
+			color: "0xff1f2020"
+			tile_flags: non_empty
+		}
+	]
+}
