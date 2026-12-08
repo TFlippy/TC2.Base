@@ -3,7 +3,7 @@
 	[Shitcode]
 	public static class Hornet
 	{
-		[IComponent.Data(Net.SendType.Reliable, IComponent.Scope.Region)]
+		[IComponent.Data(Net.SendType.Unreliable, IComponent.Scope.Region)]
 		public struct Data(): IComponent
 		{
 			public float fps = 30.00f;

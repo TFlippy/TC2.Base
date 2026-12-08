@@ -5,7 +5,7 @@ namespace TC2.Base.Components
 	public interface ICatalogue: IAsset2<ICatalogue, ICatalogue.Data>
 	{
 		[Net.MsgPack]
-		public struct Data(): IName
+		public struct Data: IName
 		{
 			[Net.Key(00), Save.Force] public string name;
 

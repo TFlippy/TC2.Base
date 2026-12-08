@@ -2,6 +2,7 @@
 {
 	public static partial class SawMill
 	{
+		[Unused]
 		[IComponent.Data(Net.SendType.Reliable, IComponent.Scope.Region), IComponent.With<SawMill.State>]
 		public struct Data(): IComponent
 		{
@@ -13,6 +14,7 @@
 			public float efficiency = 0.80f;
 		}
 
+		[Unused]
 		[IComponent.Data(Net.SendType.Unreliable, IComponent.Scope.Region)]
 		public struct State(): IComponent
 		{

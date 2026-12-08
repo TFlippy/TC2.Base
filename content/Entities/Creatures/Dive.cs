@@ -22,8 +22,6 @@ namespace TC2.Base.Components
 			[Save.NewLine]
 			[Save.Force] public ISoundMix.Handle h_soundmix;
 			[Save.Force] public Dive.Flags flags;
-
-
 		}
 
 		[IComponent.Data(Net.SendType.Unreliable, IComponent.Scope.Region)]

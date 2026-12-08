@@ -79,7 +79,7 @@
 		//}
 
 		[Net.MsgPack]
-		public struct Data(): IName
+		public struct Data: IName
 		{
 			[Net.Key(00), Save.Force] public required string name;
 

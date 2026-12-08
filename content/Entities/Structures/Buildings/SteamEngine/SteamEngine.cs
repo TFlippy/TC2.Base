@@ -8,6 +8,7 @@ namespace TC2.Base.Components
 		public static readonly Texture.Handle texture_smoke = "BiggerSmoke_Light";
 		public static readonly Sprite sprite_burst_default = new Sprite("steam_engine.burst.00", 32, 24, 1, 0);
 
+		[Unused]
 		[IComponent.Data(Net.SendType.Reliable, IComponent.Scope.Region), IComponent.With<SteamEngine.State>]
 		public partial struct Data(): IComponent
 		{
