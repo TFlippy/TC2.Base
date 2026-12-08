@@ -60,4 +60,9 @@
 			tile_flags: non_empty
 		}
 	]
+	
+	related:
+	{
+		krakatite: raw
+	}
 }

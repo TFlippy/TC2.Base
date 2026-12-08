@@ -52,4 +52,9 @@
 			tile_flags: solid, non_empty, become_background_on_break, ground, no_replace
 		}
 	]
+	
+	related:
+	{
+		krakatite: raw
+	}
 }

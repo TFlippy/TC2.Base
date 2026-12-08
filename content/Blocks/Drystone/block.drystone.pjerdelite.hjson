@@ -52,12 +52,17 @@
 	mappings:
 	[
 		{
-			color: "0xff4a4c4c"
+			color: "0xff966850"
 			tile_flags: solid, non_empty
 		}
 		{
-			color: "0xff1f2020"
+			color: "0xff4b3428"
 			tile_flags: non_empty
 		}
 	]
+	
+	related:
+	{
+		pjerdelite: raw
+	}
 }

@@ -52,12 +52,17 @@
 	mappings:
 	[
 		{
-			color: "0xff4a4c4c"
+			color: "0xff9b9072"
 			tile_flags: solid, non_empty
 		}
 		{
-			color: "0xff1f2020"
+			color: "0xff4d4839"
 			tile_flags: non_empty
 		}
 	]
+	
+	related:
+	{
+		kruskite: raw
+	}
 }

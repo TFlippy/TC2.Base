@@ -52,12 +52,17 @@
 	mappings:
 	[
 		{
-			color: "0xff4a4c4c"
+			color: "0xff595c5c"
 			tile_flags: solid, non_empty
 		}
 		{
-			color: "0xff1f2020"
+			color: "0xff2c2e2e"
 			tile_flags: non_empty
 		}
 	]
+	
+	related:
+	{
+		betoniter: raw
+	}
 }

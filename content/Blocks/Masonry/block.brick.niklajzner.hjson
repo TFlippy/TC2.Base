@@ -52,4 +52,9 @@
 			tile_flags: non_empty
 		}
 	]
+	
+	related:
+	{
+		niklajzner: raw
+	}
 }

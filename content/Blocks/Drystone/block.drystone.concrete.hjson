@@ -52,11 +52,11 @@
 	mappings:
 	[
 		{
-			color: "0xff524f4b"
+			color: "0xff63605a"
 			tile_flags: solid, non_empty
 		}
 		{
-			color: "0xff1f2020"
+			color: "0xff31302d"
 			tile_flags: non_empty
 		}
 	]
