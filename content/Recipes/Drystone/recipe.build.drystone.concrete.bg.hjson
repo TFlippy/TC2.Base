@@ -3,7 +3,7 @@
 	name: "Concrete Drystone (Back)"
 	desc:
 		'''
-		Concrete rubble arranged into a simple wall.
+		Concrete rubble repurposed into an ugly wall.
 		'''
 	tips: []
 	
@@ -42,12 +42,12 @@
 	{
 		texture: block_icons
 		size: [16, 16]
-		frame: [10, 1]
+		frame: [26, 1]
 	}
 	
 	color_frame: "0xffaeb59a"
 	color_button: "0xff9dd80f"
-	rank: -97.600
+	rank: -97.400
 	
 	placement:
 	{

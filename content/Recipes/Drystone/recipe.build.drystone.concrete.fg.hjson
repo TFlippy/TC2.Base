@@ -3,12 +3,9 @@
 	name: "Concrete Drystone"
 	desc:
 		'''
-		Concrete debris arranged into a simple wall.
+		Concrete rubble repurposed into an ugly wall.
 		'''
-	tips:
-	[
-		"- Cheap"
-	]
+	tips: []
 	
 	requirements:
 	[
@@ -45,12 +42,12 @@
 	{
 		texture: block_icons
 		size: [16, 16]
-		frame: [10, 0]
+		frame: [26, 0]
 	}
 	
 	color_frame: "0xffaeb59a"
 	color_button: "0xff9dd80f"
-	rank: -97.700
+	rank: -97.500
 	
 	placement:
 	{

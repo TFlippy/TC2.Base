@@ -1,0 +1,75 @@
+﻿{
+	$version: "0.1.77.0"
+	name: "Pjerdelite Drystone"
+	desc:
+		'''
+		Concrete rubble repurposed into an ugly wall.
+		'''
+	tips: []
+	
+	requirements:
+	[
+		{
+			type: resource
+			material: pjerdelite
+			amount: 0.136046
+			group: 0
+			flags: prerequisite
+		}
+	]
+	
+	products:
+	[
+		{
+			type: block
+			block: drystone.pjerdelite
+			tile_flags: solid
+			group: 0
+		}
+	]
+	
+	type: architecture
+	flags: none
+	tags: dumb, crude, basic, simple
+	hints: junk, primitive, weak, inaccurate, construction, cheap, dumb, civilian, wrecked, crappy, slow, unstable, clumsy
+	connotations: none
+	infrastructure: none
+	infrastructure_exclude: none
+	
+	h_company: common
+	
+	icon:
+	{
+		texture: block_icons
+		size: [16, 16]
+		frame: [28, 0]
+	}
+	
+	color_frame: "0xffaeb59a"
+	color_button: "0xff9dd80f"
+	rank: -97.89999
+	
+	placement:
+	{
+		type: circle
+		flags: no_snapping
+		
+		size: [0.500, 0.500]
+		radius: 0.500
+		
+		cooldown: 0.300
+		min_support: 0.050
+		min_claim: 1.000
+		
+		sound: stone_place_1
+		
+		snapping_flags: snap_to_surface, align_parallel, use_collider_radius, add_size_to_snap_radius, add_size_to_snap_offset, use_raw_collider, inset_terrain
+		
+		mappings_replace:
+		{
+		
+		}
+	}
+	
+	version: 1
+}
