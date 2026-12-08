@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Concrete Slabs"
 	desc:
 		'''
@@ -43,7 +43,7 @@
 	[
 		{
 			material: brick.concrete
-			quantity: 0.075
+			quantity: 0.132471
 		}
 		null
 		null

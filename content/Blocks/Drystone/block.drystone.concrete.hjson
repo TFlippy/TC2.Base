@@ -16,13 +16,13 @@
 	tile_flags: non_empty
 	flags: artificial, masonry, construction
 	
-	max_health: 22500.000
+	max_health: 14500.000
 	smoothing: 0.170
 	stability: 0.300
 	strength_tensile: 0.400
 	strength_compressive: 8.200
 	
-	mass: 3.600
+	mass: 0.727
 	friction: 0.950
 	elasticity: 0.580
 	fall_damage_mult: 1.330
@@ -42,7 +42,7 @@
 	[
 		{
 			material: scrap.concrete
-			quantity: 0.424965
+			quantity: 0.502979
 		}
 		null
 		null
@@ -53,7 +53,7 @@
 	[
 		{
 			color: "0xff4a4c4c"
-			tile_flags: solid, non_empty, become_background_on_break
+			tile_flags: solid, non_empty
 		}
 		{
 			color: "0xff1f2020"

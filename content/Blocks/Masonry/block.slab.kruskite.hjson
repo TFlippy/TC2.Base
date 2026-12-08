@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.72.0"
+	$version: "0.1.77.0"
 	name: "Kruskite Slabs"
 	desc:
 		'''
@@ -16,14 +16,13 @@
 	tile_flags: non_empty
 	flags: artificial, masonry, construction
 	
-	max_health: 14100.000
+	max_health: 20100.000
 	smoothing: 0.160
 	stability: 0.500
 	strength_tensile: 1.100
 	strength_compressive: 8.000
 	
-	mass: 1.400
-	density: 0.000
+	mass: 0.562
 	friction: 0.900
 	elasticity: 0.600
 	fall_damage_mult: 1.080
@@ -43,8 +42,10 @@
 	[
 		{
 			material: kruskite
-			quantity: 0.300
+			quantity: 0.750205
 		}
+		null
+		null
 		null
 	]
 	

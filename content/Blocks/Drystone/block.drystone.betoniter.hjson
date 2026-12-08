@@ -16,13 +16,13 @@
 	tile_flags: non_empty
 	flags: artificial, masonry, construction
 	
-	max_health: 24400.000
+	max_health: 14400.000
 	smoothing: 0.101
 	stability: 0.300
 	strength_tensile: 0.400
 	strength_compressive: 8.200
 	
-	mass: 3.600
+	mass: 0.909
 	friction: 0.940
 	elasticity: 0.580
 	fall_damage_mult: 1.330
@@ -42,7 +42,7 @@
 	[
 		{
 			material: betoniter
-			quantity: 0.424965
+			quantity: 0.618069
 		}
 		null
 		null

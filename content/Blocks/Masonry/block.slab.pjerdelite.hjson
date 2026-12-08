@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.72.1"
+	$version: "0.1.77.0"
 	name: "Pjerdelite Slabs"
 	desc:
 		'''
@@ -22,8 +22,7 @@
 	strength_tensile: 1.100
 	strength_compressive: 8.000
 	
-	mass: 1.400
-	density: 0.000
+	mass: 1.419
 	friction: 0.900
 	elasticity: 0.600
 	fall_damage_mult: 0.920
@@ -45,6 +44,8 @@
 			material: pjerdelite
 			quantity: 0.300
 		}
+		null
+		null
 		null
 	]
 	

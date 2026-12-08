@@ -3,7 +3,7 @@
 	name: "Kruskite Drystone"
 	desc:
 		'''
-		Kruskite blocks arranged into a neat wall.
+		Kruskite blocks neatly arranged into a fragile wall.
 		'''
 	
 	icon:
@@ -16,13 +16,13 @@
 	tile_flags: non_empty
 	flags: artificial, masonry, construction
 	
-	max_health: 22500.000
+	max_health: 9800.000
 	smoothing: 0.102
 	stability: 0.300
 	strength_tensile: 0.400
 	strength_compressive: 8.200
 	
-	mass: 1.868
+	mass: 0.779
 	friction: 0.901
 	elasticity: 0.593
 	fall_damage_mult: 1.021
@@ -42,7 +42,7 @@
 	[
 		{
 			material: kruskite
-			quantity: 0.424965
+			quantity: 0.957026
 		}
 		null
 		null

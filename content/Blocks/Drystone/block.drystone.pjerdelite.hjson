@@ -16,13 +16,13 @@
 	tile_flags: non_empty
 	flags: artificial, masonry, construction
 	
-	max_health: 34500.000
+	max_health: 24500.000
 	smoothing: 0.110
 	stability: 0.300
 	strength_tensile: 0.400
 	strength_compressive: 8.200
 	
-	mass: 3.600
+	mass: 1.223
 	friction: 0.910
 	elasticity: 0.610
 	fall_damage_mult: 1.100
@@ -42,7 +42,7 @@
 	[
 		{
 			material: pjerdelite
-			quantity: 0.424965
+			quantity: 0.358821
 		}
 		null
 		null

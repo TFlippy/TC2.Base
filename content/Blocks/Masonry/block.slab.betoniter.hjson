@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.72.0"
+	$version: "0.1.77.0"
 	name: "Betoniter Slabs"
 	desc:
 		'''
@@ -23,7 +23,6 @@
 	strength_compressive: 8.000
 	
 	mass: 1.400
-	density: 0.000
 	friction: 0.900
 	elasticity: 0.600
 	fall_damage_mult: 0.950
@@ -43,8 +42,10 @@
 	[
 		{
 			material: betoniter
-			quantity: 0.300
+			quantity: 0.927586
 		}
+		null
+		null
 		null
 	]
 	
