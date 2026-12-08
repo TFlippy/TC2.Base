@@ -1,6 +1,10 @@
 ﻿{
-	$version: "0.1.70.1"
+	$version: "0.1.77.0"
 	name: "Tool Rack"
+	desc:
+		'''
+		Wall-mounted rack that can be used to store tools, weapons and other items.
+		'''
 	tips: []
 	
 	requirements:

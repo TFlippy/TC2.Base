@@ -1,7 +1,6 @@
 ﻿{
-	$region_id: 0
-	$version: "0.1.76.0"
-	name: "Mushroom"
+	$version: "0.1.77.0"
+	name: "Packed Mushroom"
 	desc:
 		'''
 		TODO: Desc

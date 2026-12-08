@@ -1,7 +1,10 @@
 ﻿{
-	$version: "0.1.70.1"
+	$version: "0.1.77.0"
 	name: "Chain-Link Fence"
-	tips: []
+	tips:
+	[
+		"- Prevents placement of structures over it"
+	]
 	
 	requirements:
 	[
@@ -67,7 +70,7 @@
 		rotation_max: 0.400
 		
 		sound: building_place
-
+		
 		physics_filter:
 		{
 			include: no_overlapped_placement
