@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.70.1"
+	$version: "0.1.77.0"
 	name: "Ladder (Shoddy)"
 	desc:
 		'''
@@ -52,7 +52,7 @@
 	
 	color_frame: "0xffaeb59a"
 	color_button: "0xff9dd80f"
-	rank: -4614.500
+	rank: -4622.500
 	
 	placement:
 	{

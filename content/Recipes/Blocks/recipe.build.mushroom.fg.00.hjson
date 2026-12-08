@@ -36,6 +36,8 @@
 	infrastructure: none
 	infrastructure_exclude: none
 	
+	h_company: carohrad
+	
 	icon:
 	{
 		texture: block_icons
@@ -45,7 +47,7 @@
 	
 	color_frame: "0xffaeb59a"
 	color_button: "0xff9dd80f"
-	rank: -97.000
+	rank: -106.900
 	
 	placement:
 	{
