@@ -3,7 +3,7 @@
 	name: "Concrete Drystone"
 	desc:
 		'''
-		Concrete rubble arranged into a simple wall.
+		Concrete rubble repurposed into an ugly wall.
 		'''
 	
 	icon:
@@ -14,9 +14,9 @@
 	
 	material_type: rubble
 	tile_flags: non_empty
-	flags: artificial, masonry, construction
+	flags: artificial, construction
 	
-	max_health: 14500.000
+	max_health: 13500.000
 	smoothing: 0.170
 	stability: 0.300
 	strength_tensile: 0.400
@@ -25,7 +25,7 @@
 	mass: 0.727
 	friction: 0.950
 	elasticity: 0.580
-	fall_damage_mult: 1.330
+	fall_damage_mult: 1.383
 	collision_layer: none
 	collision_mask: none
 	
@@ -52,7 +52,7 @@
 	mappings:
 	[
 		{
-			color: "0xff4a4c4c"
+			color: "0xff524f4b"
 			tile_flags: solid, non_empty
 		}
 		{

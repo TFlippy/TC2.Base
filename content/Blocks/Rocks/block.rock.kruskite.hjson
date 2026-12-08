@@ -14,7 +14,7 @@
 	
 	max_health: 16800.000
 	smoothing: 0.140
-	stability: 4.140
+	stability: 3.950
 	strength_tensile: 4.800
 	strength_compressive: 21.000
 	

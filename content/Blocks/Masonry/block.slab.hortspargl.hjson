@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.72.0"
+	$version: "0.1.77.0"
 	name: "Hortspargl Slabs"
 	desc:
 		'''
@@ -22,11 +22,10 @@
 	strength_tensile: 1.100
 	strength_compressive: 8.000
 	
-	mass: 1.400
-	density: 0.000
+	mass: 0.583
 	friction: 0.900
 	elasticity: 0.600
-	fall_damage_mult: 1.060
+	fall_damage_mult: 1.077
 	collision_layer: none
 	collision_mask: none
 	
@@ -45,6 +44,8 @@
 			material: hortspargl
 			quantity: 0.300
 		}
+		null
+		null
 		null
 	]
 	

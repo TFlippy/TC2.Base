@@ -3,7 +3,9 @@
 	name: "Kruskite Masonry"
 	desc:
 		'''
-		It may be crumbly masonry, but the trace amounts of gold and silver make it glitter nicely.
+		Kruskite slabs bolstered with a generous amount of mortar.
+		
+		Trace amounts of gold and silver also make it glitter nicely.
 		'''
 	tips: []
 	
@@ -12,14 +14,14 @@
 		{
 			type: resource
 			material: kruskite
-			amount: 0.600
+			amount: 0.780
 			group: 0
 			flags: prerequisite
 		}
 		{
 			type: resource
 			material: mortar
-			amount: 0.012
+			amount: 0.021
 			group: 0
 			flags: prerequisite
 		}

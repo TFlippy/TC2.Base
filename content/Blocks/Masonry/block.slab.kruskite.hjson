@@ -3,7 +3,9 @@
 	name: "Kruskite Slabs"
 	desc:
 		'''
-		TODO: Desc
+		Kruskite slabs bolstered with a generous amount of mortar.
+
+		Trace amounts of gold and silver also make it glitter nicely.
 		'''
 	
 	icon:
@@ -16,7 +18,7 @@
 	tile_flags: non_empty
 	flags: artificial, masonry, construction
 	
-	max_health: 20100.000
+	max_health: 25100.000
 	smoothing: 0.160
 	stability: 0.500
 	strength_tensile: 1.100
@@ -25,7 +27,7 @@
 	mass: 0.562
 	friction: 0.900
 	elasticity: 0.600
-	fall_damage_mult: 1.080
+	fall_damage_mult: 1.025
 	collision_layer: none
 	collision_mask: none
 	

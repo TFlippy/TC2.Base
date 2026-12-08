@@ -3,7 +3,7 @@
 	name: "Pjerdelite Drystone"
 	desc:
 		'''
-		Pjerdelite chunks arranged into an especially heavy wall.
+		Pjerdelite chunks laid into an especially heavy wall.
 		'''
 	
 	icon:
@@ -12,12 +12,12 @@
 		size: [16, 16]
 	}
 	
-	material_type: rubble
+	material_type: stone_metallic
 	tile_flags: non_empty
-	flags: artificial, masonry, construction
+	flags: artificial, construction
 	
 	max_health: 24500.000
-	smoothing: 0.110
+	smoothing: 0.1122
 	stability: 0.300
 	strength_tensile: 0.400
 	strength_compressive: 8.200
@@ -25,7 +25,7 @@
 	mass: 1.223
 	friction: 0.910
 	elasticity: 0.610
-	fall_damage_mult: 1.100
+	fall_damage_mult: 1.196
 	collision_layer: none
 	collision_mask: none
 	

@@ -14,10 +14,10 @@
 	
 	material_type: rubble
 	tile_flags: non_empty
-	flags: artificial, masonry, construction
+	flags: artificial, construction
 	
 	max_health: 9800.000
-	smoothing: 0.102
+	smoothing: 0.1078
 	stability: 0.300
 	strength_tensile: 0.400
 	strength_compressive: 8.200

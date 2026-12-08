@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Concrete"
 	desc:
 		'''
@@ -23,7 +23,7 @@
 	strength_tensile: 1.800
 	strength_compressive: 11.000
 	
-	mass: 2.700
+	mass: 2.081
 	friction: 0.840
 	elasticity: 0.440
 	fall_damage_mult: 1.000

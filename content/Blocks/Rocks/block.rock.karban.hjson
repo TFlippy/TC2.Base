@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.73.0"
+	$version: "0.1.77.0"
 	name: "Karban"
 	desc:
 		'''
@@ -8,19 +8,18 @@
 	
 	material_type: coal
 	tile_flags: non_empty
-	flags: raw, ore, uncommon, fuel, mineral, porous, rock
+	flags: raw, ore, uncommon, fuel, mineral, flammable, porous, rock
 	
 	max_health: 16950.000
 	smoothing: 0.150
-	stability: 2.110
+	stability: 2.780
 	strength_tensile: 1.100
 	strength_compressive: 0.700
 	
 	mass: 2.20675
-	density: 0.000
 	friction: 0.940
 	elasticity: 0.310
-	fall_damage_mult: 1.130
+	fall_damage_mult: 1.068
 	collision_layer: none
 	collision_mask: none
 	
@@ -43,6 +42,8 @@
 			material: mercury
 			quantity: 0.091983
 		}
+		null
+		null
 	]
 	
 	mappings:

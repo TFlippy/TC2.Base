@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.73.0"
+	$version: "0.1.77.0"
 	$note: "Based on dolomite, alabaster, gypsum."
 	name: "Brezolyt"
 	desc:
@@ -18,10 +18,9 @@
 	strength_compressive: 8.100
 	
 	mass: 3.8025
-	density: 0.000
 	friction: 0.840
 	elasticity: 0.580
-	fall_damage_mult: 1.120
+	fall_damage_mult: 1.072
 	collision_layer: none
 	collision_mask: none
 	
@@ -44,6 +43,8 @@
 			material: gravel
 			quantity: 1.020499
 		}
+		null
+		null
 	]
 	
 	mappings:

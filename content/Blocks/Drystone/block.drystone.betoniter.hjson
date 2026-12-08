@@ -3,7 +3,7 @@
 	name: "Betoniter Drystone"
 	desc:
 		'''
-		Betoniter pieces arranged into a simple wall.
+		Betoniter pieces cobbled together into a simple wall.
 		'''
 	
 	icon:
@@ -14,10 +14,10 @@
 	
 	material_type: rubble
 	tile_flags: non_empty
-	flags: artificial, masonry, construction
+	flags: artificial, construction
 	
 	max_health: 14400.000
-	smoothing: 0.101
+	smoothing: 0.109
 	stability: 0.300
 	strength_tensile: 0.400
 	strength_compressive: 8.200
@@ -25,7 +25,7 @@
 	mass: 0.909
 	friction: 0.940
 	elasticity: 0.580
-	fall_damage_mult: 1.330
+	fall_damage_mult: 1.301
 	collision_layer: none
 	collision_mask: none
 	

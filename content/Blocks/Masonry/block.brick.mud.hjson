@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.63.8"
+	$version: "0.1.77.0"
 	name: "Mud Bricks"
 	desc:
 		'''
@@ -10,16 +10,14 @@
 	tile_flags: non_empty
 	flags: artificial, masonry, construction
 	
-	max_health: 8999.999
+	max_health: 8900.000
 	smoothing: 0.125
 	stability: 0.500
-	strength_tensile: 0.000
-	strength_compressive: 0.000
 	
-	mass: 5.000
+	mass: 0.079
 	friction: 0.900
 	elasticity: 0.450
-	fall_damage_mult: 1.000
+	fall_damage_mult: 0.893
 	collision_layer: none
 	collision_mask: none
 	
@@ -38,6 +36,8 @@
 			material: brick.mud
 			quantity: 0.100
 		}
+		null
+		null
 		null
 	]
 	

@@ -1,10 +1,11 @@
 ﻿{
-	$version: "0.1.73.0"
+	$version: "0.1.77.0"
 	name: "Betoniter"
 	desc:
 		'''
 		Hard argillaceous sedimentary rock with an earthy luster.
-		Often found together with various alkaline minerals.
+
+		Commonly found together with various alkaline minerals.
 		'''
 	
 	material_type: concrete
@@ -17,8 +18,7 @@
 	strength_tensile: 4.800
 	strength_compressive: 21.000
 	
-	mass: 5.0475
-	density: 0.000
+	mass: 5.0795
 	friction: 0.700
 	elasticity: 0.560
 	fall_damage_mult: 1.050
@@ -44,6 +44,8 @@
 			material: scrap.concrete
 			quantity: 0.539007
 		}
+		null
+		null
 	]
 	
 	mappings:
