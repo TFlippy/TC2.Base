@@ -6,6 +6,13 @@
 		Clay bricks of varying sizes.
 		'''
 	
+	icon:
+	{
+		texture: block_icons
+		size: [16, 16]
+		frame: [2, 0]
+	}
+	
 	material_type: brick
 	tile_flags: non_empty
 	flags: artificial, masonry, construction

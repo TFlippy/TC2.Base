@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.68.0"
+	$version: "0.1.77.0"
 	name: "Old Stone Bricks"
 	desc:
 		'''
@@ -10,6 +10,7 @@
 	{
 		texture: block_icons
 		size: [16, 16]
+		frame: [1, 0]
 	}
 	
 	material_type: stone_slab
@@ -23,7 +24,6 @@
 	strength_compressive: 8.000
 	
 	mass: 1.400
-	density: 0.000
 	friction: 0.900
 	elasticity: 0.600
 	fall_damage_mult: 1.040
@@ -45,6 +45,8 @@
 			material: scrap.rubble
 			quantity: 0.601304
 		}
+		null
+		null
 		null
 	]
 	

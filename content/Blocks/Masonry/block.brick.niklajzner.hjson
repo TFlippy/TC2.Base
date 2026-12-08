@@ -6,6 +6,13 @@
 		TODO: Desc
 		'''
 	
+	icon:
+	{
+		texture: block_icons
+		size: [16, 16]
+		frame: [22, 0]
+	}
+	
 	material_type: brick_metallic
 	tile_flags: non_empty
 	flags: artificial, magnetic, metal, masonry, construction

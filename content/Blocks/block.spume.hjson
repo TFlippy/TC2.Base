@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.63.8"
+	$version: "0.1.77.0"
 	name: "Spume"
 	desc:
 		'''
@@ -8,13 +8,11 @@
 	
 	material_type: stone_porous
 	tile_flags: non_empty
-	flags: artificial, porous
+	flags: artificial, organic, porous
 	
 	max_health: 2000.000
 	smoothing: 0.150
 	stability: 0.900
-	strength_tensile: 0.000
-	strength_compressive: 0.000
 	
 	mass: 0.100
 	friction: 0.950
@@ -38,6 +36,8 @@
 			material: smirglum.powder
 			quantity: 0.020
 		}
+		null
+		null
 		null
 	]
 	

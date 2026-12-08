@@ -1,10 +1,17 @@
 ﻿{
-	$version: "0.1.72.1"
+	$version: "0.1.77.0"
 	name: "Scaffolding"
 	desc:
 		'''
 		TODO: Desc
 		'''
+	
+	icon:
+	{
+		texture: block_icons
+		size: [16, 16]
+		frame: [6, 0]
+	}
 	
 	material_type: metal_frame
 	tile_flags: non_empty
@@ -13,11 +20,8 @@
 	max_health: 7200.000
 	smoothing: 0.150
 	stability: 0.500
-	strength_tensile: 0.000
-	strength_compressive: 0.000
 	
 	mass: 1.000
-	density: 0.000
 	friction: 0.850
 	elasticity: 0.360
 	fall_damage_mult: 1.080
@@ -39,6 +43,8 @@
 			material: scrap.ferrous
 			quantity: 0.030
 		}
+		null
+		null
 		null
 	]
 	

@@ -1,10 +1,17 @@
 ﻿{
-	$version: "0.1.63.8"
+	$version: "0.1.77.0"
 	name: "Asphalt"
 	desc:
 		'''
 		TODO: Desc
 		'''
+	
+	icon:
+	{
+		texture: block_icons
+		size: [16, 16]
+		frame: [9, 0]
+	}
 	
 	material_type: asphalt
 	tile_flags: non_empty
@@ -13,8 +20,6 @@
 	max_health: 14000.000
 	smoothing: 0.200
 	stability: 0.500
-	strength_tensile: 0.000
-	strength_compressive: 0.000
 	
 	mass: 3.000
 	friction: 0.990
@@ -38,6 +43,8 @@
 			material: tar
 			quantity: 0.100
 		}
+		null
+		null
 		null
 	]
 	

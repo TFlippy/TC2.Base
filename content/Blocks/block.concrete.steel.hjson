@@ -1,10 +1,17 @@
 ﻿{
-	$version: "0.1.63.5"
+	$version: "0.1.77.0"
 	name: "Concrete (Steel-Reinforced)"
 	desc:
 		'''
 		Durable cast concrete, reinforced with nickelsteel.
 		'''
+	
+	icon:
+	{
+		texture: block_icons
+		size: [16, 16]
+		frame: [2, 0]
+	}
 	
 	material_type: concrete
 	tile_flags: non_empty
@@ -19,6 +26,7 @@
 	mass: 2.900
 	friction: 0.850
 	elasticity: 0.600
+	fall_damage_mult: 1.000
 	collision_layer: none
 	collision_mask: none
 	
@@ -37,6 +45,8 @@
 			material: scrap.concrete
 			quantity: 1.600
 		}
+		null
+		null
 		null
 	]
 	

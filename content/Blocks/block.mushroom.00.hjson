@@ -1,10 +1,17 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Mushroom Wall"
 	desc:
 		'''
 		TODO: Desc
 		'''
+	
+	icon:
+	{
+		texture: block_icons
+		size: [16, 16]
+		frame: [24, 0]
+	}
 	
 	material_type: mushroom
 	tile_flags: non_empty

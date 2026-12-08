@@ -6,6 +6,13 @@
 		Ancient stone bricks of varying sizes covered in moss.
 		'''
 	
+	icon:
+	{
+		texture: block_icons
+		size: [16, 16]
+		frame: [1, 0]
+	}
+	
 	material_type: stone_slab
 	tile_flags: non_empty
 	flags: artificial, overgrown, masonry, construction

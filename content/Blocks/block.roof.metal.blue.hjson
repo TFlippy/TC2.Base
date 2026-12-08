@@ -1,10 +1,17 @@
 ﻿{
-	$version: "0.1.72.1"
+	$version: "0.1.77.0"
 	name: "Metal Roof (Blue)"
 	desc:
 		'''
 		Fancy and durable - a metal roof built to the Imperial standard, painted blue with a blue paint.
 		'''
+	
+	icon:
+	{
+		texture: block_icons
+		size: [16, 16]
+		frame: [13, 0]
+	}
 	
 	material_type: metal_sheet
 	tile_flags: non_empty
@@ -13,11 +20,8 @@
 	max_health: 14800.000
 	smoothing: 0.150
 	stability: 0.500
-	strength_tensile: 0.000
-	strength_compressive: 0.000
 	
 	mass: 1.000
-	density: 0.000
 	friction: 0.950
 	elasticity: 0.660
 	fall_damage_mult: 0.950
@@ -39,6 +43,8 @@
 			material: steel.plate
 			quantity: 0.100
 		}
+		null
+		null
 		null
 	]
 	

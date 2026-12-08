@@ -1,10 +1,17 @@
 ﻿{
-	$version: "0.1.63.8"
+	$version: "0.1.77.0"
 	name: "Concrete (Mossy)"
 	desc:
 		'''
 		Mossy cast concrete.
 		'''
+	
+	icon:
+	{
+		texture: block_icons
+		size: [16, 16]
+		frame: [2, 0]
+	}
 	
 	material_type: concrete
 	tile_flags: non_empty
@@ -38,6 +45,8 @@
 			material: scrap.concrete
 			quantity: 1.000
 		}
+		null
+		null
 		null
 	]
 	

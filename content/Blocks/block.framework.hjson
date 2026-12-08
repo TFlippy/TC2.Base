@@ -1,10 +1,17 @@
 ﻿{
-	$version: "0.1.72.1"
+	$version: "0.1.77.0"
 	name: "Formwork (Empty)"
 	desc:
 		'''
 		Reinforced nickelsteel formwork, acting as a base to be filled with other construction materials.
 		'''
+	
+	icon:
+	{
+		texture: block_icons
+		size: [16, 16]
+		frame: [14, 0]
+	}
 	
 	material_type: metal_frame
 	tile_flags: non_empty
@@ -17,7 +24,6 @@
 	strength_compressive: 14.000
 	
 	mass: 0.165234
-	density: 0.000
 	friction: 0.920
 	elasticity: 0.670
 	fall_damage_mult: 0.940
@@ -39,6 +45,8 @@
 			material: steel.rod
 			quantity: 0.022266
 		}
+		null
+		null
 		null
 	]
 	

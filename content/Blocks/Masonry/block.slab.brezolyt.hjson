@@ -10,6 +10,7 @@
 	{
 		texture: block_icons
 		size: [16, 16]
+		frame: [15, 0]
 	}
 	
 	material_type: stone_slab

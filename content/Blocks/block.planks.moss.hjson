@@ -1,10 +1,17 @@
 ﻿{
-	$version: "0.1.68.0"
+	$version: "0.1.77.0"
 	name: "Planks (Moss)"
 	desc:
 		'''
 		Wooden planks mossed together.
 		'''
+	
+	icon:
+	{
+		texture: block_icons
+		size: [16, 16]
+		frame: [3, 0]
+	}
 	
 	material_type: wood
 	tile_flags: non_empty
@@ -13,11 +20,8 @@
 	max_health: 3500.000
 	smoothing: 0.150
 	stability: 0.500
-	strength_tensile: 0.000
-	strength_compressive: 0.000
 	
 	mass: 1.000
-	density: 0.000
 	friction: 0.950
 	elasticity: 0.420
 	fall_damage_mult: 0.780
@@ -39,6 +43,8 @@
 			material: scrap.wood
 			quantity: 0.434615
 		}
+		null
+		null
 		null
 	]
 	
