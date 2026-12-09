@@ -172,7 +172,7 @@ namespace TC2.Base.Components
 
 								GUI.SameLine();
 
-								using (GUI.Group.Centered(outer_size: GUI.Rm, inner_size: new Vector2(24, 24)))
+								using (GUI.Group.Centered(outer_size: GUI.Rm, inner_size: new(24)))
 								{
 									GUI.Checkbox("Zones"u8, ref show_zones, new Vector2(GUI.RmY), show_text: false);
 									GUI.DrawHoverTooltip("Show Zones"u8);
@@ -183,7 +183,7 @@ namespace TC2.Base.Components
 
 							using (GUI.Scrollbox.New("Build.Recipes"u8, GUI.Rm))
 							{
-								using (var grid = GUI.Grid.New(size: GUI.Rm, new Vector2(48, 48)))
+								using (var grid = GUI.Grid.New(size: GUI.Rm, new(48)))
 								{
 									var scale = 2.00f;
 
@@ -206,7 +206,7 @@ namespace TC2.Base.Components
 
 										//var size = (Vector2)recipe.icon.GetFrameSize();
 										var size = recipe.frame_size.OrDefault(recipe.icon.GetFrameSize(scale));
-										size = size.ScaleToNearestMultiple(new Vector2(48, 48));
+										size = size.ScaleToNearestMultiple(new(48));
 
 										//var rank = recipe.rank;
 										//rank += d_recipe.id * 0.000001f;
@@ -255,7 +255,7 @@ namespace TC2.Base.Components
 
 												var frame_size = recipe.frame_size.OrDefault(recipe.icon.GetFrameSize(scale));
 												//frame_size += new Vector2(2);
-												frame_size = frame_size.ScaleToNearestMultiple(new Vector2(48, 48));
+												frame_size = frame_size.ScaleToNearestMultiple(new(48));
 
 												using (var cell = grid.Push(frame_size, id: (uint)recipe_asset.GetHashCode()))
 												{
@@ -264,8 +264,9 @@ namespace TC2.Base.Components
 														var h_recipe_selected_tmp = h_recipe_selected;
 														if (GUI.DrawRecipeButton(context: ref context, rect: cell.group.GetOuterRect(), h_recipe: h_recipe, h_recipe_selected: ref h_recipe_selected_tmp,
 														evaluation_flags: Crafting.EvaluateFlags.Ignore_Work | Crafting.EvaluateFlags.Prerequisite,
-														flags_add: GUI.DrawRecipeFlags.None,
-														flags_rem: GUI.DrawRecipeFlags.Send_RPC | GUI.DrawRecipeFlags.Modal | GUI.DrawRecipeFlags.Scrollbox | GUI.DrawRecipeFlags.Products | GUI.DrawRecipeFlags.Highlight | GUI.DrawRecipeFlags.Button | GUI.DrawRecipeFlags.Counter))
+														flags_add: GUI.DrawRecipeFlags.Highlight,
+														flags_rem: GUI.DrawRecipeFlags.Send_RPC | GUI.DrawRecipeFlags.Modal | GUI.DrawRecipeFlags.Scrollbox 
+														| GUI.DrawRecipeFlags.Products | GUI.DrawRecipeFlags.Button | GUI.DrawRecipeFlags.Counter | GUI.DrawRecipeFlags.Tooltip))
 														{
 															var rpc = new Wrench.Mode.Build.ConfigureRPC
 															{
@@ -1776,6 +1777,7 @@ namespace TC2.Base.Components
 
 										if (args.count > 0)
 										{
+											//var ts = Timestamp.Now();
 											var ent_character = context.h_character.GetEntity(ref region);
 											if (ent_character.IsAlive())
 											{
@@ -1796,6 +1798,8 @@ namespace TC2.Base.Components
 												};
 												ent_character.TriggerEvent(ref ev);
 											}
+											//var ts_elapsed = ts.GetMilliseconds();
+
 										}
 
 										//var ent_character = player.GetControlledCharacter().entity;
@@ -2105,7 +2109,7 @@ namespace TC2.Base.Components
 				{
 					var pos = world_position;
 					var offset = default(Vector2);
-					var grid = new Vector2(Chunk.unit_width, Chunk.unit_height) / (Vector2.Max(step, new Vector2(0.125f)) * 8);
+					var grid = new Vector2(Chunk.unit_width, Chunk.unit_height) / (Maths.Max(step, new Vector2(0.125f)) * 8);
 
 					if (pivot.HasValue) offset = pivot.Value - (step);
 
