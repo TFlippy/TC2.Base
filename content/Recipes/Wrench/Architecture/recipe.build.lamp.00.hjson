@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.72.0"
+	$version: "0.1.77.0"
 	name: "Wall Lamp (Bulb)"
 	desc:
 		'''
@@ -54,7 +54,7 @@
 	
 	color_frame: "0xffaeb59a"
 	color_button: "0xff9dd80f"
-	rank: -1505.000
+	rank: -1326.000
 	
 	placement:
 	{
