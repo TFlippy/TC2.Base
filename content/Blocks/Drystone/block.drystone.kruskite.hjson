@@ -17,7 +17,7 @@
 	tile_flags: non_empty
 	flags: artificial, construction
 	
-	max_health: 9800.000
+	max_health: 7100.000
 	smoothing: 0.1078
 	stability: 0.300
 	strength_tensile: 0.400
