@@ -52,9 +52,10 @@
 	placement:
 	{
 		type: circle
-		flags: continuous, no_snapping, align_background
+		flags: continuous, align_background
 		
 		size: [1.000, 1.000]
+		snap: [0.250, 0.250]
 		radius: 0.500
 		
 		cooldown: 0.300
@@ -63,7 +64,11 @@
 		
 		sound: stone_place_0
 		
-		snapping_flags: snap_to_surface, align_to_surface, use_collider_radius, add_size_to_snap_radius, use_raw_collider, no_end_snap, inset_terrain
+		snapping_filter:
+		{
+			include: world
+		}
+		snapping_flags: snap_to_surface, align_to_surface, use_collider_radius, add_size_to_snap_offset, use_raw_collider, inset_terrain
 		
 		mappings_replace:
 		{
