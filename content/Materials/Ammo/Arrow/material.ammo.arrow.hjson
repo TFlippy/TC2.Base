@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "AR-6.5mm/ST Arrowbolts"
 	name_short: "Arrowbolts"
 	description:
@@ -60,14 +60,23 @@
 		market_price_per_kg_auto: 65.000
 		market_supply_initial_ratio: 0.324
 		
-		industries_produce: hunting, logging, low_tech, manufacturing, weapons
-		industries_consume: hunting, military, mercenary, security, entertainment, exploration, criminal
+		industries_produce: manufacturing, low_tech, logging, hunting, weapons
+		industries_consume: military, hunting, entertainment, fishing, kobolds, research, education, exploration, security, mercenary, criminal, experimental, aviation, penal
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: manufactory, lumber_mill, factory
-		buildings_consume: barracks, constabulary, checkpoint, bunker, black_market, zoo
+		buildings_produce: factory, manufactory, lumber_mill
+		buildings_consume: bunker, constabulary, checkpoint, barracks, black_market, zoo
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: rural, forested, frontier, developing
-		categories_consume: frontier, wilderness, forested, rebel, uncharted, rural, lawless, border
+		categories_produce: frontier, developing, rural, forested
+		categories_consume: border, rebel, wilderness, lawless, frontier, rural, forested, uncharted
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	ammo:

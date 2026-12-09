@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "EC-EL Pellets"
 	name_short: "EC-EL Pt."
 	name_imperial: "Elektro-Arkpelet"
@@ -75,13 +75,22 @@
 		market_price_per_kg_auto: 112.2965
 		market_supply_initial_ratio: 0.273
 		
-		industries_produce: arcane, high_tech, research, power
-		industries_consume: power, arcane, high_tech, telecommunications, research, engineering, military, manufacturing
+		industries_produce: high_tech, power, arcane, research, experimental
+		industries_consume: telecommunications, manufacturing, high_tech, power, military, arcane, research, engineering
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: essenceworks, laboratory, manufactory
-		buildings_consume: power_plant, essenceworks, laboratory, transmitter, factory, tower
+		buildings_produce: manufactory, laboratory, essenceworks
+		buildings_consume: factory, power_plant, tower, laboratory, essenceworks, transmitter
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: magitech, advanced, innovative
-		categories_consume: magitech, advanced, modern, industrial, innovative
+		categories_consume: industrial, magitech, advanced, innovative, modern
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

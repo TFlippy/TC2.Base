@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Smoulus Mushrooms"
 	name_short: "Smoulus M."
 	name_imperial: "Smoulus"
@@ -57,13 +57,22 @@
 		market_price_per_kg_auto: 90.71429
 		market_supply_initial_ratio: 0.130
 		
-		industries_produce: biology, kobolds, agricultural, arcane
-		industries_consume: pharmaceutical, chemical, medical, arcane, research, criminal, kobolds, military
+		industries_produce: agricultural, arcane, biology, kobolds
+		industries_consume: chemical, military, arcane, kobolds, research, pharmaceutical, medical, criminal
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: farm
-		buildings_consume: laboratory, essenceworks, hospital, black_market, factory
+		buildings_produce: minefield, walls, slum, subway, farm, landfill, zoo
+		buildings_consume: factory, hospital, laboratory, black_market, essenceworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: overgrown, infested, uncharted, wilderness
-		categories_consume: magitech, advanced, innovative, criminal, military, lawless
+		categories_produce: wilderness, overgrown, infested, uncharted
+		categories_consume: military, criminal, lawless, magitech, advanced, innovative
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

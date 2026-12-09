@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	$note:
 		'''
 		- Highly toxic, putrid and smelly mushrooms
@@ -63,14 +63,23 @@
 		market_price_per_kg_auto: 6.730769
 		market_supply_initial_ratio: 0.158
 		
-		industries_produce: biology, kobolds, agricultural
-		industries_consume: chemical, munitions, military, weapons, power, aviation, research, kobolds
+		industries_produce: agricultural, biology, kobolds
+		industries_consume: chemical, power, military, kobolds, research, munitions, weapons, aviation
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: farm
-		buildings_consume: laboratory, factory, refinery, arsenal, phlogiston
+		buildings_produce: walls, farm
+		buildings_consume: factory, refinery, laboratory, arsenal, phlogiston
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: overgrown, infested, wilderness, uncharted
-		categories_consume: military, industrial, warzone, advanced, mechanized, modern
+		categories_produce: wilderness, overgrown, infested, uncharted
+		categories_consume: military, industrial, advanced, warzone, modern, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Info regarding relations of other materials towards this material.

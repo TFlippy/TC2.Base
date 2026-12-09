@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "SG-20.4mm/HE Slug"
 	name_short: "SG-20.4mm/HE"
 	description:
@@ -66,14 +66,23 @@
 		market_price_per_kg_auto: 381.8182
 		market_supply_initial_ratio: 0.562
 		
-		industries_produce: munitions, weapons, military, chemical, manufacturing
-		industries_consume: military, security, mercenary, weapons, criminal, penal
+		industries_produce: manufacturing, chemical, military, munitions, weapons
+		industries_consume: agricultural, military, hunting, colonization, exploration, security, mercenary, criminal, weapons, penal
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: arsenal, factory, manufactory, refinery
-		buildings_consume: barracks, bunker, checkpoint, constabulary, arsenal, minefield, black_market
+		buildings_produce: factory, manufactory, refinery, arsenal
+		buildings_consume: bunker, minefield, constabulary, checkpoint, barracks, arsenal, black_market
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: military, industrial, mechanized, advanced
-		categories_consume: military, warzone, rebel, border, lawless, fortified, secure, dangerous
+		categories_produce: military, industrial, advanced, mechanized
+		categories_consume: military, border, rebel, lawless, secure, fortified, warzone, dangerous
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	ammo:

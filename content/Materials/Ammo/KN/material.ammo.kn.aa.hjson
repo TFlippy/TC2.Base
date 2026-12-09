@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "KN-51.9mm/AA Shell"
 	name_short: "KN-51.9mm/AA"
 	description:
@@ -66,14 +66,23 @@
 		market_price_per_kg_auto: 250.9804
 		market_supply_initial_ratio: 0.183
 		
-		industries_produce: munitions, weapons, military, high_tech, aviation
-		industries_consume: military, aviation, naval, weapons, security
+		industries_produce: manufacturing, high_tech, military, munitions, weapons, aviation
+		industries_consume: agricultural, military, hunting, colonization, exploration, security, weapons, aviation, naval
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: arsenal, factory, manufactory
-		buildings_consume: artillery, airport, bunker, arsenal, barracks, walls
+		buildings_produce: factory, manufactory, arsenal
+		buildings_consume: bunker, airport, artillery, walls, barracks, arsenal
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: military, advanced, industrial, powerful, mechanized
-		categories_consume: military, warzone, fortified, powerful, airship, advanced, authoritarian
+		categories_produce: military, industrial, advanced, powerful, mechanized
+		categories_consume: military, advanced, fortified, powerful, warzone, authoritarian, airship
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	ammo:

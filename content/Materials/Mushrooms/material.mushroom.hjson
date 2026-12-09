@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Mushroom Scraps"
 	name_short: "Mushrooms"
 	name_imperial: "Houbus"
@@ -59,13 +59,22 @@
 		market_price_per_kg_auto: 3.017241
 		market_supply_initial_ratio: 0.222
 		
-		industries_produce: agricultural, biology, kobolds, food
-		industries_consume: food, kobolds, labor, hospitality, chemical, biology, slaves
+		industries_produce: agricultural, biology, food, kobolds
+		industries_consume: chemical, biology, food, hospitality, slaves, labor, kobolds
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: farm
-		buildings_consume: labor_camp, slum, prison, market, bar, laboratory
+		buildings_produce: walls, refinery, slum, school, lumber_mill, farm, brewery, zoo, bakery
+		buildings_consume: prison, labor_camp, slum, laboratory, bar, market
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: overgrown, infested, wilderness, rural, uncharted
-		categories_consume: developing, residential, lawless, rural, frontier, penal
+		categories_produce: wilderness, overgrown, infested, rural, uncharted
+		categories_consume: residential, penal, lawless, frontier, developing, rural
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

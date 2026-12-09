@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "SG-20.4mm Birdshot"
 	name_short: "SG-20.4mm/Bird"
 	description:
@@ -64,14 +64,23 @@
 		market_price_per_kg_auto: 179.1045
 		market_supply_initial_ratio: 0.665
 		
-		industries_produce: munitions, weapons, manufacturing, hunting, low_tech
-		industries_consume: hunting, security, mercenary, criminal, agricultural, exploration, military
+		industries_produce: manufacturing, low_tech, hunting, munitions, weapons
+		industries_consume: agricultural, military, logging, hunting, entertainment, colonization, exploration, security, mercenary, criminal
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: factory, manufactory, arsenal
 		buildings_consume: constabulary, checkpoint, barracks, farm, black_market, zoo
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, urban, rural, developing
-		categories_consume: frontier, rural, wilderness, agricultural, lawless, border, forested, uncharted
+		categories_produce: industrial, urban, developing, rural
+		categories_consume: border, wilderness, lawless, frontier, agricultural, rural, forested, uncharted
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	ammo:

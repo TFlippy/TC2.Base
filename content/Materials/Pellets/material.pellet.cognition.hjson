@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "EC-CG Pellets"
 	name_short: "EC-CG Pt."
 	name_imperial: "Carogejsk-Arkpelet"
@@ -78,13 +78,22 @@
 		market_price_per_kg_auto: 510.9489
 		market_supply_initial_ratio: 0.146
 		
-		industries_produce: arcane, high_tech, research, experimental
-		industries_consume: arcane, research, high_tech, medical, experimental, education, administrative, security
+		industries_produce: arcane, research, education, experimental, penal
+		industries_consume: high_tech, arcane, research, education, security, medical, administrative, experimental
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: essenceworks, laboratory, manufactory
-		buildings_consume: laboratory, university, essenceworks, hospital, office
+		buildings_produce: manufactory, laboratory, essenceworks
+		buildings_consume: office, hospital, laboratory, university, essenceworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: magitech, advanced, innovative, secure
-		categories_consume: magitech, advanced, innovative, wealthy, powerful, secure
+		categories_produce: magitech, advanced, secure, innovative
+		categories_consume: magitech, wealthy, advanced, secure, innovative, powerful
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

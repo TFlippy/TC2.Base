@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "HW-106.7mm/HE Shell"
 	name_short: "HW-106.7mm/HE"
 	description:
@@ -64,14 +64,23 @@
 		market_price_per_kg_auto: 308.5714
 		market_supply_initial_ratio: 0.586
 		
-		industries_produce: munitions, weapons, military, chemical, high_tech
-		industries_consume: military, naval, weapons, mercenary, engineering
+		industries_produce: manufacturing, high_tech, chemical, military, munitions, weapons
+		industries_consume: mining, military, construction, colonization, mercenary, engineering, weapons, experimental, naval
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: arsenal, factory, refinery
-		buildings_consume: artillery, bunker, arsenal, docks, walls, barracks
+		buildings_produce: factory, refinery, arsenal
+		buildings_consume: bunker, artillery, docks, walls, barracks, arsenal
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: military, advanced, industrial, powerful
-		categories_consume: military, warzone, fortified, powerful, border, authoritarian, coastal
+		categories_produce: military, industrial, advanced, powerful
+		categories_consume: military, border, fortified, coastal, powerful, warzone, authoritarian
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	ammo:

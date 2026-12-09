@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Niklajzner"
 	name_short: "Niklajz."
 	name_imperial: "Niklajzner"
@@ -66,14 +66,23 @@
 		market_price_per_kg_auto: 2.41573
 		market_supply_initial_ratio: 0.383
 		
-		industries_produce: mining, exploration, colonization, metallurgy
-		industries_consume: metallurgy, manufacturing, military, engineering, weapons
+		industries_produce: mining, metallurgy, scrap, colonization, exploration
+		industries_consume: manufacturing, metallurgy, military, engineering, weapons
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: mine, quarry, labor_camp
-		buildings_consume: steel_mill, foundry, metalworks, factory
+		buildings_produce: labor_camp, mine, quarry
+		buildings_consume: factory, foundry, metalworks, steel_mill
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: frontier, excavated, wilderness, developing
-		categories_consume: industrial, military, urban, fortified, modern, mechanized, developing
+		categories_produce: wilderness, frontier, developing, excavated
+		categories_consume: military, industrial, urban, developing, fortified, modern, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Damage-based conversions.

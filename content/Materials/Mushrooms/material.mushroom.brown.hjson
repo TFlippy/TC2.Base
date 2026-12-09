@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Gustus Mushrooms"
 	name_short: "Gustus M."
 	name_imperial: "Gustus"
@@ -57,13 +57,22 @@
 		market_price_per_kg_auto: 4.661017
 		market_supply_initial_ratio: 0.403
 		
-		industries_produce: agricultural, food, kobolds, biology
-		industries_consume: food, hospitality, retail, labor, kobolds, military, slaves, penal
+		industries_produce: agricultural, biology, food, kobolds
+		industries_consume: military, food, hospitality, slaves, labor, kobolds, retail, penal
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: farm
-		buildings_consume: bar, hotel, barracks, labor_camp, prison, slum, hospital, market
+		buildings_produce: walls, labor_camp, slum, lumber_mill, farm
+		buildings_consume: hotel, hospital, prison, labor_camp, slum, bar, barracks, market
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: overgrown, wilderness, rural, agricultural
-		categories_consume: residential, urban, military, developing, penal, commercial
+		categories_produce: wilderness, overgrown, agricultural, rural
+		categories_consume: military, commercial, residential, penal, urban, developing
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

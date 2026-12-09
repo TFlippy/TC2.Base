@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "MG-20.4mm/HV Ammo"
 	name_short: "MG-20.4mm/HV"
 	description:
@@ -66,14 +66,23 @@
 		market_price_per_kg_auto: 225.000
 		market_supply_initial_ratio: 0.463
 		
-		industries_produce: munitions, weapons, military, manufacturing, metallurgy
-		industries_consume: military, security, mercenary, weapons, criminal, exploration
+		industries_produce: manufacturing, metallurgy, military, munitions, weapons
+		industries_consume: military, hunting, colonization, exploration, security, mercenary, criminal, weapons
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: factory, arsenal, manufactory, metalworks
-		buildings_consume: barracks, bunker, checkpoint, arsenal, walls, constabulary, airport
+		buildings_produce: factory, manufactory, arsenal, metalworks
+		buildings_consume: bunker, airport, walls, constabulary, checkpoint, barracks, arsenal
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, military, mechanized, advanced
-		categories_consume: military, border, warzone, rebel, fortified, secure, powerful, dangerous
+		categories_produce: military, industrial, advanced, mechanized
+		categories_consume: military, border, rebel, secure, fortified, powerful, warzone, dangerous
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	ammo:

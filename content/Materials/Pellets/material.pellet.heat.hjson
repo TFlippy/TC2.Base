@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "EC-TH Pellets"
 	name_short: "EC-TH Pt."
 	name_imperial: "Tepehlo-Arkpelet"
@@ -75,13 +75,22 @@
 		market_price_per_kg_auto: 53.34082
 		market_supply_initial_ratio: 0.922
 		
-		industries_produce: arcane, high_tech, research, power
-		industries_consume: power, arcane, metallurgy, manufacturing, military, chemical, research
+		industries_produce: high_tech, power, arcane, research, experimental
+		industries_consume: manufacturing, metallurgy, chemical, power, military, arcane, research
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: essenceworks, laboratory, manufactory
-		buildings_consume: power_plant, foundry, steel_mill, essenceworks, factory, phlogiston, glassworks
+		buildings_produce: manufactory, laboratory, essenceworks
+		buildings_consume: factory, power_plant, foundry, phlogiston, essenceworks, steel_mill, glassworks
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: magitech, advanced, innovative
-		categories_consume: magitech, industrial, advanced, mechanized
+		categories_consume: industrial, magitech, advanced, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

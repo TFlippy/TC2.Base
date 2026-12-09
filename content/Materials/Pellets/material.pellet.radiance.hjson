@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "EC-RD Pellets"
 	name_short: "EC-RD Pt."
 	name_imperial: "Radio-Arkpelet"
@@ -75,13 +75,22 @@
 		market_price_per_kg_auto: 78.60752
 		market_supply_initial_ratio: 0.245
 		
-		industries_produce: arcane, high_tech, research, luxury
-		industries_consume: arcane, entertainment, telecommunications, high_tech, military, research, luxury, security
+		industries_produce: high_tech, arcane, research, engineering, experimental
+		industries_consume: telecommunications, high_tech, military, entertainment, arcane, research, security, luxury
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: essenceworks, laboratory, manufactory
-		buildings_consume: theatre, laboratory, essenceworks, transmitter, lighthouse, tower, hotel
+		buildings_produce: manufactory, laboratory, essenceworks
+		buildings_consume: hotel, tower, lighthouse, theatre, laboratory, essenceworks, transmitter
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: magitech, advanced, innovative, wealthy
-		categories_consume: magitech, wealthy, advanced, modern, urban, commercial
+		categories_produce: magitech, wealthy, advanced, innovative
+		categories_consume: commercial, urban, magitech, wealthy, advanced, modern
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

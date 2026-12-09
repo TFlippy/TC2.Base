@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Cement"
 	name_short: "Cement"
 	name_imperial: "Cementus"
@@ -61,13 +61,22 @@
 		market_price_per_kg_auto: 9.924242
 		market_supply_initial_ratio: 0.933
 		
-		industries_produce: manufacturing, chemical, construction, low_tech
-		industries_consume: construction, real_estate, military, engineering, colonization, labor
+		industries_produce: mining, manufacturing, low_tech, chemical, construction
+		industries_consume: military, construction, labor, real_estate, colonization, engineering
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: factory, manufactory, brickworks
-		buildings_consume: skyscraper, apartments, bunker, walls, warehouse
+		buildings_consume: warehouse, bunker, skyscraper, walls, apartments
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: industrial, urban, modern, mechanized
 		categories_consume: military, industrial, residential, urban, developing, fortified, expansive
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

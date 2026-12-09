@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "SG-20.4mm Crapshot"
 	name_short: "SG-20.4mm/Crap"
 	description:
@@ -66,14 +66,23 @@
 		market_price_per_kg_auto: 11.36364
 		market_supply_initial_ratio: 0.077
 		
-		industries_produce: scrap, low_tech, munitions, manufacturing
-		industries_consume: criminal, hunting, entertainment, labor, security
+		industries_produce: manufacturing, low_tech, scrap, munitions
+		industries_consume: hunting, entertainment, tourism, slaves, labor, kobolds, security, criminal
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: scrapyard, manufactory, factory
-		buildings_consume: black_market, slum, bar, labor_camp, circus
+		buildings_produce: factory, manufactory, scrapyard
+		buildings_consume: labor_camp, slum, bar, black_market, circus
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: decrepit, urban, lawless, developing, industrial
-		categories_consume: lawless, criminal, decrepit, rural, frontier, wasteland, developing
+		categories_produce: industrial, urban, decrepit, lawless, developing
+		categories_consume: wasteland, criminal, decrepit, lawless, frontier, developing, rural
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	ammo:

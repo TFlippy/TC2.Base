@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "SG-20.4mm/BT Slug"
 	name_short: "SG-20.4mm/BT"
 	description:
@@ -66,14 +66,23 @@
 		market_price_per_kg_auto: 94.73685
 		market_supply_initial_ratio: 0.254
 		
-		industries_produce: munitions, weapons, manufacturing, low_tech
-		industries_consume: security, penal, mercenary, military, criminal, entertainment
+		industries_produce: manufacturing, low_tech, munitions, weapons
+		industries_consume: military, entertainment, tourism, hospitality, slaves, labor, kobolds, education, security, mercenary, criminal, propaganda, penal
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: factory, manufactory, arsenal
-		buildings_consume: constabulary, prison, checkpoint, barracks, customs, black_market
+		buildings_consume: prison, constabulary, checkpoint, customs, barracks, black_market
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, urban, regulated, authoritarian
-		categories_consume: penal, secure, authoritarian, urban, regulated, lawless, criminal, administrative
+		categories_produce: industrial, urban, authoritarian, regulated
+		categories_consume: penal, criminal, urban, administrative, lawless, secure, authoritarian, regulated
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	ammo:

@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Nitroglycerine"
 	name_short: "NTG"
 	name_imperial: "Nitroglycerin"
@@ -67,14 +67,23 @@
 		market_price_per_kg_auto: 164.3766
 		market_supply_initial_ratio: 0.469
 		
-		industries_produce: munitions, chemical, mining
-		industries_consume: munitions, mining, construction, military, criminal, security, railway
+		industries_produce: mining, chemical, military, munitions, weapons, beverage
+		industries_consume: mining, military, construction, security, munitions, railway, criminal
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: factory, laboratory, arsenal
-		buildings_consume: mine, quarry, arsenal, bunker, factory, minefield
+		buildings_consume: factory, bunker, minefield, mine, arsenal, quarry
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, advanced, military
-		categories_consume: military, industrial, frontier, warzone, rebel, lawless
+		categories_produce: military, industrial, advanced
+		categories_consume: military, industrial, rebel, lawless, frontier, warzone
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Info regarding relations of other materials towards this material.

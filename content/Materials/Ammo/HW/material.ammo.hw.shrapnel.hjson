@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "HW-106.7mm/SP Shell"
 	name_short: "HW-106.7mm/SP"
 	description:
@@ -64,14 +64,23 @@
 		market_price_per_kg_auto: 41.42857
 		market_supply_initial_ratio: 0.447
 		
-		industries_produce: munitions, weapons, military, manufacturing, metallurgy
-		industries_consume: military, naval, weapons, mercenary, security
+		industries_produce: manufacturing, metallurgy, military, munitions, weapons
+		industries_consume: military, hunting, security, mercenary, weapons, naval
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: arsenal, factory, manufactory, metalworks
-		buildings_consume: artillery, bunker, arsenal, barracks, walls, minefield
+		buildings_produce: factory, manufactory, arsenal, metalworks
+		buildings_consume: bunker, minefield, artillery, walls, barracks, arsenal
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: military, industrial, mechanized, powerful
-		categories_consume: military, warzone, fortified, border, rebel, powerful, dangerous
+		categories_produce: military, industrial, powerful, mechanized
+		categories_consume: military, border, rebel, fortified, powerful, warzone, dangerous
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	ammo:

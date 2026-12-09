@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "SG-20.4mm/EMT Slug"
 	name_short: "SG-20.4mm/EMT"
 	description:
@@ -66,14 +66,23 @@
 		market_price_per_kg_auto: 600.000
 		market_supply_initial_ratio: 0.455
 		
-		industries_produce: munitions, weapons, experimental, high_tech, research, arcane
-		industries_consume: military, mercenary, security, weapons, research, experimental
+		industries_produce: manufacturing, high_tech, arcane, research, munitions, engineering, weapons, experimental
+		industries_consume: military, research, security, mercenary, weapons, experimental
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: arsenal, laboratory, factory, essenceworks
-		buildings_consume: barracks, bunker, arsenal, checkpoint, laboratory, constabulary
+		buildings_produce: factory, laboratory, arsenal, essenceworks
+		buildings_consume: bunker, constabulary, checkpoint, laboratory, barracks, arsenal
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: advanced, innovative, magitech, military
-		categories_consume: military, warzone, advanced, innovative, powerful, secure, dangerous
+		categories_produce: military, magitech, advanced, innovative
+		categories_consume: military, advanced, secure, innovative, powerful, warzone, dangerous
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	ammo:

@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "EC-MT Pellets"
 	name_short: "EC-MT Pt."
 	name_imperial: "Moto-Arkpelet"
@@ -75,13 +75,22 @@
 		market_price_per_kg_auto: 95.452
 		market_supply_initial_ratio: 0.452
 		
-		industries_produce: arcane, high_tech, research, engineering
-		industries_consume: arcane, engineering, automotive, aviation, power, military, railway, high_tech, manufacturing, research
+		industries_produce: high_tech, scrap, arcane, research, engineering, experimental
+		industries_consume: manufacturing, high_tech, automotive, power, military, arcane, research, railway, engineering, aviation
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: essenceworks, laboratory, manufactory
-		buildings_consume: factory, essenceworks, airport, trainyard, manufactory, laboratory
+		buildings_produce: manufactory, laboratory, essenceworks
+		buildings_consume: factory, airport, trainyard, manufactory, laboratory, essenceworks
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: magitech, advanced, mechanized
-		categories_consume: magitech, mechanized, advanced, modern, military, industrial
+		categories_consume: military, industrial, magitech, advanced, modern, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

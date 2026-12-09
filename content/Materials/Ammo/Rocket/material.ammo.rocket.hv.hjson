@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "RG-68.1mm/HV Rocket"
 	name_short: "RG-68.1mm/HV"
 	description:
@@ -69,14 +69,23 @@
 		market_price_per_kg_auto: 102.9412
 		market_supply_initial_ratio: 0.516
 		
-		industries_produce: munitions, weapons, military, chemical, high_tech
-		industries_consume: military, mercenary, weapons, security, aviation
+		industries_produce: manufacturing, high_tech, chemical, military, munitions, weapons
+		industries_consume: agricultural, military, colonization, exploration, security, mercenary, weapons, aviation
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: arsenal, factory, manufactory
-		buildings_consume: barracks, bunker, arsenal, checkpoint, airport, artillery
+		buildings_produce: factory, manufactory, arsenal
+		buildings_consume: bunker, airport, artillery, checkpoint, barracks, arsenal
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: military, industrial, advanced, mechanized
-		categories_consume: military, warzone, rebel, border, fortified, powerful, dangerous
+		categories_consume: military, border, rebel, fortified, powerful, warzone, dangerous
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	ammo:

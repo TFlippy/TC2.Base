@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "EC-FU Pellets"
 	name_short: "EC-FU Pt."
 	name_imperial: "Fusk-Arkpelet"
@@ -75,13 +75,22 @@
 		market_price_per_kg_auto: 18.52892
 		market_supply_initial_ratio: 0.449
 		
-		industries_produce: arcane, research, scrap
-		industries_consume: scrap, arcane, research, experimental, chemical
+		industries_produce: scrap, arcane, research, experimental
+		industries_consume: scrap, chemical, arcane, research, experimental
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: essenceworks, laboratory, scrapyard, landfill
-		buildings_consume: scrapyard, landfill, laboratory, essenceworks, phlogiston
+		buildings_produce: laboratory, scrapyard, landfill, essenceworks
+		buildings_consume: laboratory, scrapyard, landfill, phlogiston, essenceworks
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: magitech, advanced, polluted
-		categories_consume: wasteland, abandoned, polluted, magitech
+		categories_consume: wasteland, abandoned, magitech, polluted
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

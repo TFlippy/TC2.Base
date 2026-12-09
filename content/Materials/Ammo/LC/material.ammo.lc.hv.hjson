@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "LC-9.4mm/HV Ammo"
 	name_short: "LC-9.4mm/HV"
 	description:
@@ -66,14 +66,23 @@
 		market_price_per_kg_auto: 500.000
 		market_supply_initial_ratio: 0.563
 		
-		industries_produce: munitions, weapons, manufacturing, metallurgy, military
-		industries_consume: military, security, mercenary, criminal, weapons, exploration
+		industries_produce: manufacturing, metallurgy, military, munitions, weapons
+		industries_consume: military, exploration, security, mercenary, criminal, weapons
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: factory, arsenal, manufactory, metalworks
-		buildings_consume: barracks, constabulary, checkpoint, bunker, arsenal, black_market, customs
+		buildings_produce: factory, manufactory, arsenal, metalworks
+		buildings_consume: bunker, constabulary, checkpoint, customs, barracks, arsenal, black_market
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, military, urban, mechanized, advanced
-		categories_consume: military, border, frontier, lawless, criminal, rebel, warzone, secure
+		categories_produce: military, industrial, urban, advanced, mechanized
+		categories_consume: military, border, rebel, criminal, lawless, frontier, secure, warzone
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	ammo:

@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Paxilon Hydrochlorate"
 	name_short: "Paxilon"
 	name_imperial: "Paxilon"
@@ -64,13 +64,22 @@
 		market_price_per_kg_auto: 712.0501
 		market_supply_initial_ratio: 0.280
 		
-		industries_produce: pharmaceutical, chemical, medical, experimental
-		industries_consume: medical, pharmaceutical, penal, security, military, criminal
+		industries_produce: high_tech, chemical, research, pharmaceutical, medical, experimental
+		industries_consume: military, security, pharmaceutical, medical, criminal, penal
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: laboratory, factory
-		buildings_consume: hospital, laboratory, prison, bunker, black_market
+		buildings_produce: factory, laboratory
+		buildings_consume: bunker, hospital, prison, laboratory, black_market
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: advanced, urban, innovative
-		categories_consume: urban, penal, secure, military, criminal, authoritarian
+		categories_produce: urban, advanced, innovative
+		categories_consume: military, penal, criminal, urban, secure, authoritarian
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

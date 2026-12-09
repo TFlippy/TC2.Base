@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	$note:
 		'''
 		- Hexagonal prism shape, roughly 4.3cm wide, 5cm high, with each side being about 2.15cm
@@ -80,14 +80,23 @@
 		market_price_per_kg_auto: 11.22965
 		market_supply_initial_ratio: 0.732
 		
-		industries_produce: metallurgy, manufacturing, arcane, high_tech
-		industries_consume: arcane, high_tech, manufacturing, research, engineering, military, munitions, weapons
+		industries_produce: financial, manufacturing, high_tech, metallurgy, scrap, arcane, engineering
+		industries_consume: manufacturing, high_tech, military, arcane, research, munitions, engineering, weapons
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: foundry, metalworks, manufactory, essenceworks
-		buildings_consume: essenceworks, laboratory, factory, arsenal, manufactory
+		buildings_produce: foundry, manufactory, metalworks, essenceworks
+		buildings_consume: factory, manufactory, laboratory, arsenal, essenceworks
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: industrial, magitech, advanced, mechanized
-		categories_consume: magitech, advanced, industrial, military, innovative
+		categories_consume: military, industrial, magitech, advanced, innovative
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Info regarding relations of other materials towards this material.

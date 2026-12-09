@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "MG-20.4mm/AP Ammo"
 	name_short: "MG-20.4mm/AP"
 	description:
@@ -66,14 +66,23 @@
 		market_price_per_kg_auto: 231.5789
 		market_supply_initial_ratio: 0.193
 		
-		industries_produce: munitions, weapons, military, metallurgy, high_tech
-		industries_consume: military, mercenary, weapons, security, research
+		industries_produce: manufacturing, high_tech, metallurgy, military, munitions, weapons
+		industries_consume: military, research, security, mercenary, weapons
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: arsenal, factory, metalworks, laboratory
-		buildings_consume: barracks, bunker, arsenal, checkpoint, walls
+		buildings_produce: factory, laboratory, arsenal, metalworks
+		buildings_consume: bunker, walls, checkpoint, barracks, arsenal
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: military, advanced, industrial, mechanized, powerful
-		categories_consume: military, warzone, fortified, border, powerful, authoritarian, dangerous
+		categories_produce: military, industrial, advanced, powerful, mechanized
+		categories_consume: military, border, fortified, powerful, warzone, authoritarian, dangerous
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	ammo:

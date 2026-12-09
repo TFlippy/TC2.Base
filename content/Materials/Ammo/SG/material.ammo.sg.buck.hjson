@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "SG-20.4mm Buckshot"
 	name_short: "SG-20.4mm/Buck"
 	description:
@@ -61,14 +61,23 @@
 		market_price_per_kg_auto: 145.8333
 		market_supply_initial_ratio: 0.749
 		
-		industries_produce: munitions, weapons, manufacturing, hunting, low_tech
-		industries_consume: security, military, mercenary, hunting, criminal, penal, weapons
+		industries_produce: manufacturing, low_tech, hunting, munitions, weapons
+		industries_consume: agricultural, military, hunting, colonization, exploration, security, mercenary, criminal, weapons, penal
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: factory, manufactory, arsenal
-		buildings_consume: constabulary, checkpoint, barracks, bunker, prison, black_market, walls
+		buildings_consume: bunker, walls, prison, constabulary, checkpoint, barracks, black_market
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, urban, military, developing
-		categories_consume: frontier, lawless, border, rebel, criminal, secure, military, dangerous, warzone
+		categories_produce: military, industrial, urban, developing
+		categories_consume: military, border, rebel, criminal, lawless, frontier, secure, warzone, dangerous
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	ammo:

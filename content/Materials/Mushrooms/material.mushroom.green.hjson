@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Pradedus Mushrooms"
 	name_short: "Pradedus M."
 	name_imperial: "Pradedus"
@@ -57,13 +57,22 @@
 		market_price_per_kg_auto: 28.42466
 		market_supply_initial_ratio: 0.323
 		
-		industries_produce: biology, kobolds, agricultural
-		industries_consume: pharmaceutical, chemical, medical, kobolds, biology, research
+		industries_produce: agricultural, biology, kobolds
+		industries_consume: chemical, biology, kobolds, research, pharmaceutical, medical
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: farm
-		buildings_consume: laboratory, hospital, factory, essenceworks
+		buildings_produce: walls, mine, slum, school, subway, farm
+		buildings_consume: factory, hospital, laboratory, essenceworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: overgrown, wilderness, infested, rural, forested
-		categories_consume: advanced, modern, urban, military, innovative, developing
+		categories_produce: wilderness, overgrown, infested, rural, forested
+		categories_consume: military, urban, advanced, developing, innovative, modern
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

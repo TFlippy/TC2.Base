@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "HW-106.7mm/AP Shell"
 	name_short: "HW-106.7mm/AP"
 	description:
@@ -64,14 +64,23 @@
 		market_price_per_kg_auto: 48.800
 		market_supply_initial_ratio: 0.074
 		
-		industries_produce: munitions, weapons, military, high_tech, metallurgy, experimental
-		industries_consume: military, naval, weapons, research, engineering
+		industries_produce: manufacturing, high_tech, metallurgy, military, munitions, weapons, experimental
+		industries_consume: military, research, engineering, weapons, naval
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: arsenal, factory, metalworks, laboratory
-		buildings_consume: artillery, bunker, arsenal, docks, walls
+		buildings_produce: factory, laboratory, arsenal, metalworks
+		buildings_consume: bunker, artillery, docks, walls, arsenal
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: military, advanced, powerful, innovative, mechanized
-		categories_consume: military, warzone, fortified, powerful, authoritarian, coastal, advanced
+		categories_produce: military, advanced, innovative, powerful, mechanized
+		categories_consume: military, advanced, fortified, coastal, powerful, warzone, authoritarian
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	ammo:

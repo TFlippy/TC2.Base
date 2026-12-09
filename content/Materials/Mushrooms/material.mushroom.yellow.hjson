@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Sejrus Mushrooms"
 	name_short: "Sejrus M."
 	name_imperial: "Sejrus"
@@ -57,14 +57,23 @@
 		market_price_per_kg_auto: 9.72973
 		market_supply_initial_ratio: 0.263
 		
-		industries_produce: biology, kobolds, agricultural
-		industries_consume: chemical, metallurgy, mining, manufacturing, munitions, power, research, kobolds
+		industries_produce: agricultural, biology, kobolds, colonization, exploration
+		industries_consume: mining, manufacturing, metallurgy, chemical, power, kobolds, research, munitions
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: farm
-		buildings_consume: laboratory, factory, refinery, mine, metalworks, arsenal
+		buildings_produce: walls, slum, farm, scrapyard, landfill
+		buildings_consume: factory, refinery, mine, laboratory, arsenal, metalworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: overgrown, infested, wilderness, uncharted
-		categories_consume: industrial, mechanized, military, modern, expansive, developing
+		categories_produce: wilderness, overgrown, infested, uncharted
+		categories_consume: military, industrial, developing, modern, expansive, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Info regarding relations of other materials towards this material.

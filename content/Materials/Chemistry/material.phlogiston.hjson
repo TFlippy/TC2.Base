@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	$note:
 		'''
 		- Obtained through the ancient phlogiston pipelines
@@ -65,20 +65,38 @@
 	
 	commodity:
 	{
-		flags: none
-		categories: chemicals, refined, artificial, arcane, fuel, energy, consumer, industrial
+		flags: subsidized, standard
+		categories: chemicals, refined, artificial, arcane, construction_materials, fuel, energy, dangerous, consumer, industrial
 		
 		market_price: 35.000
 		market_price_per_kg_auto: 61.18881
 		market_supply_initial_ratio: 0.991
+		market_refill_rate_mult: 0.370
 		
-		industries_produce: high_tech, power, arcane, engineering, experimental
+		industries_produce: high_tech, scrap, power, experimental
+		industries_consume: manufacturing, high_tech, metallurgy, chemical, automotive, power, military, arcane, construction, research, colonization, munitions, railway, engineering, weapons, experimental, aviation, naval, jewelry
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: phlogiston
-		buildings_buy: factory, hospital, airport, trainyard, power_plant, docks, prison, labor_camp, foundry, manufactory, refinery, checkpoint, laboratory, university, school, bar, train_station, farm, exchange, arsenal, scrapyard, black_market, brewery, metalworks, circus, market, fuel_depot, essenceworks, brickworks, steel_mill, bakery, glassworks
-		buildings_sell: airport, trainyard, checkpoint, bar, train_station, exchange, black_market, phlogiston, market, fuel_depot, essenceworks
+		buildings_consume: factory, airport, trainyard, power_plant, docks, lighthouse, foundry, manufactory, refinery, laboratory, university, subway, train_station, metalworks, circus, fuel_depot, essenceworks, brickworks, steel_mill, bakery, glassworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: magitech, advanced, powerful, ancient
+		categories_produce: magitech, advanced, powerful, mechanized, ancient
+		categories_consume: military, industrial, urban, magitech, wealthy, advanced, innovative, powerful, modern, mechanized, airship
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.188
+		transportability: 0.720
+		reusability: 0.002
+		complexity: 0.619
+		rarity: 0.525
+		tech: 0.688
 	}
 	
 	fuel:
