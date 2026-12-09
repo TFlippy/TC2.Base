@@ -56,5 +56,14 @@
 		market_price: 7.800
 		market_price_per_kg_auto: 16.250
 		market_supply_initial_ratio: 0.299
+		
+		industries_produce: hunting, biology, agricultural, kobolds
+		industries_consume: low_tech, manufacturing, military, weapons, chemical, arcane, kobolds
+		
+		buildings_produce: farm, zoo
+		buildings_consume: manufactory, factory, arsenal, laboratory, essenceworks
+		
+		categories_produce: wilderness, infested, rural, overgrown, uncharted
+		categories_consume: military, frontier, developing, industrial, magitech
 	}
 }

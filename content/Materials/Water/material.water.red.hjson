@@ -69,6 +69,15 @@
 		
 		market_price: 5.500
 		market_price_per_kg_auto: 4.414125
+		
+		industries_produce: beverage, food, chemical, arcane
+		industries_consume: hospitality, beverage, luxury, entertainment, criminal, tourism, retail
+		
+		buildings_produce: brewery, factory, refinery
+		buildings_consume: bar, hotel, theatre, circus, market
+		
+		categories_produce: industrial, polluted, magitech, wasteland
+		categories_consume: commercial, wealthy, urban, mercantile, frontier
 	}
 	
 	// Info regarding relations of other materials towards this material.

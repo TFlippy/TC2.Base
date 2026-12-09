@@ -57,6 +57,15 @@
 		
 		market_price: 0.200
 		market_price_per_kg_auto: 0.277778
+		
+		industries_produce: agricultural, labor, low_tech, construction, mining
+		industries_consume: agricultural, construction, low_tech, military, colonization, biology, kobolds
+		
+		buildings_produce: farm, labor_camp, quarry, mine
+		buildings_consume: farm, walls, bunker, minefield, zoo
+		
+		categories_produce: rural, agricultural, wilderness, overgrown, excavated, frontier
+		categories_consume: agricultural, rural, military, developing, fortified, frontier
 	}
 	
 	// Damage-based conversions.

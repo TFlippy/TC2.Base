@@ -66,6 +66,15 @@
 		market_price: 57.100
 		market_price_per_kg_auto: 87.44257
 		market_supply_initial_ratio: 0.431
+		
+		industries_produce: chemical, military, experimental
+		industries_consume: military, munitions, aviation, research, power, experimental, criminal
+		
+		buildings_produce: refinery, laboratory, arsenal
+		buildings_consume: arsenal, airport, laboratory, bunker, artillery
+		
+		categories_produce: industrial, advanced, military
+		categories_consume: military, advanced, innovative, secure, warzone
 	}
 	
 	fuel:

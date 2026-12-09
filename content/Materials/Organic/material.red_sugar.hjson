@@ -71,6 +71,15 @@
 		market_price: 47.400
 		market_price_per_kg_auto: 82.29167
 		market_supply_initial_ratio: 0.241
+		
+		industries_produce: chemical, agricultural, food, biology
+		industries_consume: chemical, munitions, military, pharmaceutical, food, hospitality, luxury, retail, medical
+		
+		buildings_produce: farm, laboratory, factory
+		buildings_consume: laboratory, factory, arsenal, bakery, market, hospital
+		
+		categories_produce: industrial, rural, agricultural, magitech
+		categories_consume: military, industrial, wealthy, urban, advanced, commercial
 	}
 	
 	// Info regarding relations of other materials towards this material.

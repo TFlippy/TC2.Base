@@ -65,6 +65,15 @@
 		market_price: 84.000
 		market_price_per_kg_auto: 600.000
 		market_supply_initial_ratio: 0.455
+		
+		industries_produce: munitions, weapons, experimental, high_tech, research, arcane
+		industries_consume: military, mercenary, security, weapons, research, experimental
+		
+		buildings_produce: arsenal, laboratory, factory, essenceworks
+		buildings_consume: barracks, bunker, arsenal, checkpoint, laboratory, constabulary
+		
+		categories_produce: advanced, innovative, magitech, military
+		categories_consume: military, warzone, advanced, innovative, powerful, secure, dangerous
 	}
 	
 	ammo:

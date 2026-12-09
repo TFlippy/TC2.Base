@@ -76,6 +76,9 @@
 		market_price_per_kg_auto: 16.000
 		market_supply_initial_ratio: 1.000
 		
+		industries_produce: financial, administrative, criminal, trading
+		industries_consume: financial, retail, wholesale, trading, hospitality, entertainment, mercenary, criminal, real_estate
+		
 		buildings_produce: black_market, bank
 		buildings_consume: customs, exchange, black_market, market, bank
 		

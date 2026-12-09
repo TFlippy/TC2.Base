@@ -63,5 +63,14 @@
 		market_price: 9.690
 		market_price_per_kg_auto: 44.24657
 		market_supply_initial_ratio: 0.865
+		
+		industries_produce: chemical, manufacturing, power
+		industries_consume: manufacturing, automotive, railway, engineering, mining, military, metallurgy, entertainment, aviation
+		
+		buildings_produce: refinery, factory
+		buildings_consume: factory, trainyard, manufactory, mine, docks, train_station, metalworks
+		
+		categories_produce: industrial, urban, mechanized
+		categories_consume: industrial, mechanized, military, modern, urban, expansive
 	}
 }

@@ -116,6 +116,15 @@
 		market_price: 413.000
 		market_price_per_kg_auto: 26.34558
 		market_supply_initial_ratio: 0.465
+		
+		industries_produce: mining, exploration, colonization
+		industries_consume: metallurgy, financial, jewelry, luxury, trading, high_tech
+		
+		buildings_produce: mine, quarry, labor_camp
+		buildings_consume: foundry, metalworks, bank, exchange
+		
+		categories_produce: wilderness, frontier, excavated, uncharted
+		categories_consume: wealthy, financial, commercial, mercantile
 	}
 	
 	// Info regarding relations of other materials towards this material.

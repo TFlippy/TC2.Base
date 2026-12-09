@@ -59,5 +59,14 @@
 		
 		market_price: 19.400
 		market_price_per_kg_auto: 37.30769
+		
+		industries_produce: chemical, mining, food
+		industries_consume: chemical, metallurgy, food, medical, textile, pharmaceutical, power
+		
+		buildings_produce: refinery, mine, factory
+		buildings_consume: metalworks, factory, laboratory, bakery, foundry, hospital
+		
+		categories_produce: industrial, wasteland, excavated
+		categories_consume: industrial, urban, commercial, residential
 	}
 }

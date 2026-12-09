@@ -66,5 +66,14 @@
 		market_price: 53.000
 		market_price_per_kg_auto: 76.14943
 		market_supply_initial_ratio: 0.586
+		
+		industries_produce: chemical, pharmaceutical, research
+		industries_consume: medical, pharmaceutical, military, aviation, textile, research, munitions
+		
+		buildings_produce: refinery, laboratory, factory
+		buildings_consume: hospital, laboratory, arsenal, factory, airport
+		
+		categories_produce: advanced, industrial, modern
+		categories_consume: advanced, military, urban, modern, innovative
 	}
 }

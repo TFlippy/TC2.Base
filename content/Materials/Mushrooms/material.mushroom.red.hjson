@@ -62,6 +62,15 @@
 		market_price: 1.400
 		market_price_per_kg_auto: 6.730769
 		market_supply_initial_ratio: 0.158
+		
+		industries_produce: biology, kobolds, agricultural
+		industries_consume: chemical, munitions, military, weapons, power, aviation, research, kobolds
+		
+		buildings_produce: farm
+		buildings_consume: laboratory, factory, refinery, arsenal, phlogiston
+		
+		categories_produce: overgrown, infested, wilderness, uncharted
+		categories_consume: military, industrial, warzone, advanced, mechanized, modern
 	}
 	
 	// Info regarding relations of other materials towards this material.

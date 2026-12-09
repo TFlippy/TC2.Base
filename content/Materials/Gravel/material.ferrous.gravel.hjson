@@ -55,5 +55,14 @@
 		
 		market_price: 1.000
 		market_price_per_kg_auto: 0.905797
+		
+		industries_produce: mining, metallurgy, scrap
+		industries_consume: metallurgy, construction, scrap, low_tech
+		
+		buildings_produce: mine, quarry, scrapyard, landfill
+		buildings_consume: foundry, steel_mill, scrapyard, brickworks
+		
+		categories_produce: industrial, polluted, wasteland, abandoned
+		categories_consume: industrial, developing, mechanized, decrepit
 	}
 }

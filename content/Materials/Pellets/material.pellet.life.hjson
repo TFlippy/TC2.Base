@@ -74,5 +74,14 @@
 		market_price: 100.000
 		market_price_per_kg_auto: 56.14823
 		market_supply_initial_ratio: 0.088
+		
+		industries_produce: arcane, biology, experimental, research, criminal
+		industries_consume: arcane, biology, medical, research, experimental, criminal, pharmaceutical, military
+		
+		buildings_produce: essenceworks, laboratory, black_market
+		buildings_consume: laboratory, hospital, black_market, essenceworks, university, zoo
+		
+		categories_produce: magitech, lawless, criminal, advanced
+		categories_consume: lawless, criminal, magitech, advanced, secure, dangerous
 	}
 }

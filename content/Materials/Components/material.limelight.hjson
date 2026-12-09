@@ -66,6 +66,15 @@
 		market_price_per_kg_auto: 26.90058
 		market_supply_initial_ratio: 0.991
 		
+		industries_produce: manufacturing, arcane, chemical, high_tech
+		industries_consume: entertainment, military, mining, exploration, security, hospitality, railway, media
+		
+		buildings_produce: factory, manufactory, essenceworks
+		buildings_consume: theatre, bar, hotel, lighthouse, mine, circus, bunker, trainyard
+		
+		categories_produce: industrial, magitech, advanced, modern
+		categories_consume: urban, commercial, wealthy, military, frontier, developing, magitech, coastal
+		
 		availability: 0.974
 	}
 	

@@ -66,6 +66,15 @@
 		
 		market_price: 5.800
 		market_price_per_kg_auto: 8.504399
+		
+		industries_produce: mining, exploration, colonization
+		industries_consume: power, metallurgy, manufacturing, chemical, railway, naval, military
+		
+		buildings_produce: mine, borehole, labor_camp, quarry
+		buildings_consume: power_plant, foundry, steel_mill, refinery, factory, trainyard, metalworks
+		
+		categories_produce: frontier, wilderness, excavated, developing
+		categories_consume: industrial, urban, mechanized, modern, developing, expansive, military
 	}
 	
 	fuel:

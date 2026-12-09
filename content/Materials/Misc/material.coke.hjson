@@ -56,6 +56,15 @@
 		
 		market_price: 2.100
 		market_price_per_kg_auto: 3.750
+		
+		industries_produce: metallurgy, mining, chemical, manufacturing
+		industries_consume: metallurgy, power, manufacturing, chemical, railway, munitions
+		
+		buildings_produce: refinery, steel_mill, mine
+		buildings_consume: foundry, steel_mill, metalworks, power_plant, trainyard
+		
+		categories_produce: industrial, polluted, mechanized, excavated
+		categories_consume: industrial, advanced, modern, mechanized, fortified
 	}
 	
 	fuel:

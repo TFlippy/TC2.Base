@@ -71,6 +71,15 @@
 		market_price: 10.210
 		market_price_per_kg_auto: 7.752468
 		market_supply_initial_ratio: 0.139
+		
+		industries_produce: mining, exploration, colonization
+		industries_consume: chemical, munitions, military, weapons, trading, criminal
+		
+		buildings_produce: mine, borehole, quarry
+		buildings_consume: refinery, arsenal, factory, black_market, exchange
+		
+		categories_produce: wasteland, wilderness, frontier, dangerous, uncharted
+		categories_consume: military, criminal, lawless, industrial, mercantile, warzone, rebel
 	}
 	
 	// Damage-based conversions.

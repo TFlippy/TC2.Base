@@ -114,6 +114,15 @@
 		market_price: 4.800
 		market_price_per_kg_auto: 8.556578
 		market_supply_initial_ratio: 0.775
+		
+		industries_produce: logging, manufacturing, low_tech
+		industries_consume: construction, furniture, low_tech, manufacturing, railway, engineering
+		
+		buildings_produce: lumber_mill, factory, manufactory
+		buildings_consume: factory, manufactory, mine, trainyard, warehouse
+		
+		categories_produce: forested, rural, frontier, overgrown, developing
+		categories_consume: developing, rural, frontier, industrial, expansive, urban
 	}
 	
 	fuel:

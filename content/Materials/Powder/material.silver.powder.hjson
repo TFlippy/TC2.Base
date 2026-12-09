@@ -62,5 +62,14 @@
 		market_price: 39.000
 		market_price_per_kg_auto: 42.63562
 		market_supply_initial_ratio: 0.403
+		
+		industries_produce: mining, metallurgy, jewelry
+		industries_consume: jewelry, financial, luxury, medical, high_tech, entertainment, telecommunications
+		
+		buildings_produce: mine, metalworks, foundry
+		buildings_consume: bank, exchange, manufactory, laboratory, hospital, theatre
+		
+		categories_produce: frontier, excavated, industrial
+		categories_consume: wealthy, financial, commercial, urban, advanced
 	}
 }

@@ -61,5 +61,14 @@
 		market_price: 6.500
 		market_price_per_kg_auto: 7.629108
 		market_supply_initial_ratio: 0.655
+		
+		industries_produce: food, manufacturing, agricultural
+		industries_consume: hospitality, retail, food, military, labor, security
+		
+		buildings_produce: factory, farm
+		buildings_consume: bar, hotel, barracks, labor_camp, market, hospital, prison
+		
+		categories_produce: industrial, urban, agricultural
+		categories_consume: residential, urban, military, commercial, developing
 	}
 }

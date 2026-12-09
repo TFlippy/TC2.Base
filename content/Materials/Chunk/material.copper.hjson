@@ -116,6 +116,15 @@
 		market_price: 122.000
 		market_price_per_kg_auto: 9.755247
 		market_supply_initial_ratio: 0.368
+		
+		industries_produce: mining, exploration, colonization
+		industries_consume: metallurgy, manufacturing, engineering, munitions, telecommunications, power
+		
+		buildings_produce: mine, quarry, labor_camp
+		buildings_consume: foundry, metalworks, factory, manufactory
+		
+		categories_produce: wilderness, frontier, excavated, developing
+		categories_consume: industrial, urban, modern, mechanized, military, developing
 	}
 	
 	// Damage-based conversions.

@@ -62,5 +62,14 @@
 		
 		market_price: 0.300
 		market_price_per_kg_auto: 0.279851
+		
+		industries_produce: fishing, naval, low_tech, logistics
+		industries_consume: chemical, naval, power, fishing, food, manufacturing
+		
+		buildings_produce: docks
+		buildings_consume: refinery, power_plant, docks, factory
+		
+		categories_produce: coastal, wilderness, frontier
+		categories_consume: coastal, industrial, mechanized, urban, developing
 	}
 }

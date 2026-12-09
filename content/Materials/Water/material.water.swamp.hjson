@@ -62,5 +62,13 @@
 		
 		market_price: 0.300
 		market_price_per_kg_auto: 0.23753
+		
+		industries_produce: hunting, labor, low_tech, biology
+		industries_consume: chemical, biology, research, kobolds, pharmaceutical
+		
+		buildings_consume: laboratory, refinery, landfill, zoo, slum
+		
+		categories_produce: overgrown, wilderness, infested, uncharted, dangerous
+		categories_consume: infested, wasteland, lawless, polluted, frontier
 	}
 }

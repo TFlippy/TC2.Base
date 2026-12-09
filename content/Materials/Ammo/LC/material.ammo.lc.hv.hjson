@@ -65,6 +65,15 @@
 		market_price: 5.000
 		market_price_per_kg_auto: 500.000
 		market_supply_initial_ratio: 0.563
+		
+		industries_produce: munitions, weapons, manufacturing, metallurgy, military
+		industries_consume: military, security, mercenary, criminal, weapons, exploration
+		
+		buildings_produce: factory, arsenal, manufactory, metalworks
+		buildings_consume: barracks, constabulary, checkpoint, bunker, arsenal, black_market, customs
+		
+		categories_produce: industrial, military, urban, mechanized, advanced
+		categories_consume: military, border, frontier, lawless, criminal, rebel, warzone, secure
 	}
 	
 	ammo:

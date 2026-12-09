@@ -56,5 +56,14 @@
 		
 		market_price: 6.660
 		market_price_per_kg_auto: 27.40741
+		
+		industries_produce: biology, scrap, chemical
+		industries_consume: biology, military, weapons, chemical, research, experimental, arcane
+		
+		buildings_produce: landfill, scrapyard, zoo
+		buildings_consume: laboratory, arsenal, essenceworks
+		
+		categories_produce: infested, polluted, wasteland, ruined, decrepit
+		categories_consume: warzone, military, magitech, advanced, innovative
 	}
 }

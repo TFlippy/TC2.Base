@@ -65,6 +65,15 @@
 		market_price: 1.000
 		market_price_per_kg_auto: 11.36364
 		market_supply_initial_ratio: 0.077
+		
+		industries_produce: scrap, low_tech, munitions, manufacturing
+		industries_consume: criminal, hunting, entertainment, labor, security
+		
+		buildings_produce: scrapyard, manufactory, factory
+		buildings_consume: black_market, slum, bar, labor_camp, circus
+		
+		categories_produce: decrepit, urban, lawless, developing, industrial
+		categories_consume: lawless, criminal, decrepit, rural, frontier, wasteland, developing
 	}
 	
 	ammo:

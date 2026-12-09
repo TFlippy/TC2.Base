@@ -61,5 +61,14 @@
 		
 		market_price: 0.300
 		market_price_per_kg_auto: 1.153846
+		
+		industries_produce: power, low_tech, metallurgy, labor, scrap
+		industries_consume: agricultural, chemical, construction, scrap, manufacturing, low_tech, kobolds
+		
+		buildings_produce: power_plant, foundry, steel_mill, labor_camp, slum
+		buildings_consume: farm, brickworks, glassworks, landfill, refinery
+		
+		categories_produce: industrial, polluted, warzone, ruined, mechanized
+		categories_consume: agricultural, rural, industrial, developing, frontier
 	}
 }

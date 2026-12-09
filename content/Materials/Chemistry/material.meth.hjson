@@ -60,5 +60,14 @@
 		market_price: 48.800
 		market_price_per_kg_auto: 435.7143
 		market_supply_initial_ratio: 0.369
+		
+		industries_produce: criminal, chemical
+		industries_consume: criminal, entertainment, labor, military, hospitality, mercenary
+		
+		buildings_produce: laboratory, black_market, slum
+		buildings_consume: black_market, slum, bar, labor_camp
+		
+		categories_produce: criminal, lawless, wasteland, decrepit
+		categories_consume: criminal, lawless, urban, frontier, residential
 	}
 }

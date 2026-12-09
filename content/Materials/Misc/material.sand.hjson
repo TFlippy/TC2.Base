@@ -59,5 +59,14 @@
 		
 		market_price: 1.800
 		market_price_per_kg_auto: 1.47541
+		
+		industries_produce: mining, construction, labor, low_tech
+		industries_consume: manufacturing, construction, metallurgy, chemical, military, real_estate
+		
+		buildings_produce: quarry, mine, labor_camp
+		buildings_consume: glassworks, foundry, brickworks, factory, bunker
+		
+		categories_produce: wasteland, excavated, wilderness, coastal, frontier
+		categories_consume: industrial, military, urban, developing, fortified, expansive
 	}
 }

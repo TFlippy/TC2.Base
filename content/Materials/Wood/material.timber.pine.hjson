@@ -107,10 +107,13 @@
 		market_price_per_kg_auto: 3.55723
 		market_supply_initial_ratio: 0.221
 		
+		industries_produce: logging, agricultural, colonization
 		industries_consume: manufacturing, low_tech, construction, labor, colonization, naval
 		
+		buildings_produce: lumber_mill, labor_camp
 		buildings_consume: factory, lumber_mill
 		
+		categories_produce: forested, frontier, wilderness, rural
 		categories_consume: industrial, residential, frontier, agricultural, developing, rural, expansive, forested, mechanized
 	}
 	

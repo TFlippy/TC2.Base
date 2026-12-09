@@ -60,5 +60,14 @@
 		market_price: 26.100
 		market_price_per_kg_auto: 75.21614
 		market_supply_initial_ratio: 0.711
+		
+		industries_produce: munitions, chemical, manufacturing
+		industries_consume: munitions, military, weapons, mining, security, hunting, entertainment, mercenary
+		
+		buildings_produce: factory, arsenal, refinery
+		buildings_consume: arsenal, factory, mine, barracks, bunker, quarry
+		
+		categories_produce: industrial, military, advanced, mechanized
+		categories_consume: military, warzone, industrial, frontier, fortified, rebel
 	}
 }

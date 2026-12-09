@@ -57,6 +57,15 @@
 		market_price: 2.000
 		market_price_per_kg_auto: 5.167959
 		market_supply_initial_ratio: 0.170
+		
+		industries_produce: biology, agricultural, hunting, kobolds
+		industries_consume: food, kobolds, slaves, labor, penal, biology
+		
+		buildings_produce: farm, zoo
+		buildings_consume: labor_camp, prison, slum, zoo, market
+		
+		categories_produce: wilderness, infested, overgrown, rural, uncharted
+		categories_consume: developing, lawless, penal, residential
 	}
 	
 	// Info regarding relations of other materials towards this material.

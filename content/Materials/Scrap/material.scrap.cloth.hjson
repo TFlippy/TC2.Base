@@ -60,6 +60,15 @@
 		market_price: 0.800
 		market_price_per_kg_auto: 2.996255
 		market_supply_initial_ratio: 0.171
+		
+		industries_produce: scrap, textile, labor, military, hospitality
+		industries_consume: textile, scrap, low_tech, kobolds, manufacturing, medical
+		
+		buildings_produce: scrapyard, slum, landfill, labor_camp
+		buildings_consume: paper_mill, scrapyard, factory, slum
+		
+		categories_produce: ruined, abandoned, decrepit, warzone, residential
+		categories_consume: developing, lawless, urban, industrial, residential
 	}
 	
 	// Damage-based conversions.

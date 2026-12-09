@@ -74,6 +74,15 @@
 		market_price_per_kg_auto: 763.986
 		market_supply_initial_ratio: 0.090
 		
+		industries_produce: mining, arcane, exploration, criminal
+		industries_consume: arcane, research, jewelry, experimental, luxury, high_tech, military, weapons
+		
+		buildings_produce: mine, black_market
+		buildings_consume: laboratory, university, essenceworks, arsenal, black_market
+		
+		categories_produce: magitech, ancient, uncharted, excavated, dangerous, lawless
+		categories_consume: magitech, wealthy, powerful, advanced, innovative, criminal, military
+		
 		industries_sell: arcane, research, exploration, criminal, experimental, jewelry
 		
 		buildings_buy: laboratory, university, black_market, circus, essenceworks

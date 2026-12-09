@@ -117,6 +117,15 @@
 		market_price: 55.02228
 		market_price_per_kg_auto: 4.713132
 		market_supply_initial_ratio: 0.330
+		
+		industries_produce: metallurgy, manufacturing, scrap
+		industries_consume: metallurgy, manufacturing, construction, military, engineering, scrap
+		
+		buildings_produce: steel_mill, foundry, scrapyard
+		buildings_consume: foundry, steel_mill, metalworks, factory, scrapyard
+		
+		categories_produce: industrial, mechanized, excavated
+		categories_consume: industrial, military, urban, fortified, mechanized
 	}
 	
 	// Damage-based conversions.

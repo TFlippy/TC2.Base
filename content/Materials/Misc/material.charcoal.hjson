@@ -56,6 +56,15 @@
 		
 		market_price: 1.400
 		market_price_per_kg_auto: 5.833333
+		
+		industries_produce: logging, low_tech, labor, kobolds
+		industries_consume: metallurgy, low_tech, kobolds, chemical, power, food
+		
+		buildings_produce: lumber_mill, labor_camp
+		buildings_consume: foundry, metalworks, steel_mill, bakery, power_plant
+		
+		categories_produce: forested, rural, wilderness, frontier, developing
+		categories_consume: industrial, rural, frontier, developing, residential
 	}
 	
 	fuel:

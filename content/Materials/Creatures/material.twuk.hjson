@@ -62,6 +62,15 @@
 		
 		market_price: 18.800
 		market_price_per_kg_auto: 17.01357
+		
+		industries_produce: hunting, biology, kobolds, textile
+		industries_consume: textile, kobolds, manufacturing, low_tech, military, furniture, medical
+		
+		buildings_produce: zoo, farm
+		buildings_consume: factory, manufactory, hospital, barracks
+		
+		categories_produce: wilderness, infested, overgrown, uncharted
+		categories_consume: industrial, military, developing, frontier
 	}
 	
 	// Info regarding relations of other materials towards this material.

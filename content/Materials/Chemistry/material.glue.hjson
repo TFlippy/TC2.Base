@@ -60,6 +60,15 @@
 		market_price_per_kg_auto: 39.000
 		market_supply_initial_ratio: 0.970
 		
+		industries_produce: chemical, manufacturing, low_tech, hunting
+		industries_consume: manufacturing, construction, furniture, logging, automotive, textile, literature, aviation
+		
+		buildings_produce: factory, refinery, manufactory
+		buildings_consume: factory, manufactory, lumber_mill, paper_mill, warehouse
+		
+		categories_produce: industrial, urban, mechanized
+		categories_consume: industrial, urban, commercial, developing, frontier
+		
 		availability: 0.861
 	}
 	

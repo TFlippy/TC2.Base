@@ -62,5 +62,14 @@
 		
 		market_price: 0.200
 		market_price_per_kg_auto: 0.168919
+		
+		industries_produce: chemical, manufacturing, labor, scrap, low_tech
+		industries_consume: scrap, kobolds, low_tech, chemical, labor
+		
+		buildings_produce: slum, factory, landfill, labor_camp
+		buildings_consume: landfill, scrapyard, slum, refinery
+		
+		categories_produce: polluted, decrepit, ruined, wasteland, industrial, infested
+		categories_consume: abandoned, polluted, wasteland, lawless, decrepit, developing
 	}
 }

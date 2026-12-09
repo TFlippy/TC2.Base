@@ -56,5 +56,14 @@
 		
 		market_price: 3.400
 		market_price_per_kg_auto: 34.000
+		
+		industries_produce: agricultural, tobacco, colonization
+		industries_consume: tobacco, hospitality, retail, military, entertainment, criminal, trading, luxury
+		
+		buildings_produce: farm
+		buildings_consume: bar, hotel, market, theatre, barracks, black_market
+		
+		categories_produce: rural, agricultural, frontier, expansive, developing
+		categories_consume: urban, commercial, military, residential, wealthy, criminal
 	}
 }

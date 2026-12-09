@@ -60,6 +60,15 @@
 		market_price: 7.500
 		market_price_per_kg_auto: 32.6087
 		market_supply_initial_ratio: 0.474
+		
+		industries_produce: mining, chemical
+		industries_consume: chemical, munitions, agricultural, pharmaceutical, metallurgy, textile, arcane, military
+		
+		buildings_produce: mine, refinery, quarry
+		buildings_consume: factory, arsenal, laboratory, farm, essenceworks
+		
+		categories_produce: wasteland, excavated, frontier, polluted
+		categories_consume: industrial, military, agricultural, magitech
 	}
 	
 	// Damage-based conversions.

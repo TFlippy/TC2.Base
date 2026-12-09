@@ -60,5 +60,14 @@
 		
 		market_price: 5.500
 		market_price_per_kg_auto: 13.41463
+		
+		industries_produce: agricultural, scrap, biology
+		industries_consume: agricultural, biology, food, colonization
+		
+		buildings_produce: farm, landfill, scrapyard
+		buildings_consume: farm, zoo
+		
+		categories_produce: rural, agricultural, urban, residential
+		categories_consume: agricultural, rural, overgrown, frontier
 	}
 }

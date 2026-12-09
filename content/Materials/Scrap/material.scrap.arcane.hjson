@@ -60,6 +60,15 @@
 		market_price: 28.600
 		market_price_per_kg_auto: 18.45161
 		market_supply_initial_ratio: 0.248
+		
+		industries_produce: arcane, high_tech, research, experimental, scrap, military
+		industries_consume: arcane, scrap, metallurgy, research, high_tech, experimental, kobolds, criminal
+		
+		buildings_produce: laboratory, scrapyard, essenceworks, arsenal
+		buildings_consume: scrapyard, essenceworks, laboratory, black_market, foundry
+		
+		categories_produce: magitech, advanced, innovative, ruined, abandoned, warzone
+		categories_consume: magitech, innovative, industrial, advanced, lawless
 	}
 	
 	// Info regarding relations of other materials towards this material.

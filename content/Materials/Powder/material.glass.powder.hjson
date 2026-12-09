@@ -60,5 +60,14 @@
 		market_price: 0.350
 		market_price_per_kg_auto: 1.750
 		market_supply_initial_ratio: 0.192
+		
+		industries_produce: manufacturing, scrap, construction
+		industries_consume: scrap, construction, chemical, manufacturing, metallurgy
+		
+		buildings_produce: glassworks, scrapyard, factory, landfill
+		buildings_consume: glassworks, scrapyard, brickworks, factory
+		
+		categories_produce: urban, industrial, ruined, decrepit
+		categories_consume: industrial, developing, urban
 	}
 }

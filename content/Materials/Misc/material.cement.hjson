@@ -60,5 +60,14 @@
 		market_price: 13.100
 		market_price_per_kg_auto: 9.924242
 		market_supply_initial_ratio: 0.933
+		
+		industries_produce: manufacturing, chemical, construction, low_tech
+		industries_consume: construction, real_estate, military, engineering, colonization, labor
+		
+		buildings_produce: factory, manufactory, brickworks
+		buildings_consume: skyscraper, apartments, bunker, walls, warehouse
+		
+		categories_produce: industrial, urban, modern, mechanized
+		categories_consume: military, industrial, residential, urban, developing, fortified, expansive
 	}
 }

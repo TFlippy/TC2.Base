@@ -59,5 +59,14 @@
 		
 		market_price: 2.700
 		market_price_per_kg_auto: 7.500
+		
+		industries_produce: mining, metallurgy
+		industries_consume: manufacturing, metallurgy, engineering, literature, power, education, automotive
+		
+		buildings_produce: mine, quarry, factory
+		buildings_consume: factory, foundry, metalworks, school, paper_mill, university, power_plant
+		
+		categories_produce: excavated, frontier, industrial
+		categories_consume: industrial, mechanized, urban, developing
 	}
 }

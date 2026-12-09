@@ -59,6 +59,15 @@
 		market_price: 1.600
 		market_price_per_kg_auto: 3.525006
 		market_supply_initial_ratio: 0.473
+		
+		industries_produce: agricultural, colonization, food
+		industries_consume: food, alcohol, beverage, hospitality, labor, military, retail
+		
+		buildings_produce: farm
+		buildings_consume: bakery, brewery, farm, zoo, barracks, labor_camp, market
+		
+		categories_produce: agricultural, rural, frontier, expansive
+		categories_consume: residential, urban, military, developing, agricultural, rural
 	}
 	
 	// Damage-based conversions.

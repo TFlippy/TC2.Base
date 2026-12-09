@@ -62,5 +62,14 @@
 		market_price: 5.900
 		market_price_per_kg_auto: 4.275362
 		market_supply_initial_ratio: 0.232
+		
+		industries_produce: scrap, labor, military, construction, mining
+		industries_consume: scrap, low_tech, kobolds, metallurgy, manufacturing
+		
+		buildings_produce: scrapyard, landfill, labor_camp, slum
+		buildings_consume: scrapyard, foundry, metalworks, landfill
+		
+		categories_produce: ruined, abandoned, decrepit, wasteland, warzone, lawless
+		categories_consume: lawless, developing, wasteland, industrial, frontier
 	}
 }

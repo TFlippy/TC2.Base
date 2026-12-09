@@ -165,6 +165,15 @@
 		market_price: 67.609
 		market_price_per_kg_auto: 5.74882
 		market_supply_initial_ratio: 0.881
+		
+		industries_produce: manufacturing, metallurgy
+		industries_consume: automotive, military, construction, railway, engineering, weapons, aviation, naval
+		
+		buildings_produce: steel_mill, foundry, metalworks, factory
+		buildings_consume: factory, manufactory, metalworks, trainyard, docks, warehouse, arsenal
+		
+		categories_produce: industrial, urban, advanced, fortified, modern, excavated, mechanized
+		categories_consume: military, industrial, urban, advanced, fortified, modern, expansive, mechanized
 	}
 	
 	// Damage-based conversions.

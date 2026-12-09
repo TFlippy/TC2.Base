@@ -62,5 +62,14 @@
 		
 		market_price: 0.150
 		market_price_per_kg_auto: 0.223881
+		
+		industries_produce: labor, agricultural, low_tech, kobolds
+		industries_consume: low_tech, construction, kobolds, labor, colonization
+		
+		buildings_produce: labor_camp, slum, farm
+		buildings_consume: slum, walls, brickworks, farm
+		
+		categories_produce: wilderness, rural, overgrown, frontier
+		categories_consume: developing, frontier, rural, lawless
 	}
 }

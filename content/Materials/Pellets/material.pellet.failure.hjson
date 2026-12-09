@@ -74,5 +74,14 @@
 		market_price: 33.000
 		market_price_per_kg_auto: 18.52892
 		market_supply_initial_ratio: 0.449
+		
+		industries_produce: arcane, research, scrap
+		industries_consume: scrap, arcane, research, experimental, chemical
+		
+		buildings_produce: essenceworks, laboratory, scrapyard, landfill
+		buildings_consume: scrapyard, landfill, laboratory, essenceworks, phlogiston
+		
+		categories_produce: magitech, advanced, polluted
+		categories_consume: wasteland, abandoned, polluted, magitech
 	}
 }

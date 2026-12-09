@@ -60,5 +60,14 @@
 		market_price: 1.200
 		market_price_per_kg_auto: 1.818182
 		market_supply_initial_ratio: 0.345
+		
+		industries_produce: labor, low_tech, colonization, kobolds, agricultural
+		industries_consume: labor, low_tech, colonization, kobolds, construction, real_estate
+		
+		buildings_produce: labor_camp, slum, farm
+		buildings_consume: slum, walls, farm, barracks
+		
+		categories_produce: rural, frontier, developing, wasteland, lawless
+		categories_consume: rural, frontier, developing, residential, lawless, wasteland
 	}
 }

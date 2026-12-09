@@ -56,5 +56,14 @@
 		market_price: 1.100
 		market_price_per_kg_auto: 4.661017
 		market_supply_initial_ratio: 0.403
+		
+		industries_produce: agricultural, food, kobolds, biology
+		industries_consume: food, hospitality, retail, labor, kobolds, military, slaves, penal
+		
+		buildings_produce: farm
+		buildings_consume: bar, hotel, barracks, labor_camp, prison, slum, hospital, market
+		
+		categories_produce: overgrown, wilderness, rural, agricultural
+		categories_consume: residential, urban, military, developing, penal, commercial
 	}
 }

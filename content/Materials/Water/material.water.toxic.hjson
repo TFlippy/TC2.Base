@@ -61,5 +61,14 @@
 		
 		market_price: 0.900
 		market_price_per_kg_auto: 0.604027
+		
+		industries_produce: chemical, manufacturing, mining, metallurgy, munitions
+		industries_consume: chemical, scrap, military, weapons, research, criminal
+		
+		buildings_produce: refinery, factory, landfill, mine
+		buildings_consume: refinery, landfill, laboratory, arsenal, scrapyard
+		
+		categories_produce: polluted, industrial, wasteland, ruined, decrepit, warzone
+		categories_consume: industrial, military, wasteland, warzone, polluted, lawless
 	}
 }

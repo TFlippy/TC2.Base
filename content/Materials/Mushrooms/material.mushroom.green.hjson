@@ -56,5 +56,14 @@
 		market_price: 8.300
 		market_price_per_kg_auto: 28.42466
 		market_supply_initial_ratio: 0.323
+		
+		industries_produce: biology, kobolds, agricultural
+		industries_consume: pharmaceutical, chemical, medical, kobolds, biology, research
+		
+		buildings_produce: farm
+		buildings_consume: laboratory, hospital, factory, essenceworks
+		
+		categories_produce: overgrown, wilderness, infested, rural, forested
+		categories_consume: advanced, modern, urban, military, innovative, developing
 	}
 }

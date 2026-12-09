@@ -117,6 +117,15 @@
 		market_price: 158.000
 		market_price_per_kg_auto: 17.60179
 		market_supply_initial_ratio: 0.445
+		
+		industries_produce: metallurgy, manufacturing, high_tech, arcane
+		industries_consume: high_tech, arcane, military, weapons, engineering, aviation, naval, automotive, research, experimental
+		
+		buildings_produce: foundry, metalworks, manufactory, essenceworks
+		buildings_consume: factory, manufactory, arsenal, laboratory, airport, docks
+		
+		categories_produce: industrial, magitech, advanced, modern, innovative
+		categories_consume: military, magitech, advanced, modern, innovative, fortified, powerful
 	}
 	
 	// Damage-based conversions.

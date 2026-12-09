@@ -65,5 +65,14 @@
 		market_price: 31.600
 		market_price_per_kg_auto: 56.02837
 		market_supply_initial_ratio: 0.280
+		
+		industries_produce: chemical, metallurgy, mining
+		industries_consume: chemical, metallurgy, manufacturing, food, textile, medical, research, scrap
+		
+		buildings_produce: refinery, factory, laboratory, metalworks
+		buildings_consume: steel_mill, metalworks, foundry, factory, laboratory, scrapyard, hospital
+		
+		categories_produce: industrial, urban, polluted
+		categories_consume: industrial, advanced, mechanized, polluted
 	}
 }

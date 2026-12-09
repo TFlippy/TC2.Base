@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Steel Sheet"
 	name_short: "St.Sheet"
 	name_imperial: "Stylplat"
@@ -117,6 +117,24 @@
 		market_price: 20.3312
 		market_price_per_kg_auto: 8.6752
 		market_supply_initial_ratio: 0.933
+		
+		industries_produce: manufacturing, metallurgy
+		industries_consume: automotive, military, construction, railway, engineering, weapons, aviation, naval, architecture
+		industries_buy: none
+		industries_sell: none
+		
+		buildings_produce: factory, manufactory
+		buildings_consume: warehouse, factory, trainyard, docks, manufactory, mine, train_station
+		buildings_buy: none
+		buildings_sell: none
+		
+		categories_produce: industrial, urban, advanced, fortified, modern, excavated, mechanized
+		categories_consume: military, industrial, urban, advanced, fortified, modern, expansive, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 		
 		availability: 0.979
 	}

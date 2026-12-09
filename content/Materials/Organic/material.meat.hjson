@@ -60,6 +60,15 @@
 		market_price: 7.000
 		market_price_per_kg_auto: 8.423586
 		market_supply_initial_ratio: 0.186
+		
+		industries_produce: hunting, agricultural, food
+		industries_consume: food, hospitality, retail, labor, military, security, slaves, penal, kobolds
+		
+		buildings_produce: farm, zoo
+		buildings_consume: bar, hotel, barracks, labor_camp, prison, hospital, slum, market
+		
+		categories_produce: rural, agricultural, wilderness, frontier, forested
+		categories_consume: residential, urban, military, developing, penal, commercial
 	}
 	
 	// Damage-based conversions.

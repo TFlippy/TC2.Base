@@ -74,5 +74,14 @@
 		market_price: 170.000
 		market_price_per_kg_auto: 95.452
 		market_supply_initial_ratio: 0.452
+		
+		industries_produce: arcane, high_tech, research, engineering
+		industries_consume: arcane, engineering, automotive, aviation, power, military, railway, high_tech, manufacturing, research
+		
+		buildings_produce: essenceworks, laboratory, manufactory
+		buildings_consume: factory, essenceworks, airport, trainyard, manufactory, laboratory
+		
+		categories_produce: magitech, advanced, mechanized
+		categories_consume: magitech, mechanized, advanced, modern, military, industrial
 	}
 }

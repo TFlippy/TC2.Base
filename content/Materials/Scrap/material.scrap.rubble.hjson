@@ -64,5 +64,14 @@
 		market_price: 0.200
 		market_price_per_kg_auto: 0.124224
 		market_supply_initial_ratio: 0.023
+		
+		industries_produce: construction, scrap, labor, military, mining
+		industries_consume: construction, scrap, low_tech, labor, military, colonization, railway
+		
+		buildings_produce: scrapyard, landfill, labor_camp, quarry, slum
+		buildings_consume: landfill, scrapyard, walls, brickworks, bunker
+		
+		categories_produce: ruined, abandoned, warzone, decrepit, wasteland, urban
+		categories_consume: fortified, developing, frontier, military, wasteland, expansive
 	}
 }

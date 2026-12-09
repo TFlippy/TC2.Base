@@ -61,6 +61,15 @@
 		
 		market_price: 1.600
 		market_price_per_kg_auto: 1.426025
+		
+		industries_produce: mining, construction, labor, low_tech
+		industries_consume: construction, railway, military, real_estate, engineering, colonization
+		
+		buildings_produce: quarry, mine, labor_camp
+		buildings_consume: trainyard, brickworks, bunker, walls, checkpoint
+		
+		categories_produce: excavated, wasteland, ruined, frontier, wilderness
+		categories_consume: industrial, military, developing, fortified, expansive, frontier
 	}
 	
 	ammo:

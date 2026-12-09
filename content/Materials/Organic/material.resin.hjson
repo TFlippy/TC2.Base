@@ -56,5 +56,14 @@
 		
 		market_price: 6.200
 		market_price_per_kg_auto: 4.971932
+		
+		industries_produce: logging, agricultural, colonization, chemical
+		industries_consume: chemical, manufacturing, construction, naval, low_tech, furniture, automotive
+		
+		buildings_produce: lumber_mill, farm, labor_camp
+		buildings_consume: factory, manufactory, docks, refinery, laboratory
+		
+		categories_produce: forested, wilderness, rural, frontier
+		categories_consume: industrial, coastal, mechanized, developing, urban
 	}
 }

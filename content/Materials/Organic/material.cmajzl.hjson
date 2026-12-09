@@ -56,6 +56,15 @@
 		
 		market_price: 1.200
 		market_price_per_kg_auto: 2.745996
+		
+		industries_produce: agricultural, food, colonization
+		industries_consume: food, hospitality, labor, slaves, military, penal
+		
+		buildings_produce: farm
+		buildings_consume: bar, labor_camp, prison, slum, barracks, market
+		
+		categories_produce: rural, agricultural, frontier, overgrown
+		categories_consume: residential, developing, penal, rural, frontier, military
 	}
 	
 	// Damage-based conversions.

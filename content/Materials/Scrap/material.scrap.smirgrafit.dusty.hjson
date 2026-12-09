@@ -64,6 +64,15 @@
 		market_price: 15.510
 		market_price_per_kg_auto: 8.086127
 		market_supply_initial_ratio: 0.269
+		
+		industries_produce: scrap, metallurgy, manufacturing, military, mining, arcane
+		industries_consume: metallurgy, scrap, manufacturing, military, arcane, weapons, research, engineering
+		
+		buildings_produce: scrapyard, foundry, metalworks, landfill
+		buildings_consume: foundry, steel_mill, metalworks, scrapyard, arsenal, laboratory
+		
+		categories_produce: industrial, warzone, ruined, abandoned
+		categories_consume: industrial, military, magitech, advanced, fortified, mechanized
 	}
 	
 	// Info regarding relations of other materials towards this material.

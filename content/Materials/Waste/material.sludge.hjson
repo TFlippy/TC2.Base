@@ -61,5 +61,14 @@
 		
 		market_price: 0.100
 		market_price_per_kg_auto: 0.181818
+		
+		industries_produce: chemical, mining, scrap, manufacturing, metallurgy, power
+		industries_consume: chemical, scrap, research, biology, low_tech
+		
+		buildings_produce: refinery, factory, mine, power_plant
+		buildings_consume: landfill, refinery, laboratory, scrapyard
+		
+		categories_produce: industrial, polluted, mechanized, decrepit, wasteland
+		categories_consume: polluted, wasteland, abandoned, lawless, industrial
 	}
 }

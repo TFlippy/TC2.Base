@@ -116,6 +116,15 @@
 		market_price: 436.000
 		market_price_per_kg_auto: 12.49126
 		market_supply_initial_ratio: 0.346
+		
+		industries_produce: mining, exploration, arcane, experimental
+		industries_consume: metallurgy, arcane, high_tech, research, experimental, military
+		
+		buildings_produce: mine, borehole, labor_camp
+		buildings_consume: foundry, metalworks, essenceworks, laboratory, university
+		
+		categories_produce: ancient, excavated, uncharted, frontier
+		categories_consume: magitech, advanced, innovative, wealthy, powerful
 	}
 	
 	// Info regarding relations of other materials towards this material.

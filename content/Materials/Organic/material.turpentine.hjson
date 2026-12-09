@@ -62,6 +62,15 @@
 		market_price: 6.900
 		market_price_per_kg_auto: 8.214286
 		market_supply_initial_ratio: 0.608
+		
+		industries_produce: chemical, logging, agricultural, colonization
+		industries_consume: chemical, manufacturing, construction, low_tech, power, naval, pharmaceutical
+		
+		buildings_produce: refinery, lumber_mill, factory
+		buildings_consume: factory, manufactory, laboratory, power_plant, fuel_depot, docks
+		
+		categories_produce: forested, industrial, rural, frontier
+		categories_consume: industrial, coastal, urban, mechanized, developing, military
 	}
 	
 	fuel:

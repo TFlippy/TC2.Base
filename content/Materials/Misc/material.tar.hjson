@@ -56,5 +56,14 @@
 		
 		market_price: 2.100
 		market_price_per_kg_auto: 5.250
+		
+		industries_produce: chemical, mining, logging, low_tech
+		industries_consume: construction, railway, naval, military, low_tech, chemical, power, automotive
+		
+		buildings_produce: refinery, borehole, factory
+		buildings_consume: trainyard, docks, factory, power_plant, manufactory
+		
+		categories_produce: industrial, polluted, wasteland, mechanized, frontier
+		categories_consume: industrial, urban, developing, military, expansive, coastal
 	}
 }

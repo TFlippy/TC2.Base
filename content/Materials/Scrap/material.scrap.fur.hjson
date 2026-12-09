@@ -60,5 +60,14 @@
 		market_price: 1.900
 		market_price_per_kg_auto: 4.051173
 		market_supply_initial_ratio: 0.038
+		
+		industries_produce: hunting, scrap, textile, labor
+		industries_consume: textile, scrap, low_tech, kobolds, hunting
+		
+		buildings_produce: scrapyard, slum, labor_camp
+		buildings_consume: scrapyard, slum, market
+		
+		categories_produce: wilderness, frontier, rural, lawless, overgrown
+		categories_consume: frontier, rural, developing, lawless, commercial
 	}
 }

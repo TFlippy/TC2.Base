@@ -60,6 +60,15 @@
 		
 		market_price: 0.400
 		market_price_per_kg_auto: 1.877934
+		
+		industries_produce: agricultural, scrap, biology
+		industries_consume: agricultural, biology, power, chemical, scrap, munitions, colonization
+		
+		buildings_produce: farm, zoo, landfill, slum
+		buildings_consume: farm, landfill, power_plant, laboratory
+		
+		categories_produce: rural, agricultural, urban, residential, decrepit, infested
+		categories_consume: agricultural, rural, frontier, developing, overgrown
 	}
 	
 	// Damage-based conversions.

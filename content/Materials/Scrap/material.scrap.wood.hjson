@@ -62,6 +62,15 @@
 		market_price: 0.200
 		market_price_per_kg_auto: 0.42735
 		market_supply_initial_ratio: 0.069
+		
+		industries_produce: logging, scrap, labor, construction, military, low_tech
+		industries_consume: low_tech, kobolds, power, furniture, scrap, labor
+		
+		buildings_produce: lumber_mill, scrapyard, labor_camp, slum
+		buildings_consume: lumber_mill, slum, paper_mill, power_plant, scrapyard
+		
+		categories_produce: ruined, abandoned, forested, decrepit, warzone, rural
+		categories_consume: rural, frontier, developing, lawless, residential, wasteland
 	}
 	
 	// Damage-based conversions.

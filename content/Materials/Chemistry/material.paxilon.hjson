@@ -63,5 +63,14 @@
 		market_price: 455.000
 		market_price_per_kg_auto: 712.0501
 		market_supply_initial_ratio: 0.280
+		
+		industries_produce: pharmaceutical, chemical, medical, experimental
+		industries_consume: medical, pharmaceutical, penal, security, military, criminal
+		
+		buildings_produce: laboratory, factory
+		buildings_consume: hospital, laboratory, prison, bunker, black_market
+		
+		categories_produce: advanced, urban, innovative
+		categories_consume: urban, penal, secure, military, criminal, authoritarian
 	}
 }
