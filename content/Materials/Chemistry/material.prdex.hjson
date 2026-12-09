@@ -22,7 +22,7 @@
 	
 	// Inventory material type.
 	type: clay
-	flags: soft, malleable, granular, explosive, toxic, viscous, chemical, corrosive, fragile, manufactured, flammable, flexible, volatile, solid, processed, smelly, primary
+	flags: soft, malleable, sticky, granular, explosive, toxic, viscous, chemical, corrosive, fragile, manufactured, flammable, flexible, volatile, solid, processed, smelly, primary
 	display_flags: sprite_stack_linear
 	spawn_flags:
 	{

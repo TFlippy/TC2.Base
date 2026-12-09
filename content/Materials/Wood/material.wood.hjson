@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Planks"
 	name_short: "Planks"
 	name_imperial: "Drevo"
@@ -160,11 +160,20 @@
 	commodity:
 	{
 		flags: none
-		categories: construction_materials
+		categories: natural, construction_materials, industrial, processed
 		
 		market_price: 9.300
 		market_price_per_kg_auto: 4.353933
 		market_supply_initial_ratio: 0.807
+		market_refill_rate_mult: 0.320
+		
+		industries_produce: agricultural, logging, hunting, colonization
+		industries_consume: mining, low_tech, construction, logistics, slaves, labor, kobolds, colonization, railway, furniture
+		
+		buildings_produce: labor_camp, lumber_mill
+		buildings_consume: warehouse, factory, hospital, trainyard, docks, prison, labor_camp, manufactory, mine, slum, train_station, farm, zoo, circus, quarry, brickworks, bakery
+		
+		categories_consume: industrial, residential, urban, frontier, agricultural, developing, coastal, expansive
 	}
 	
 	fuel:

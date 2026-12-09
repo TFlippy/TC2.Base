@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Starch"
 	name_short: "Starch"
 	name_imperial: "Skorb"
@@ -52,7 +52,7 @@
 	commodity:
 	{
 		flags: none
-		categories: food, cooking
+		categories: food, cooking, consumer, processed
 		
 		market_price: 2.700
 		market_price_per_kg_auto: 5.703422

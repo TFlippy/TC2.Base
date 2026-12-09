@@ -17,11 +17,11 @@
 	tile_flags: non_empty
 	flags: organic, construction
 	
-	max_health: 9500.000
+	max_health: 8700.000
 	smoothing: 0.150
 	stability: 0.500
 	
-	mass: 0.600
+	mass: 0.0370
 	friction: 0.914
 	elasticity: 0.760
 	fall_damage_mult: 0.540
@@ -41,7 +41,7 @@
 	[
 		{
 			material: mushroom
-			quantity: 0.240
+			quantity: 0.155
 		}
 		null
 		null

@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	$note:
 		'''
 		- Actually a mixture of ethanol and methanol/wood alcohol
@@ -64,11 +64,13 @@
 	commodity:
 	{
 		flags: subsidized
-		categories: beverages, food, cooking, consumer, manufactured, processed
+		categories: beverages, food, alcohol, drugs, chemicals, cooking, consumer, manufactured, processed
 		
 		market_price: 11.000
 		market_price_per_kg_auto: 16.36905
 		market_supply_initial_ratio: 0.384
+		
+		buildings_consume: hotel, hospital, docks, refinery, slum, university, bar, black_market, brewery, circus
 	}
 	
 	fuel:

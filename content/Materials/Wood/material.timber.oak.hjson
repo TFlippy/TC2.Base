@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Timber (Oak)"
 	name_short: "Oak"
 	name_dumb: "Wood"
@@ -101,11 +101,17 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: natural, raw, wood, harvested
 		
 		market_price: 41.000
 		market_price_per_kg_auto: 4.474029
 		market_supply_initial_ratio: 0.176
+		
+		industries_consume: low_tech, chemical, construction, labor, colonization, furniture
+		
+		buildings_consume: factory, lumber_mill
+		
+		categories_consume: border, industrial, residential, frontier, agricultural, developing, fortified, rural, expansive, forested, mechanized
 	}
 	
 	// Damage-based conversions.

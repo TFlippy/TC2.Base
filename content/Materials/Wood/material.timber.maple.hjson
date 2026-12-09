@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Timber (Maple)"
 	name_short: "Maple"
 	name_dumb: "Wood"
@@ -101,11 +101,17 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: natural, raw, wood, harvested
 		
 		market_price: 28.000
 		market_price_per_kg_auto: 4.024724
 		market_supply_initial_ratio: 0.200
+		
+		industries_consume: low_tech, construction, food, labor, colonization, furniture
+		
+		buildings_consume: factory, lumber_mill
+		
+		categories_consume: industrial, residential, urban, frontier, agricultural, developing, secure, fortified, rural, expansive, forested, mechanized
 	}
 	
 	// Damage-based conversions.
