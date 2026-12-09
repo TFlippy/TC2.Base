@@ -191,7 +191,7 @@ spawn:
 
 dormitory:
 {
-	flags: no_kit_selection, no_kit_requirements, repopulate_needs_faction, recruit_into_squad, region_only
+	flags: no_kit_selection, no_kit_requirements, no_money, repopulate_needs_faction, recruit_into_squad, region_only
 	species: giant
 	
 	characters_capacity: 2

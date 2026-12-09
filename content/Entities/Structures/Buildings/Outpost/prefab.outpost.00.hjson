@@ -33,7 +33,7 @@ animated.renderer:
 interactable:
 {
 	flags: no_tab
-	window_size: [720, 576]
+	window_size: [766, 576]
 	window_size_misc: [192, 0]
 	priority: 1.000
 }
@@ -159,7 +159,7 @@ spawn:
 
 dormitory:
 {
-	flags: no_kit_selection, no_kit_requirements, repopulate_needs_faction, recruit_into_squad, region_only
+	flags: no_kit_selection, no_kit_requirements, no_money, repopulate_needs_faction, recruit_into_squad, region_only
 	species: human
 	
 	characters_capacity: 3
@@ -230,7 +230,7 @@ shop:
 		include: manual, munitions, tailoring, engineering, salvaging, medical, research, social, science
 		exclude: advanced, medium, large, huge, vehicle, blacksmithing, smelting, fermenting, heating, overworld
 	}
-	tags_preferred: crafting, small, device, weapon, tool, munitions, delicate, assembling, tailoring, engineering, cooking, social, construction
+	tags_preferred: crafting, basic, simple, tool, furniture, tailoring
 	
 	tools: pencil, paper, ruler, hammer, hand_drill, screwdriver, magnifying_glass, bucket, towel, knife, sandpaper, needle, pins, scissors
 	infrastructure: dishes, bottle, table, chair, rack, bed, stationery, bucket, surface, office, building
@@ -238,7 +238,7 @@ shop:
 	connotations: none
 	
 	flags: embed_gui
-	menu_columns: 4
+	menu_columns: 5
 	recipe_type: workshop
 	
 	name: "Outpost"
