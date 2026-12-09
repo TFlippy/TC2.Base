@@ -136,6 +136,7 @@ npc:
 ai:
 {
 	stance: passive
+	courage: 4000.000
 }
 
 ai.movement:

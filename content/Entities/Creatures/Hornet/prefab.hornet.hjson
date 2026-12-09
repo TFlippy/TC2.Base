@@ -136,6 +136,7 @@ animal.state:
 ai:
 {
 	stance: aggressive
+	courage: 700.000
 }
 
 ai.movement:

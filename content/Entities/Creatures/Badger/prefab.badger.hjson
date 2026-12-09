@@ -158,7 +158,7 @@ npc:
 ai:
 {
 	stance: aggressive
-	courage: 200.000
+	courage: 500.000
 }
 
 ai.movement:
