@@ -55,7 +55,7 @@
 		flags: continuous, align_background
 		
 		size: [1.000, 1.000]
-		snap: [0.250, 0.250]
+		snap: [0.125, 0.125]
 		radius: 0.500
 		
 		cooldown: 0.300

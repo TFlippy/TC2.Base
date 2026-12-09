@@ -52,11 +52,12 @@
 	placement:
 	{
 		type: rectangle
-		flags: no_snapping
+		flags: continuous, no_snapping, require_terrain
 		
 		size: [1.000, 1.000]
+		snap: [0.125, 0.125]
 		
-		cooldown: 0.300
+		cooldown: 0.350
 		min_support: 0.171
 		min_claim: 1.000
 		
