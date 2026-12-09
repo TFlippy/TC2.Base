@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.70.1"
+	$version: "0.1.77.0"
 	name: "Betoniter Masonry (Back)"
 	desc:
 		'''
@@ -68,6 +68,10 @@
 		
 		sound: stone_place_0
 		
+		snapping_filter:
+		{
+			include: world
+		}
 		snapping_flags: snap_to_surface, align_to_surface, use_collider_radius, add_size_to_snap_offset, use_raw_collider, no_end_snap, inset_terrain
 		
 		mappings_replace:
