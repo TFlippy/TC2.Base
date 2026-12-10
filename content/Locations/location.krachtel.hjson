@@ -1,6 +1,6 @@
 ﻿{
 	$prefab: "g.settlement.city.00"
-	$version: "0.1.75.0"
+	$version: "0.1.77.0"
 	name: "Krachtel"
 	name_short: "Krachtel"
 	
@@ -40,6 +40,7 @@
 	icon_offset: [0.125, -0.500]
 	text_offset: [0.125, 0.375]
 	
+	// Various statistics describing economy, industry, environment and society.
 	statistics:
 	{
 		// Political corruption, organized crime, bribery, embezzlement.
@@ -70,12 +71,51 @@
 		economy: 0.750
 		// Variance of population's social classes.
 		inequality: 0.773
-		// Crime rate, personal safety.
+		// Low crime rate, personal safety, mortality.
 		safety: 0.392
 		// Rate of expansion, economic and population growth.
 		growth: 0.573
 		// Military strength, security, access to weapons.
 		military: 0.664
+	}
+	
+	// WIP: Will be used for dynamic location statistics.
+	statistics_lite:
+	{
+		// Political corruption, organized crime, bribery, embezzlement.
+		corruption: 0.435
+		
+		// Brutality of nature and population.
+		savagery: 0.161
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.812
+		// Urban development, population density.
+		urbanization: 0.988
+		// Availability and utilization of advanced technology.
+		technology: 0.871
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.969
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.847
+		// Nature, wildlife, overgrowth, untamed nature.
+		wilderness: 0.031
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.796
+		
+		// Lawlessness, lack of organization.
+		anarchy: 0.212
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.749
+		// Variance of population's social classes.
+		inequality: 0.773
+		// Crime rate, personal safety.
+		safety: 0.392
+		// Rate of expansion, economic and population growth.
+		growth: 0.573
+		// Military strength, security, access to weapons.
+		military: 0.663
 	}
 	
 	population:
@@ -111,6 +151,7 @@
 	growth: 0.573
 	// Military strength, security, access to weapons.
 	military: 0.664
+	
 	// Height in meters above sea level.
 	elevation: 41.000
 }

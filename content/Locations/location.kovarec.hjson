@@ -1,6 +1,6 @@
 ﻿{
 	$prefab: "g.settlement.city.00"
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Kovarec"
 	name_short: "Kovarec"
 	
@@ -37,6 +37,7 @@
 	icon_offset: [0.000, -0.250]
 	text_offset: [0.000, 0.125]
 	
+	// Various statistics describing economy, industry, environment and society.
 	statistics:
 	{
 		
@@ -58,12 +59,42 @@
 		economy: 0.720
 		// Variance of population's social classes.
 		inequality: 0.416
-		// Crime rate, personal safety.
+		// Low crime rate, personal safety, mortality.
 		safety: 0.503
 		// Rate of expansion, economic and population growth.
 		growth: 0.517
 		// Military strength, security, access to weapons.
 		military: 0.692
+	}
+	
+	// WIP: Will be used for dynamic location statistics.
+	statistics_lite:
+	{
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.710
+		// Urban development, population density.
+		urbanization: 0.922
+		// Availability and utilization of advanced technology.
+		technology: 0.831
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.871
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.729
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.659
+		
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.722
+		// Variance of population's social classes.
+		inequality: 0.416
+		// Crime rate, personal safety.
+		safety: 0.502
+		// Rate of expansion, economic and population growth.
+		growth: 0.518
+		// Military strength, security, access to weapons.
+		military: 0.690
 	}
 	
 	population:

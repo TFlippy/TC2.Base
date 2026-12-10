@@ -1,6 +1,6 @@
 ﻿{
 	$prefab: "g.settlement.town.00"
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Strdi Medvedi"
 	name_short: "Strdi Medvedi"
 	
@@ -37,6 +37,7 @@
 	icon_offset: [0.000, -0.125]
 	text_offset: [0.000, 0.125]
 	
+	// Various statistics describing economy, industry, environment and society.
 	statistics:
 	{
 		
@@ -65,12 +66,49 @@
 		economy: 0.220
 		// Variance of population's social classes.
 		inequality: 0.792
-		// Crime rate, personal safety.
+		// Low crime rate, personal safety, mortality.
 		safety: 0.798
 		// Rate of expansion, economic and population growth.
 		growth: 0.285
 		// Military strength, security, access to weapons.
 		military: 0.126
+	}
+	
+	// WIP: Will be used for dynamic location statistics.
+	statistics_lite:
+	{
+		
+		// Brutality of nature and population.
+		savagery: 0.161
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.059
+		// Urban development, population density.
+		urbanization: 0.149
+		// Availability and utilization of advanced technology.
+		technology: 0.141
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.310
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.180
+		// Nature, wildlife, overgrowth, untamed nature.
+		wilderness: 0.510
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.231
+		
+		// Lawlessness, lack of organization.
+		anarchy: 0.122
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.220
+		// Variance of population's social classes.
+		inequality: 0.792
+		// Crime rate, personal safety.
+		safety: 0.796
+		// Rate of expansion, economic and population growth.
+		growth: 0.286
+		// Military strength, security, access to weapons.
+		military: 0.125
 	}
 	
 	population:
@@ -106,6 +144,7 @@
 	growth: 0.285
 	// Military strength, security, access to weapons.
 	military: 0.126
+	
 	// Height in meters above sea level.
 	elevation: 66.000
 }

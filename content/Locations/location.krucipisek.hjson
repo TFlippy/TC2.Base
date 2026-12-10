@@ -1,6 +1,6 @@
 ﻿{
 	$prefab: "g.settlement.installation.00"
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Krucipisek"
 	name_short: "Krucipisek"
 	
@@ -35,6 +35,7 @@
 	
 	text_offset: [0.000, 0.250]
 	
+	// Various statistics describing economy, industry, environment and society.
 	statistics:
 	{
 		
@@ -45,6 +46,16 @@
 		
 		// Rate of expansion, economic and population growth.
 		growth: -0.893
+	}
+	
+	// WIP: Will be used for dynamic location statistics.
+	statistics_lite:
+	{
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.078
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.663
 	}
 	
 	population:

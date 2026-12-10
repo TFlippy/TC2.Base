@@ -1,6 +1,6 @@
 ﻿{
 	$prefab: "g.settlement.city.00"
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Lopat-Prospekto"
 	name_short: "Lopat-Prospekto"
 	
@@ -45,40 +45,118 @@
 	icon_offset: [0.000, -0.875]
 	text_offset: [0.000, -0.125]
 	
+	// Various statistics describing economy, industry, environment and society.
 	statistics:
 	{
+		// Political corruption, organized crime, bribery, embezzlement.
+		corruption: 0.122
 		
+		// Polarization of society, internal conflict, radicalization.
+		unrest: 0.040
 		// Brutality of nature and population.
 		savagery: 0.050
 		
 		// Literacy, availability of education, skilled workers.
 		education: 0.850
 		// Urban development, population density.
-		urbanization: 0.920
+		urbanization: 0.958
 		// Availability and utilization of advanced technology.
-		technology: 0.910
+		technology: 0.966
 		// Industrial production, mechanization, engineering.
 		industrialization: 0.783
 		
 		// Standard of living, overall wealth of population and government.
-		wealth: 1.141
+		wealth: 1.356
 		// Nature, wildlife, overgrowth, untamed nature.
 		wilderness: 0.040
 		// Environmental devastation, excavation, deforestation, wasteland-ness.
-		devastation: 0.397
+		devastation: 0.278
+		// Damaged infrastructure, destruction, disrepair, decrepitness.
+		destruction: 0.053
+		// Groundwater and air pollution, exposure to toxic chemicals.
+		pollution: 0.234
+		
+		// Overall settlement of the land, growth potential.
+		colonization: 0.987
+		// Overall Extractable natural resources, industrial potential.
+		exploitability: 0.057
+		// Overall profitability, investment potential.
+		profitability: 0.811
+		
+		market_capacity_mult: 5.000
+		market_baseline_mult: 0.500
+		market_initial_mult: 0.150
+		
+		// Reputation, nobility, luxuries.
+		prestige: 0.900
 		
 		// Lawlessness, lack of organization.
 		anarchy: 0.040
 		// Economic strength, employment rate, flow of goods.
-		economy: 0.860
+		economy: 1.314
 		// Variance of population's social classes.
 		inequality: 0.437
-		// Crime rate, personal safety.
+		// Low crime rate, personal safety, mortality.
 		safety: 0.823
 		// Rate of expansion, economic and population growth.
 		growth: 0.038
 		// Military strength, security, access to weapons.
 		military: 1.649
+	}
+	
+	// WIP: Will be used for dynamic location statistics.
+	statistics_lite:
+	{
+		// Political corruption, organized crime, bribery, embezzlement.
+		corruption: 0.122
+		
+		// Polarization of society, internal conflict, radicalization.
+		unrest: 0.039
+		// Brutality of nature and population.
+		savagery: 0.051
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.851
+		// Urban development, population density.
+		urbanization: 0.957
+		// Availability and utilization of advanced technology.
+		technology: 0.965
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.784
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 1.000
+		// Nature, wildlife, overgrowth, untamed nature.
+		wilderness: 0.039
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.278
+		// Damaged infrastructure, destruction, disrepair, decrepitness.
+		destruction: 0.055
+		// Groundwater and air pollution, exposure to toxic chemicals.
+		pollution: 0.235
+		
+		// Overall settlement of the land, growth potential.
+		colonization: 0.988
+		// Overall Extractable natural resources, industrial potential.
+		exploitability: 0.059
+		// Overall profitability, investment potential.
+		profitability: 0.812
+		
+		// Reputation, nobility, luxuries.
+		prestige: 0.902
+		
+		// Lawlessness, lack of organization.
+		anarchy: 0.039
+		// Economic strength, employment rate, flow of goods.
+		economy: 1.000
+		// Variance of population's social classes.
+		inequality: 0.435
+		// Crime rate, personal safety.
+		safety: 0.824
+		// Rate of expansion, economic and population growth.
+		growth: 0.039
+		// Military strength, security, access to weapons.
+		military: 1.000
 	}
 	
 	population:

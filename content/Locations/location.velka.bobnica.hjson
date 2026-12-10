@@ -1,6 +1,6 @@
 ﻿{
 	$prefab: "g.settlement.city.00"
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Velka Bobnica"
 	name_short: "V.Bobnica"
 	
@@ -45,6 +45,7 @@
 	icon_offset: [0.125, -0.500]
 	text_offset: [0.125, 0.000]
 	
+	// Various statistics describing economy, industry, environment and society.
 	statistics:
 	{
 		
@@ -56,16 +57,16 @@
 		// Urban development, population density.
 		urbanization: 0.900
 		// Availability and utilization of advanced technology.
-		technology: 0.900
+		technology: 0.932
 		// Industrial production, mechanization, engineering.
 		industrialization: 0.811
 		
 		// Standard of living, overall wealth of population and government.
-		wealth: 0.986
+		wealth: 1.518
 		// Nature, wildlife, overgrowth, untamed nature.
 		wilderness: 0.050
 		// Environmental devastation, excavation, deforestation, wasteland-ness.
-		devastation: 0.346
+		devastation: 0.232
 		
 		// Lawlessness, lack of organization.
 		anarchy: 0.080
@@ -73,10 +74,47 @@
 		economy: 0.860
 		// Variance of population's social classes.
 		inequality: 0.320
-		// Crime rate, personal safety.
+		// Low crime rate, personal safety, mortality.
 		safety: 0.930
 		// Rate of expansion, economic and population growth.
 		growth: 1.362
+		// Military strength, security, access to weapons.
+		military: 0.718
+	}
+	
+	// WIP: Will be used for dynamic location statistics.
+	statistics_lite:
+	{
+		
+		// Brutality of nature and population.
+		savagery: 0.169
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.910
+		// Urban development, population density.
+		urbanization: 0.902
+		// Availability and utilization of advanced technology.
+		technology: 0.933
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.812
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 1.000
+		// Nature, wildlife, overgrowth, untamed nature.
+		wilderness: 0.051
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.231
+		
+		// Lawlessness, lack of organization.
+		anarchy: 0.078
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.859
+		// Variance of population's social classes.
+		inequality: 0.322
+		// Crime rate, personal safety.
+		safety: 0.929
+		// Rate of expansion, economic and population growth.
+		growth: 1.000
 		// Military strength, security, access to weapons.
 		military: 0.718
 	}
@@ -114,6 +152,7 @@
 	growth: 1.362
 	// Military strength, security, access to weapons.
 	military: 0.718
+	
 	// Height in meters above sea level.
 	elevation: 11.000
 }

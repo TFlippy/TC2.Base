@@ -1,6 +1,6 @@
 ﻿{
 	$prefab: "g.settlement.factory.00"
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Jezibabus"
 	name_short: "Jezibabus"
 	
@@ -35,6 +35,66 @@
 	}
 	
 	text_offset: [0.000, 0.500]
+	
+	// Various statistics describing economy, industry, environment and society.
+	statistics:
+	{
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.260
+		// Urban development, population density.
+		urbanization: 0.310
+		// Availability and utilization of advanced technology.
+		technology: 0.190
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.160
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.174
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.105
+		
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.260
+		// Variance of population's social classes.
+		inequality: 0.083
+		// Low crime rate, personal safety, mortality.
+		safety: 0.394
+		// Rate of expansion, economic and population growth.
+		growth: 0.119
+		// Military strength, security, access to weapons.
+		military: 0.123
+	}
+	
+	// WIP: Will be used for dynamic location statistics.
+	statistics_lite:
+	{
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.259
+		// Urban development, population density.
+		urbanization: 0.310
+		// Availability and utilization of advanced technology.
+		technology: 0.188
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.161
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.173
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.106
+		
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.259
+		// Variance of population's social classes.
+		inequality: 0.082
+		// Crime rate, personal safety.
+		safety: 0.392
+		// Rate of expansion, economic and population growth.
+		growth: 0.118
+		// Military strength, security, access to weapons.
+		military: 0.122
+	}
 	
 	population:
 	{

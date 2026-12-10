@@ -1,6 +1,6 @@
 ﻿{
 	$prefab: "g.settlement.factory.00"
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Koleno"
 	name_short: "Koleno"
 	
@@ -34,6 +34,66 @@
 	}
 	
 	icon_offset: [0.000, -0.625]
+	
+	// Various statistics describing economy, industry, environment and society.
+	statistics:
+	{
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.570
+		// Urban development, population density.
+		urbanization: 0.570
+		// Availability and utilization of advanced technology.
+		technology: 0.670
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.700
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.532
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.423
+		
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.560
+		// Variance of population's social classes.
+		inequality: 0.189
+		// Low crime rate, personal safety, mortality.
+		safety: 0.646
+		// Rate of expansion, economic and population growth.
+		growth: 0.655
+		// Military strength, security, access to weapons.
+		military: 0.286
+	}
+	
+	// WIP: Will be used for dynamic location statistics.
+	statistics_lite:
+	{
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.569
+		// Urban development, population density.
+		urbanization: 0.569
+		// Availability and utilization of advanced technology.
+		technology: 0.671
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.698
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.533
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.424
+		
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.561
+		// Variance of population's social classes.
+		inequality: 0.188
+		// Crime rate, personal safety.
+		safety: 0.647
+		// Rate of expansion, economic and population growth.
+		growth: 0.655
+		// Military strength, security, access to weapons.
+		military: 0.286
+	}
 	
 	population:
 	{

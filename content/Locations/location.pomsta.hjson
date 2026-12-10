@@ -1,6 +1,6 @@
 ﻿{
 	$prefab: "g.settlement.installation.00"
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Pomsta Krtkova"
 	name_short: "Pomsta Krtkova"
 	
@@ -37,6 +37,7 @@
 	icon_offset: [0.000, -0.375]
 	text_offset: [0.000, 0.250]
 	
+	// Various statistics describing economy, industry, environment and society.
 	statistics:
 	{
 		
@@ -65,12 +66,49 @@
 		economy: 0.250
 		// Variance of population's social classes.
 		inequality: 0.853
-		// Crime rate, personal safety.
+		// Low crime rate, personal safety, mortality.
 		safety: 0.456
 		// Rate of expansion, economic and population growth.
 		growth: 0.153
 		// Military strength, security, access to weapons.
 		military: 3.351
+	}
+	
+	// WIP: Will be used for dynamic location statistics.
+	statistics_lite:
+	{
+		
+		// Brutality of nature and population.
+		savagery: 0.631
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.420
+		// Urban development, population density.
+		urbanization: 0.722
+		// Availability and utilization of advanced technology.
+		technology: 0.710
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.698
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.580
+		// Nature, wildlife, overgrowth, untamed nature.
+		wilderness: 0.020
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.659
+		
+		// Lawlessness, lack of organization.
+		anarchy: 0.729
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.251
+		// Variance of population's social classes.
+		inequality: 0.855
+		// Crime rate, personal safety.
+		safety: 0.455
+		// Rate of expansion, economic and population growth.
+		growth: 0.153
+		// Military strength, security, access to weapons.
+		military: 1.000
 	}
 	
 	population:
@@ -108,6 +146,7 @@
 	growth: 0.153
 	// Military strength, security, access to weapons.
 	military: 1.084
+	
 	// Height in meters above sea level.
 	elevation: 89.000
 }

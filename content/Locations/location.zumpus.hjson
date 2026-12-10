@@ -1,6 +1,6 @@
 ﻿{
 	$prefab: "g.settlement.town.00"
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Zumpus"
 	name_short: "Zumpus"
 	
@@ -35,6 +35,52 @@
 	}
 	
 	text_offset: [0.000, 0.250]
+	
+	// Various statistics describing economy, industry, environment and society.
+	statistics:
+	{
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.090
+		// Urban development, population density.
+		urbanization: 0.030
+		// Availability and utilization of advanced technology.
+		technology: 0.090
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.150
+		
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.023
+		
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.040
+		// Variance of population's social classes.
+		inequality: 0.020
+		// Rate of expansion, economic and population growth.
+		growth: -0.056
+	}
+	
+	// WIP: Will be used for dynamic location statistics.
+	statistics_lite:
+	{
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.090
+		// Urban development, population density.
+		urbanization: 0.031
+		// Availability and utilization of advanced technology.
+		technology: 0.090
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.149
+		
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.024
+		
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.039
+		// Variance of population's social classes.
+		inequality: 0.020
+	}
 	
 	population:
 	{

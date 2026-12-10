@@ -1,6 +1,6 @@
 ﻿{
 	$prefab: "g.settlement.town.00"
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Ryma"
 	name_short: "Ryma"
 	
@@ -33,6 +33,62 @@
 	}
 	
 	text_offset: [0.000, 0.250]
+	
+	// Various statistics describing economy, industry, environment and society.
+	statistics:
+	{
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.180
+		// Urban development, population density.
+		urbanization: 0.070
+		// Availability and utilization of advanced technology.
+		technology: 0.090
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.100
+		
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.011
+		
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.050
+		// Variance of population's social classes.
+		inequality: 0.054
+		// Low crime rate, personal safety, mortality.
+		safety: 0.160
+		// Rate of expansion, economic and population growth.
+		growth: 0.222
+		// Military strength, security, access to weapons.
+		military: 0.053
+	}
+	
+	// WIP: Will be used for dynamic location statistics.
+	statistics_lite:
+	{
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.180
+		// Urban development, population density.
+		urbanization: 0.071
+		// Availability and utilization of advanced technology.
+		technology: 0.090
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.102
+		
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.012
+		
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.051
+		// Variance of population's social classes.
+		inequality: 0.055
+		// Crime rate, personal safety.
+		safety: 0.161
+		// Rate of expansion, economic and population growth.
+		growth: 0.224
+		// Military strength, security, access to weapons.
+		military: 0.055
+	}
 	
 	population:
 	{

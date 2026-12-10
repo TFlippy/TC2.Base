@@ -1,6 +1,6 @@
 ﻿{
 	$prefab: "g.settlement.city.00"
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Brymtel"
 	name_short: "Brymtel"
 	
@@ -41,6 +41,7 @@
 	icon_offset: [0.000, -0.375]
 	text_offset: [0.000, 0.250]
 	
+	// Various statistics describing economy, industry, environment and society.
 	statistics:
 	{
 		
@@ -68,12 +69,48 @@
 		economy: 0.573
 		// Variance of population's social classes.
 		inequality: 0.496
-		// Crime rate, personal safety.
+		// Low crime rate, personal safety, mortality.
 		safety: 0.728
 		// Rate of expansion, economic and population growth.
 		growth: 0.563
 		// Military strength, security, access to weapons.
 		military: 0.485
+	}
+	
+	// WIP: Will be used for dynamic location statistics.
+	statistics_lite:
+	{
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.671
+		// Urban development, population density.
+		urbanization: 0.729
+		// Availability and utilization of advanced technology.
+		technology: 0.678
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.424
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.608
+		// Nature, wildlife, overgrowth, untamed nature.
+		wilderness: 0.133
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.082
+		// Damaged infrastructure, destruction, disrepair, decrepitness.
+		destruction: 0.039
+		// Groundwater and air pollution, exposure to toxic chemicals.
+		pollution: 0.125
+		
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.573
+		// Variance of population's social classes.
+		inequality: 0.494
+		// Crime rate, personal safety.
+		safety: 0.729
+		// Rate of expansion, economic and population growth.
+		growth: 0.565
+		// Military strength, security, access to weapons.
+		military: 0.486
 	}
 	
 	population:

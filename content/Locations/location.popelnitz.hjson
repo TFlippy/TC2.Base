@@ -1,6 +1,6 @@
 ﻿{
 	$prefab: "g.settlement.town.00"
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Popelnitz"
 	name_short: "Popelnitz"
 	
@@ -43,6 +43,7 @@
 	icon_offset: [0.000, -0.375]
 	text_offset: [0.000, 0.250]
 	
+	// Various statistics describing economy, industry, environment and society.
 	statistics:
 	{
 		
@@ -64,12 +65,42 @@
 		economy: 0.190
 		// Variance of population's social classes.
 		inequality: 0.862
-		// Crime rate, personal safety.
+		// Low crime rate, personal safety, mortality.
 		safety: 0.166
 		// Rate of expansion, economic and population growth.
 		growth: 0.539
 		// Military strength, security, access to weapons.
 		military: 0.661
+	}
+	
+	// WIP: Will be used for dynamic location statistics.
+	statistics_lite:
+	{
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.290
+		// Urban development, population density.
+		urbanization: 0.341
+		// Availability and utilization of advanced technology.
+		technology: 0.620
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.663
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.125
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.894
+		
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.188
+		// Variance of population's social classes.
+		inequality: 0.863
+		// Crime rate, personal safety.
+		safety: 0.165
+		// Rate of expansion, economic and population growth.
+		growth: 0.537
+		// Military strength, security, access to weapons.
+		military: 0.663
 	}
 	
 	population:

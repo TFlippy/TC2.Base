@@ -1,6 +1,6 @@
 ﻿{
 	$prefab: "g.settlement.town.00"
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Drevokocur"
 	name_short: "Drevokocur"
 	
@@ -36,6 +36,7 @@
 	icon_offset: [0.000, -0.250]
 	text_offset: [0.000, 0.250]
 	
+	// Various statistics describing economy, industry, environment and society.
 	statistics:
 	{
 		
@@ -57,10 +58,40 @@
 		economy: 0.170
 		// Variance of population's social classes.
 		inequality: 0.071
-		// Crime rate, personal safety.
+		// Low crime rate, personal safety, mortality.
 		safety: 0.455
 		// Rate of expansion, economic and population growth.
 		growth: 0.274
+		// Military strength, security, access to weapons.
+		military: 0.094
+	}
+	
+	// WIP: Will be used for dynamic location statistics.
+	statistics_lite:
+	{
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.220
+		// Urban development, population density.
+		urbanization: 0.110
+		// Availability and utilization of advanced technology.
+		technology: 0.200
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.502
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.110
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.349
+		
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.169
+		// Variance of population's social classes.
+		inequality: 0.071
+		// Crime rate, personal safety.
+		safety: 0.455
+		// Rate of expansion, economic and population growth.
+		growth: 0.275
 		// Military strength, security, access to weapons.
 		military: 0.094
 	}

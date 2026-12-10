@@ -1,6 +1,6 @@
 ﻿{
 	$prefab: "g.settlement.factory.00"
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Kolomaz Komplex"
 	name_short: "Kolomaz Komplex"
 	
@@ -43,6 +43,7 @@
 	icon_offset: [0.000, -0.500]
 	text_offset: [0.000, 0.125]
 	
+	// Various statistics describing economy, industry, environment and society.
 	statistics:
 	{
 		
@@ -71,10 +72,47 @@
 		economy: 0.764
 		// Variance of population's social classes.
 		inequality: 0.598
-		// Crime rate, personal safety.
+		// Low crime rate, personal safety, mortality.
 		safety: 0.535
 		// Rate of expansion, economic and population growth.
 		growth: 0.964
+		// Military strength, security, access to weapons.
+		military: 0.737
+	}
+	
+	// WIP: Will be used for dynamic location statistics.
+	statistics_lite:
+	{
+		
+		// Brutality of nature and population.
+		savagery: 0.122
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.710
+		// Urban development, population density.
+		urbanization: 0.871
+		// Availability and utilization of advanced technology.
+		technology: 0.871
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.929
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.561
+		// Nature, wildlife, overgrowth, untamed nature.
+		wilderness: 0.012
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.584
+		
+		// Lawlessness, lack of organization.
+		anarchy: 0.020
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.765
+		// Variance of population's social classes.
+		inequality: 0.596
+		// Crime rate, personal safety.
+		safety: 0.533
+		// Rate of expansion, economic and population growth.
+		growth: 0.965
 		// Military strength, security, access to weapons.
 		military: 0.737
 	}
@@ -86,34 +124,6 @@
 		giant: 50
 	}
 	
-	// Urban development, population density.
-	urbanization: 0.870
-	// Availability and utilization of advanced technology.
-	technology: 0.870
-	// Industrial production, mechanization, engineering.
-	industrialization: 0.930
-	// Literacy, availability of education, skilled workers.
-	education: 0.710
-	// Standard of living, overall wealth of population and government.
-	wealth: 0.562
-	// Nature, wildlife, overgrowth, untamed nature.
-	wilderness: 0.010
-	// Environmental damage, pollution, wastelandness.
-	devastation: 0.583
-	// Brutality of nature and population.
-	savagery: 0.120
-	// Lawlessness, lack of organization.
-	anarchy: 0.020
-	// Economic strength, employment rate, flow of goods.
-	economy: 0.660
-	// Variance of population's social classes.
-	inequality: 0.598
-	// Crime rate, personal safety.
-	safety: 0.535
-	// Rate of expansion, economic and population growth.
-	growth: 0.964
-	// Military strength, security, access to weapons.
-	military: 0.476
 	// Height in meters above sea level.
 	elevation: 22.000
 }

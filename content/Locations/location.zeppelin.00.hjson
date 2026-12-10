@@ -1,7 +1,7 @@
 ﻿{
 	$prefab: "g.zeppelin.00"
 	$prefab_region: "zeppelin.00"
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "V2-Schneider Zeppelin"
 	name_short: "V2-Schneider"
 	
@@ -43,6 +43,7 @@
 	
 	text_offset: [0.000, 0.250]
 	
+	// Various statistics describing economy, industry, environment and society.
 	statistics:
 	{
 		// Political corruption, organized crime, bribery, embezzlement.
@@ -82,12 +83,58 @@
 		economy: 0.715
 		// Variance of population's social classes.
 		inequality: 0.517
-		// Crime rate, personal safety.
+		// Low crime rate, personal safety, mortality.
 		safety: 0.867
 		// Rate of expansion, economic and population growth.
 		growth: 0.019
 		// Military strength, security, access to weapons.
 		military: 0.687
+	}
+	
+	// WIP: Will be used for dynamic location statistics.
+	statistics_lite:
+	{
+		// Political corruption, organized crime, bribery, embezzlement.
+		corruption: 0.204
+		
+		// Polarization of society, internal conflict, radicalization.
+		unrest: 0.012
+		// Brutality of nature and population.
+		savagery: 0.004
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.753
+		// Urban development, population density.
+		urbanization: 0.753
+		// Availability and utilization of advanced technology.
+		technology: 0.886
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.871
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.714
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.008
+		// Damaged infrastructure, destruction, disrepair, decrepitness.
+		destruction: 0.004
+		// Groundwater and air pollution, exposure to toxic chemicals.
+		pollution: 0.231
+		
+		// Reputation, nobility, luxuries.
+		prestige: 0.722
+		
+		// Lawlessness, lack of organization.
+		anarchy: 0.016
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.714
+		// Variance of population's social classes.
+		inequality: 0.518
+		// Crime rate, personal safety.
+		safety: 0.867
+		// Rate of expansion, economic and population growth.
+		growth: 0.020
+		// Military strength, security, access to weapons.
+		military: 0.686
 	}
 	
 	population:
@@ -122,6 +169,7 @@
 	growth: 0.076
 	// Military strength, security, access to weapons.
 	military: 0.763
+	
 	// Height in meters above sea level.
 	elevation: 200.000
 }

@@ -1,6 +1,6 @@
 ﻿{
 	$prefab: "g.settlement.prison.00"
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Mordus"
 	name_short: "Mordus"
 	
@@ -37,6 +37,7 @@
 	icon_offset: [0.000, -0.250]
 	text_offset: [0.000, 0.125]
 	
+	// Various statistics describing economy, industry, environment and society.
 	statistics:
 	{
 		
@@ -62,15 +63,52 @@
 		// Lawlessness, lack of organization.
 		anarchy: 0.880
 		// Economic strength, employment rate, flow of goods.
-		economy: 0.090
+		economy: 0.190
 		// Variance of population's social classes.
 		inequality: 0.212
-		// Crime rate, personal safety.
+		// Low crime rate, personal safety, mortality.
 		safety: 0.044
 		// Rate of expansion, economic and population growth.
 		growth: 0.605
 		// Military strength, security, access to weapons.
 		military: 1.032
+	}
+	
+	// WIP: Will be used for dynamic location statistics.
+	statistics_lite:
+	{
+		
+		// Brutality of nature and population.
+		savagery: 0.859
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.271
+		// Urban development, population density.
+		urbanization: 0.580
+		// Availability and utilization of advanced technology.
+		technology: 0.600
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.878
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.086
+		// Nature, wildlife, overgrowth, untamed nature.
+		wilderness: 0.031
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.929
+		
+		// Lawlessness, lack of organization.
+		anarchy: 0.878
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.188
+		// Variance of population's social classes.
+		inequality: 0.212
+		// Crime rate, personal safety.
+		safety: 0.043
+		// Rate of expansion, economic and population growth.
+		growth: 0.604
+		// Military strength, security, access to weapons.
+		military: 1.000
 	}
 	
 	population:
@@ -99,7 +137,7 @@
 	// Lawlessness, lack of organization.
 	anarchy: 0.880
 	// Economic strength, employment rate, flow of goods.
-	economy: 0.090
+	economy: 0.190
 	// Variance of population's social classes.
 	inequality: 0.212
 	// Crime rate, personal safety.
@@ -108,6 +146,7 @@
 	growth: 0.605
 	// Military strength, security, access to weapons.
 	military: 0.459
+	
 	// Height in meters above sea level.
 	elevation: 99.000
 }

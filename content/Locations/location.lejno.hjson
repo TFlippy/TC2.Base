@@ -1,6 +1,6 @@
 ﻿{
 	$prefab: "g.settlement.camp.00"
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Lejno"
 	name_short: "Lejno"
 	
@@ -35,6 +35,62 @@
 	}
 	
 	icon_offset: [0.000, -0.250]
+	
+	// Various statistics describing economy, industry, environment and society.
+	statistics:
+	{
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.050
+		// Urban development, population density.
+		urbanization: 0.020
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.030
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.032
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.462
+		
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.020
+		// Variance of population's social classes.
+		inequality: 0.028
+		// Low crime rate, personal safety, mortality.
+		safety: 0.125
+		// Rate of expansion, economic and population growth.
+		growth: 0.054
+		// Military strength, security, access to weapons.
+		military: 0.025
+	}
+	
+	// WIP: Will be used for dynamic location statistics.
+	statistics_lite:
+	{
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.051
+		// Urban development, population density.
+		urbanization: 0.020
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.031
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.031
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.463
+		
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.020
+		// Variance of population's social classes.
+		inequality: 0.027
+		// Crime rate, personal safety.
+		safety: 0.125
+		// Rate of expansion, economic and population growth.
+		growth: 0.055
+		// Military strength, security, access to weapons.
+		military: 0.024
+	}
 	
 	population:
 	{

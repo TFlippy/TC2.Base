@@ -1,6 +1,6 @@
 ﻿{
 	$prefab: "g.settlement.installation.00"
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Brambor SP-02"
 	name_short: "Brambor SP-02"
 	
@@ -33,11 +33,64 @@
 		frame: [3, 1]
 	}
 	
+	// Various statistics describing economy, industry, environment and society.
 	statistics:
 	{
 		
+		// Literacy, availability of education, skilled workers.
+		education: 0.720
+		// Urban development, population density.
+		urbanization: 0.940
+		// Availability and utilization of advanced technology.
+		technology: 0.970
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.480
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.777
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.104
+		
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.400
+		// Variance of population's social classes.
+		inequality: 0.322
+		// Low crime rate, personal safety, mortality.
+		safety: 0.994
+		// Rate of expansion, economic and population growth.
+		growth: 0.519
 		// Military strength, security, access to weapons.
 		military: 1.768
+	}
+	
+	// WIP: Will be used for dynamic location statistics.
+	statistics_lite:
+	{
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.722
+		// Urban development, population density.
+		urbanization: 0.941
+		// Availability and utilization of advanced technology.
+		technology: 0.969
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.478
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.776
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.106
+		
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.400
+		// Variance of population's social classes.
+		inequality: 0.322
+		// Crime rate, personal safety.
+		safety: 0.992
+		// Rate of expansion, economic and population growth.
+		growth: 0.518
+		// Military strength, security, access to weapons.
+		military: 1.000
 	}
 	
 	population:

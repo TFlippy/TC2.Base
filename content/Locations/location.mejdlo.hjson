@@ -1,6 +1,6 @@
 ﻿{
 	$prefab: "g.settlement.fort.00"
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Mejdlo"
 	name_short: "Mejdlo"
 	
@@ -37,31 +37,68 @@
 	icon_offset: [0.375, -0.250]
 	text_offset: [0.375, 0.000]
 	
+	// Various statistics describing economy, industry, environment and society.
+	statistics:
+	{
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.690
+		// Urban development, population density.
+		urbanization: 0.740
+		// Availability and utilization of advanced technology.
+		technology: 0.720
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.540
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.663
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.133
+		
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.640
+		// Variance of population's social classes.
+		inequality: 0.134
+		// Low crime rate, personal safety, mortality.
+		safety: 0.834
+		// Rate of expansion, economic and population growth.
+		growth: 0.765
+		// Military strength, security, access to weapons.
+		military: 0.412
+	}
+	
+	// WIP: Will be used for dynamic location statistics.
+	statistics_lite:
+	{
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.690
+		// Urban development, population density.
+		urbanization: 0.741
+		// Availability and utilization of advanced technology.
+		technology: 0.722
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.541
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.663
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.133
+		
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.639
+		// Variance of population's social classes.
+		inequality: 0.133
+		// Crime rate, personal safety.
+		safety: 0.835
+		// Rate of expansion, economic and population growth.
+		growth: 0.765
+		// Military strength, security, access to weapons.
+		military: 0.412
+	}
+	
 	population:
 	{
 	
 	}
-	
-	// Urban development, population density.
-	urbanization: 0.740
-	// Availability and utilization of advanced technology.
-	technology: 0.720
-	// Industrial production, mechanization, engineering.
-	industrialization: 0.540
-	// Literacy, availability of education, skilled workers.
-	education: 0.690
-	// Standard of living, overall wealth of population and government.
-	wealth: 0.663
-	// Environmental damage, pollution, wastelandness.
-	devastation: 0.133
-	// Economic strength, employment rate, flow of goods.
-	economy: 0.640
-	// Variance of population's social classes.
-	inequality: 0.134
-	// Crime rate, personal safety.
-	safety: 0.834
-	// Rate of expansion, economic and population growth.
-	growth: 0.765
-	// Military strength, security, access to weapons.
-	military: 0.412
 }

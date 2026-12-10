@@ -1,6 +1,6 @@
 ﻿{
 	$prefab: "g.settlement.factory.00"
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Skumpus"
 	name_short: "Skumpus"
 	
@@ -39,6 +39,66 @@
 	
 	icon_offset: [0.250, -0.625]
 	text_offset: [0.250, 0.000]
+	
+	// Various statistics describing economy, industry, environment and society.
+	statistics:
+	{
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.580
+		// Urban development, population density.
+		urbanization: 0.780
+		// Availability and utilization of advanced technology.
+		technology: 0.690
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.820
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.544
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.475
+		
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.460
+		// Variance of population's social classes.
+		inequality: 0.399
+		// Low crime rate, personal safety, mortality.
+		safety: 0.653
+		// Rate of expansion, economic and population growth.
+		growth: 0.377
+		// Military strength, security, access to weapons.
+		military: 0.421
+	}
+	
+	// WIP: Will be used for dynamic location statistics.
+	statistics_lite:
+	{
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.580
+		// Urban development, population density.
+		urbanization: 0.780
+		// Availability and utilization of advanced technology.
+		technology: 0.690
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.820
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.545
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.475
+		
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.459
+		// Variance of population's social classes.
+		inequality: 0.400
+		// Crime rate, personal safety.
+		safety: 0.655
+		// Rate of expansion, economic and population growth.
+		growth: 0.376
+		// Military strength, security, access to weapons.
+		military: 0.420
+	}
 	
 	population:
 	{

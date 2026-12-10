@@ -1,6 +1,6 @@
 ﻿{
 	$prefab: "g.settlement.city.00"
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Frgal"
 	name_short: "Frgal"
 	
@@ -40,11 +40,78 @@
 	icon_offset: [0.125, -0.500]
 	text_offset: [0.125, 0.000]
 	
+	// Various statistics describing economy, industry, environment and society.
 	statistics:
 	{
 		
+		// Brutality of nature and population.
+		savagery: 0.070
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.910
+		// Urban development, population density.
+		urbanization: 1.100
+		// Availability and utilization of advanced technology.
+		technology: 2.100
+		// Industrial production, mechanization, engineering.
+		industrialization: 1.760
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 5.986
+		// Nature, wildlife, overgrowth, untamed nature.
+		wilderness: 0.090
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.346
+		
+		// Lawlessness, lack of organization.
+		anarchy: 0.040
 		// Economic strength, employment rate, flow of goods.
 		economy: 1.860
+		// Variance of population's social classes.
+		inequality: 0.320
+		// Low crime rate, personal safety, mortality.
+		safety: 0.829
+		// Rate of expansion, economic and population growth.
+		growth: 1.100
+		// Military strength, security, access to weapons.
+		military: 50.000
+	}
+	
+	// WIP: Will be used for dynamic location statistics.
+	statistics_lite:
+	{
+		
+		// Brutality of nature and population.
+		savagery: 0.071
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.910
+		// Urban development, population density.
+		urbanization: 1.000
+		// Availability and utilization of advanced technology.
+		technology: 1.000
+		// Industrial production, mechanization, engineering.
+		industrialization: 1.000
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 1.000
+		// Nature, wildlife, overgrowth, untamed nature.
+		wilderness: 0.090
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.345
+		
+		// Lawlessness, lack of organization.
+		anarchy: 0.039
+		// Economic strength, employment rate, flow of goods.
+		economy: 1.000
+		// Variance of population's social classes.
+		inequality: 0.322
+		// Crime rate, personal safety.
+		safety: 0.827
+		// Rate of expansion, economic and population growth.
+		growth: 1.000
+		// Military strength, security, access to weapons.
+		military: 1.000
 	}
 	
 	population:
@@ -80,6 +147,7 @@
 	growth: 1.100
 	// Military strength, security, access to weapons.
 	military: 50.000
+	
 	// Height in meters above sea level.
 	elevation: 4.000
 }

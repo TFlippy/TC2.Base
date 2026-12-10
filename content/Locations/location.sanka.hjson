@@ -1,6 +1,6 @@
 ﻿{
 	$prefab: "g.settlement.town.00"
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Sanka"
 	name_short: "Sanka"
 	
@@ -35,6 +35,64 @@
 	}
 	
 	text_offset: [0.000, 0.250]
+	
+	// Various statistics describing economy, industry, environment and society.
+	statistics:
+	{
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.210
+		// Urban development, population density.
+		urbanization: 0.050
+		// Availability and utilization of advanced technology.
+		technology: 0.070
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.190
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.105
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.709
+		
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.130
+		// Variance of population's social classes.
+		inequality: 0.055
+		// Low crime rate, personal safety, mortality.
+		safety: 0.568
+		// Rate of expansion, economic and population growth.
+		growth: -0.236
+		// Military strength, security, access to weapons.
+		military: 0.067
+	}
+	
+	// WIP: Will be used for dynamic location statistics.
+	statistics_lite:
+	{
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.212
+		// Urban development, population density.
+		urbanization: 0.051
+		// Availability and utilization of advanced technology.
+		technology: 0.071
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.188
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.106
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.710
+		
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.129
+		// Variance of population's social classes.
+		inequality: 0.055
+		// Crime rate, personal safety.
+		safety: 0.569
+		// Military strength, security, access to weapons.
+		military: 0.067
+	}
 	
 	population:
 	{

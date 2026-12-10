@@ -1,6 +1,6 @@
 ﻿{
 	$prefab: "g.settlement.military.00"
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Fuchtel"
 	name_short: "Fuchtel"
 	
@@ -41,6 +41,7 @@
 	icon_offset: [0.125, -0.125]
 	text_offset: [0.125, 0.500]
 	
+	// Various statistics describing economy, industry, environment and society.
 	statistics:
 	{
 		
@@ -49,7 +50,7 @@
 		// Urban development, population density.
 		urbanization: 0.790
 		// Availability and utilization of advanced technology.
-		technology: 0.960
+		technology: 1.266
 		// Industrial production, mechanization, engineering.
 		industrialization: 0.400
 		
@@ -62,12 +63,42 @@
 		economy: 0.590
 		// Variance of population's social classes.
 		inequality: 0.486
-		// Crime rate, personal safety.
+		// Low crime rate, personal safety, mortality.
 		safety: 0.992
 		// Rate of expansion, economic and population growth.
 		growth: 0.185
 		// Military strength, security, access to weapons.
 		military: 1.407
+	}
+	
+	// WIP: Will be used for dynamic location statistics.
+	statistics_lite:
+	{
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.678
+		// Urban development, population density.
+		urbanization: 0.788
+		// Availability and utilization of advanced technology.
+		technology: 1.000
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.400
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.725
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.176
+		
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.588
+		// Variance of population's social classes.
+		inequality: 0.486
+		// Crime rate, personal safety.
+		safety: 0.992
+		// Rate of expansion, economic and population growth.
+		growth: 0.184
+		// Military strength, security, access to weapons.
+		military: 1.000
 	}
 	
 	population:

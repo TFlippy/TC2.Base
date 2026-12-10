@@ -1,6 +1,6 @@
 ﻿{
 	$prefab: "g.settlement.city.00"
-	$version: "0.1.75.0"
+	$version: "0.1.77.0"
 	name: "Otrava"
 	name_short: "Otrava"
 	
@@ -38,6 +38,7 @@
 	
 	icon_offset: [0.000, -0.500]
 	
+	// Various statistics describing economy, industry, environment and society.
 	statistics:
 	{
 		
@@ -59,12 +60,42 @@
 		economy: 0.630
 		// Variance of population's social classes.
 		inequality: 0.623
-		// Crime rate, personal safety.
+		// Low crime rate, personal safety, mortality.
 		safety: 0.332
 		// Rate of expansion, economic and population growth.
 		growth: 0.379
 		// Military strength, security, access to weapons.
 		military: 0.838
+	}
+	
+	// WIP: Will be used for dynamic location statistics.
+	statistics_lite:
+	{
+		
+		// Literacy, availability of education, skilled workers.
+		education: 0.729
+		// Urban development, population density.
+		urbanization: 0.871
+		// Availability and utilization of advanced technology.
+		technology: 0.769
+		// Industrial production, mechanization, engineering.
+		industrialization: 0.831
+		
+		// Standard of living, overall wealth of population and government.
+		wealth: 0.667
+		// Environmental devastation, excavation, deforestation, wasteland-ness.
+		devastation: 0.969
+		
+		// Economic strength, employment rate, flow of goods.
+		economy: 0.631
+		// Variance of population's social classes.
+		inequality: 0.624
+		// Crime rate, personal safety.
+		safety: 0.333
+		// Rate of expansion, economic and population growth.
+		growth: 0.380
+		// Military strength, security, access to weapons.
+		military: 0.839
 	}
 	
 	population:
