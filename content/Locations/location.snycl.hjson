@@ -22,8 +22,8 @@
 	industry_primary: military, entertainment, tourism, hospitality, naval
 	industry: entertainment, construction, fishing, hospitality, wholesale, mercenary, munitions, weapons
 	
-	goods_trading: weapons, beverages, food, alcohol, machinery, explosives, vehicles, fuel, textiles, cooking, munitions, prisoners, tobacco, dangerous, military, manufactured
-	goods_demanded: beverages, food, metals, machinery, components, chemicals, explosives, refined, kobolds, arcane, technology, blueprints, construction_materials, tools, coal, fuel, clothing, cooking, energy, meat, prisoners, consumer, industrial, military, processed, smirglum
+	goods_trading: weapons, beverages, food, alcohol, machinery, explosives, vehicles, fuel, textiles, cooking, munitions, tobacco, dangerous, military, manufactured
+	goods_demanded: beverages, food, metals, machinery, components, chemicals, explosives, refined, kobolds, arcane, technology, construction_materials, tools, fuel, clothing, cooking, meat, consumer, industrial, military, processed, smirglum
 	goods_produced: weapons, beverages, food, alcohol, scrap, explosives, vehicles, tools, waste, dangerous, military
 	
 	h_prefecture: brabant

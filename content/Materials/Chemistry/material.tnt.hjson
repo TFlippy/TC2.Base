@@ -81,5 +81,11 @@
 		
 		geography_positive: none
 		geography_negative: none
+		
+		availability: 0.092
+		transportability: 0.805
+		reusability: 0.002
+		complexity: 0.721
+		tech: 0.650
 	}
 }

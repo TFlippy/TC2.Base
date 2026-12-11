@@ -21,7 +21,7 @@
 	
 	industry_primary: manufacturing, power, engineering
 	
-	goods_produced: refined, artificial, arcane, technology, fuel, energy
+	goods_produced: refined, finished_products, arcane, technology, fuel
 	
 	h_prefecture: brod
 	h_faction: energon

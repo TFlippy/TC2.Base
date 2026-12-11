@@ -21,9 +21,9 @@
 	
 	industry_primary: financial, telecommunications, manufacturing, high_tech, metallurgy, chemical, automotive, power, military, entertainment, arcane, biology, construction, tourism, logistics, food, textile, fishing, hospitality, real_estate, research, education, security, munitions, media, pharmaceutical, medical, railway, administrative, criminal, tobacco, trading, literature, propaganda, engineering, weapons, experimental, beverage, commerce, aviation, naval, architecture, luxury, jewelry, intel, alcohol
 	
-	goods_trading: weapons, beverages, food, alcohol, metals, scrap, machinery, components, drugs, ores, chemicals, explosives, refined, kobolds, natural, artificial, rocks, crops, water, vehicles, arcane, technology, blueprints, paper, medicine, raw, wood, construction_materials, tools, harvested, coal, fuel, clothing, textiles, minerals, herbs, mushrooms, plants, animals, cooking, jewelry, energy, waste, leather, munitions, soil, fertilizers, meat, livestock, prisoners, tobacco, dangerous, luxury, consumer, industrial, military, toys, stocks, manufactured, recycled, processed, smirglum
-	goods_demanded: weapons, beverages, food, alcohol, metals, machinery, components, drugs, chemicals, explosives, refined, kobolds, artificial, vehicles, arcane, technology, blueprints, paper, medicine, wood, construction_materials, tools, coal, fuel, clothing, textiles, minerals, herbs, mushrooms, plants, animals, cooking, jewelry, energy, leather, munitions, mined, meat, livestock, prisoners, tobacco, illegal, dangerous, luxury, consumer, industrial, military, toys, stocks, manufactured, processed, smirglum
-	goods_produced: weapons, beverages, food, alcohol, metals, scrap, machinery, components, drugs, chemicals, explosives, refined, kobolds, artificial, water, vehicles, arcane, technology, blueprints, paper, medicine, tools, fuel, clothing, textiles, cooking, jewelry, energy, waste, munitions, prisoners, luxury, consumer, industrial, military, toys, stocks, manufactured, processed, smirglum
+	goods_trading: weapons, beverages, food, alcohol, metals, scrap, machinery, components, drugs, ores, chemicals, explosives, refined, kobolds, natural, finished_products, rocks, crops, water, vehicles, arcane, technology, paper, medicine, raw, wood, construction_materials, tools, harvested, fuel, clothing, textiles, minerals, herbs, mushrooms, plants, cooking, jewelry, waste, leather, munitions, soil, meat, livestock, tobacco, dangerous, luxury, consumer, industrial, military, toys, manufactured, recycled, processed, smirglum
+	goods_demanded: weapons, beverages, food, alcohol, metals, machinery, components, drugs, chemicals, explosives, refined, kobolds, finished_products, vehicles, arcane, technology, paper, medicine, wood, construction_materials, tools, fuel, clothing, textiles, minerals, herbs, mushrooms, plants, cooking, jewelry, leather, munitions, mined, meat, livestock, tobacco, illegal, dangerous, luxury, consumer, industrial, military, toys, manufactured, processed, smirglum
+	goods_produced: weapons, beverages, food, alcohol, metals, scrap, machinery, components, drugs, chemicals, explosives, refined, kobolds, finished_products, water, vehicles, arcane, technology, paper, medicine, tools, fuel, clothing, textiles, cooking, jewelry, waste, munitions, luxury, consumer, industrial, military, toys, manufactured, processed, smirglum
 	
 	h_prefecture: novokordelsk
 	h_faction: imperial
@@ -131,35 +131,6 @@
 		kobold: 115000
 		giant: 78500
 	}
-	
-	// Urban development, population density.
-	urbanization: 2.732
-	// Availability and utilization of advanced technology.
-	technology: 4.134
-	// Industrial production, mechanization, engineering.
-	industrialization: 2.254
-	// Literacy, availability of education, skilled workers.
-	education: 0.940
-	// Standard of living, overall wealth of population and government.
-	wealth: 8.601
-	// Nature, wildlife, overgrowth, untamed nature.
-	wilderness: 0.029
-	// Environmental damage, pollution, wastelandness.
-	devastation: 0.242
-	// Brutality of nature and population.
-	savagery: 0.027
-	// Lawlessness, lack of organization.
-	anarchy: 0.016
-	// Economic strength, employment rate, flow of goods.
-	economy: 4.362
-	// Variance of population's social classes.
-	inequality: 0.433
-	// Crime rate, personal safety.
-	safety: 0.874
-	// Rate of expansion, economic and population growth.
-	growth: 2.170
-	// Military strength, security, access to weapons.
-	military: 79.502
 	
 	// Height in meters above sea level.
 	elevation: 11.000

@@ -23,8 +23,8 @@
 	industry_primary: logistics, commerce, aviation
 	industry: logistics, retail, colonization, trading
 	
-	goods_trading: weapons, beverages, food, alcohol, metals, machinery, components, drugs, chemicals, explosives, refined, artificial, arcane, technology, blueprints, paper, medicine, construction_materials, tools, fuel, clothing, textiles, herbs, jewelry, munitions, tobacco, luxury, consumer, industrial, military, manufactured, processed
-	goods_demanded: weapons, beverages, food, alcohol, components, drugs, chemicals, water, arcane, technology, blueprints, paper, medicine, tools, fuel, clothing, munitions, tobacco, military
+	goods_trading: weapons, beverages, food, alcohol, metals, machinery, components, drugs, chemicals, explosives, refined, finished_products, arcane, technology, paper, medicine, construction_materials, tools, fuel, clothing, textiles, herbs, jewelry, munitions, tobacco, luxury, consumer, industrial, military, manufactured, processed
+	goods_demanded: weapons, beverages, food, alcohol, components, drugs, chemicals, water, arcane, technology, paper, medicine, tools, fuel, clothing, munitions, tobacco, military
 	goods_produced: scrap, waste
 	
 	h_prefecture: brod

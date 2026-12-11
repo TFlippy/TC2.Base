@@ -81,7 +81,7 @@
 		buildings_produce: phlogiston
 		buildings_consume: factory, airport, trainyard, power_plant, docks, lighthouse, foundry, manufactory, refinery, laboratory, university, subway, train_station, metalworks, circus, fuel_depot, essenceworks, brickworks, steel_mill, bakery, glassworks
 		buildings_buy: none
-		buildings_sell: none
+		buildings_sell: airport, exchange, black_market, market, fuel_depot
 		
 		categories_produce: magitech, advanced, powerful, mechanized, ancient
 		categories_consume: military, industrial, urban, magitech, wealthy, advanced, innovative, powerful, modern, mechanized, airship

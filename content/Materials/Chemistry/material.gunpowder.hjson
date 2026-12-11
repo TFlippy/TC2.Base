@@ -56,24 +56,24 @@
 	commodity:
 	{
 		flags: none
-		categories: components, explosives, finished_products
+		categories: components, chemicals, explosives, finished_products, intermediate, dangerous, industrial, military, processed
 		
 		market_price: 8.500
 		market_price_per_kg_auto: 30.7971
-		market_supply_initial_ratio: 0.617
+		market_supply_initial_ratio: 0.530
 		
-		industries_produce: chemical, military, munitions, weapons
-		industries_consume: mining, military, hunting, construction, security, mercenary, munitions, weapons
+		industries_produce: low_tech, chemical, military, slaves, kobolds, munitions, weapons, penal
+		industries_consume: mining, scrap, military, hunting, entertainment, construction, kobolds, colonization, security, mercenary, munitions, criminal, engineering, weapons
 		industries_buy: none
 		industries_sell: none
 		
-		buildings_produce: factory, refinery, arsenal
+		buildings_produce: factory, labor_camp, refinery, school, arsenal
 		buildings_consume: bunker, minefield, artillery, constabulary, mine, barracks, arsenal, quarry
 		buildings_buy: none
 		buildings_sell: none
 		
-		categories_produce: military, industrial, fortified, mechanized
-		categories_consume: military, border, rebel, wilderness, frontier, fortified, warzone
+		categories_produce: military, industrial, developing, fortified, mechanized, dangerous
+		categories_consume: military, border, rebel, wilderness, criminal, lawless, frontier, fortified, warzone, excavated
 		categories_buy: none
 		categories_sell: none
 		

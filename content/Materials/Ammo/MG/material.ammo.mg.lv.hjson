@@ -70,7 +70,7 @@
 		industries_buy: none
 		industries_sell: none
 		
-		buildings_produce: factory, manufactory, arsenal, metalworks
+		buildings_produce: factory, labor_camp, manufactory, arsenal, metalworks
 		buildings_consume: bunker, walls, constabulary, checkpoint, barracks, arsenal, black_market
 		buildings_buy: none
 		buildings_sell: none
