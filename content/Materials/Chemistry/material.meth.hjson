@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Methamphetamine"
 	name_short: "Meth"
 	name_imperial: "Pervitin"
@@ -55,19 +55,30 @@
 	commodity:
 	{
 		flags: none
-		categories: drugs, medicine
+		categories: drugs, finished_products, medicine
 		
 		market_price: 48.800
 		market_price_per_kg_auto: 435.7143
 		market_supply_initial_ratio: 0.369
 		
-		industries_produce: criminal, chemical
-		industries_consume: criminal, entertainment, labor, military, hospitality, mercenary
+		industries_produce: chemical, criminal
+		industries_consume: military, entertainment, hospitality, labor, mercenary, criminal
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: laboratory, black_market, slum
-		buildings_consume: black_market, slum, bar, labor_camp
+		buildings_produce: slum, laboratory, black_market
+		buildings_consume: labor_camp, slum, bar, black_market
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: criminal, lawless, wasteland, decrepit
-		categories_consume: criminal, lawless, urban, frontier, residential
+		categories_produce: wasteland, criminal, decrepit, lawless
+		categories_consume: residential, criminal, urban, lawless, frontier
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.247
 	}
 }

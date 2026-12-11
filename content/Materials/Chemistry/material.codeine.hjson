@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Codeine"
 	name_short: "Codeine"
 	name_imperial: "Kodajn"
@@ -55,18 +55,29 @@
 	commodity:
 	{
 		flags: none
-		categories: drugs, medicine
+		categories: drugs, finished_products, medicine
 		
 		market_price: 51.300
 		market_price_per_kg_auto: 513.000
 		
-		industries_produce: pharmaceutical, medical, chemical, criminal
-		industries_consume: medical, pharmaceutical, criminal, military, trading, mercenary
+		industries_produce: chemical, pharmaceutical, medical, criminal
+		industries_consume: military, mercenary, pharmaceutical, medical, criminal, trading
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: laboratory, factory, black_market
-		buildings_consume: hospital, laboratory, black_market, barracks, slum
+		buildings_produce: factory, laboratory, black_market
+		buildings_consume: hospital, slum, laboratory, barracks, black_market
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: advanced, urban, criminal, lawless
-		categories_consume: urban, military, criminal, lawless, warzone
+		categories_produce: criminal, urban, lawless, advanced
+		categories_consume: military, criminal, urban, lawless, warzone
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.060
 	}
 }

@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Silver Brick"
 	name_short: "Sv.Brick"
 	name_imperial: "Spejblblok"
@@ -157,19 +157,28 @@
 	commodity:
 	{
 		flags: none
-		categories: metals, refined, luxury
+		categories: metals, components, refined, luxury
 		
 		market_price: 624.000
 		market_price_per_kg_auto: 38.32811
 		market_supply_initial_ratio: 0.826
 		
-		industries_produce: metallurgy, mining, financial
-		industries_consume: financial, jewelry, luxury, trading, high_tech, wholesale, retail, entertainment
+		industries_produce: financial, mining, metallurgy
+		industries_consume: financial, high_tech, entertainment, retail, wholesale, trading, luxury, jewelry
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: foundry, metalworks, bank
-		buildings_consume: bank, exchange, metalworks, manufactory, laboratory
+		buildings_consume: manufactory, laboratory, exchange, metalworks, bank
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, excavated, financial, advanced
-		categories_consume: wealthy, financial, commercial, mercantile, urban, powerful, modern
+		categories_produce: industrial, financial, advanced, excavated
+		categories_consume: commercial, urban, financial, wealthy, mercantile, powerful, modern
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

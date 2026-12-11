@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Gravel"
 	name_short: "Gravel"
 	name_imperial: "Jesterk"
@@ -57,19 +57,30 @@
 	commodity:
 	{
 		flags: none
-		categories: construction_materials
+		categories: rocks, raw, construction_materials, mined, soil, processed
 		
 		market_price: 1.600
 		market_price_per_kg_auto: 1.426025
 		
-		industries_produce: mining, construction, labor, low_tech
-		industries_consume: construction, railway, military, real_estate, engineering, colonization
+		industries_produce: mining, low_tech, construction, labor
+		industries_consume: military, construction, real_estate, colonization, railway, engineering
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: quarry, mine, labor_camp
-		buildings_consume: trainyard, brickworks, bunker, walls, checkpoint
+		buildings_produce: labor_camp, mine, quarry
+		buildings_consume: bunker, trainyard, walls, checkpoint, brickworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: excavated, wasteland, ruined, frontier, wilderness
-		categories_consume: industrial, military, developing, fortified, expansive, frontier
+		categories_produce: wilderness, wasteland, ruined, frontier, excavated
+		categories_consume: military, industrial, frontier, developing, fortified, expansive
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.521
 	}
 	
 	ammo:

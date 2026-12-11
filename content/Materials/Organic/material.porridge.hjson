@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Porridge"
 	name_short: "Porridge"
 	name_imperial: "Kasickus"
@@ -53,19 +53,28 @@
 	commodity:
 	{
 		flags: none
-		categories: food, cooking, consumer, manufactured, processed
+		categories: food, finished_products, cooking, consumer, manufactured, processed
 		
 		market_price: 2.100
 		market_price_per_kg_auto: 5.121951
 		market_supply_initial_ratio: 0.550
 		
-		industries_produce: food, agricultural
-		industries_consume: hospitality, labor, military, security, slaves, penal, retail
+		industries_produce: agricultural, food
+		industries_consume: military, hospitality, slaves, labor, retail, security, penal
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: farm, bakery
-		buildings_consume: labor_camp, prison, barracks, hospital, slum, bar, hotel, market
+		buildings_consume: hotel, hospital, prison, labor_camp, slum, bar, barracks, market
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: rural, agricultural, industrial
-		categories_consume: penal, developing, military, residential, urban, frontier
+		categories_produce: industrial, agricultural, rural
+		categories_consume: military, residential, penal, urban, frontier, developing
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

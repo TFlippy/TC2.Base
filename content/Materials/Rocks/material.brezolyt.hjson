@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	$note: "Based on dolomite, alabaster, gypsum."
 	name: "Brezolyt"
 	name_short: "Brezolyt"
@@ -53,18 +53,27 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: ores, rocks, raw, minerals, mined, industrial
 		
 		market_price: 2.000
 		market_price_per_kg_auto: 2.309469
 		
-		industries_produce: mining, colonization, construction
-		industries_consume: construction, manufacturing, chemical, low_tech
+		industries_produce: mining, construction, colonization
+		industries_consume: manufacturing, low_tech, chemical, construction
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: quarry, mine, labor_camp
-		buildings_consume: brickworks, glassworks, factory
+		buildings_produce: labor_camp, mine, quarry
+		buildings_consume: factory, brickworks, glassworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: wilderness, frontier, excavated, rural
-		categories_consume: urban, industrial, developing, expansive
+		categories_produce: wilderness, frontier, rural, excavated
+		categories_consume: industrial, urban, developing, expansive
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

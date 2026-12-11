@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Graphite (Powder)"
 	name_short: "Graphite P."
 	name_imperial: "Grafitpudr"
@@ -61,12 +61,23 @@
 		market_price_per_kg_auto: 7.500
 		
 		industries_produce: mining, metallurgy
-		industries_consume: manufacturing, metallurgy, engineering, literature, power, education, automotive
+		industries_consume: manufacturing, metallurgy, automotive, power, education, literature, engineering
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: mine, quarry, factory
-		buildings_consume: factory, foundry, metalworks, school, paper_mill, university, power_plant
+		buildings_produce: factory, mine, quarry
+		buildings_consume: factory, power_plant, foundry, university, school, metalworks, paper_mill
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: excavated, frontier, industrial
-		categories_consume: industrial, mechanized, urban, developing
+		categories_produce: industrial, frontier, excavated
+		categories_consume: industrial, urban, developing, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.112
 	}
 }

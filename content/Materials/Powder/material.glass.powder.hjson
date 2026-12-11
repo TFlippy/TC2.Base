@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Glass (Powder)"
 	name_short: "Glass P."
 	name_imperial: "Voknopudr"
@@ -62,12 +62,23 @@
 		market_supply_initial_ratio: 0.192
 		
 		industries_produce: manufacturing, scrap, construction
-		industries_consume: scrap, construction, chemical, manufacturing, metallurgy
+		industries_consume: manufacturing, metallurgy, scrap, chemical, construction
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: glassworks, scrapyard, factory, landfill
-		buildings_consume: glassworks, scrapyard, brickworks, factory
+		buildings_produce: factory, scrapyard, landfill, glassworks
+		buildings_consume: factory, scrapyard, brickworks, glassworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: urban, industrial, ruined, decrepit
-		categories_consume: industrial, developing, urban
+		categories_produce: industrial, urban, ruined, decrepit
+		categories_consume: industrial, urban, developing
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.200
 	}
 }

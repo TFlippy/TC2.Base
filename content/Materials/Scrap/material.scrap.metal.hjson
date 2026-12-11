@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Metal Scrap"
 	name_short: "Metal Scrap"
 	name_imperial: "Kovosrot"
@@ -57,20 +57,29 @@
 	commodity:
 	{
 		flags: none
-		categories: metals, scrap
+		categories: metals, scrap, waste, industrial, recycled
 		
 		market_price: 3.500
 		market_price_per_kg_auto: 3.723404
 		market_supply_initial_ratio: 0.161
 		
-		industries_produce: scrap, labor, military, mining, construction, manufacturing
-		industries_consume: metallurgy, scrap, manufacturing, low_tech, kobolds, engineering
+		industries_produce: mining, manufacturing, scrap, military, construction, labor
+		industries_consume: manufacturing, low_tech, metallurgy, scrap, kobolds, engineering
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: scrapyard, landfill, labor_camp, slum, factory
-		buildings_consume: foundry, steel_mill, metalworks, scrapyard, manufactory
+		buildings_produce: factory, labor_camp, slum, scrapyard, landfill
+		buildings_consume: foundry, manufactory, scrapyard, metalworks, steel_mill
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: ruined, abandoned, decrepit, warzone, wasteland, industrial
-		categories_consume: industrial, mechanized, developing, lawless, expansive
+		categories_produce: industrial, wasteland, abandoned, ruined, decrepit, warzone
+		categories_consume: industrial, lawless, developing, expansive, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Info regarding relations of other materials towards this material.

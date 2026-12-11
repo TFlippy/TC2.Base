@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Scrub's Chow"
 	name_short: "Chow"
 	name_imperial: "Papan"
@@ -56,19 +56,30 @@
 	commodity:
 	{
 		flags: none
-		categories: food, cooking, consumer, manufactured, processed
+		categories: food, finished_products, cooking, consumer, manufactured, processed
 		
 		market_price: 4.000
 		market_price_per_kg_auto: 8.000
 		market_supply_initial_ratio: 0.482
 		
-		industries_produce: food, manufacturing, agricultural
-		industries_consume: hospitality, retail, labor, military, security, slaves, penal
+		industries_produce: agricultural, manufacturing, food
+		industries_consume: military, hospitality, slaves, labor, retail, security, penal
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: factory, bakery, farm
-		buildings_consume: bar, hotel, barracks, labor_camp, prison, hospital, slum, market
+		buildings_produce: factory, farm, bakery
+		buildings_consume: hotel, hospital, prison, labor_camp, slum, bar, barracks, market
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: industrial, urban, agricultural, rural
-		categories_consume: residential, urban, military, developing, penal, frontier
+		categories_consume: military, residential, penal, urban, frontier, developing
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.493
 	}
 }

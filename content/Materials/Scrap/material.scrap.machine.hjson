@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Machine Scrap"
 	name_short: "M.Scrap"
 	name_imperial: "Robosrot"
@@ -57,19 +57,28 @@
 	commodity:
 	{
 		flags: none
-		categories: metals, scrap
+		categories: metals, scrap, machinery, components, technology, consumer, industrial, recycled, processed
 		
 		market_price: 9.400
 		market_price_per_kg_auto: 10.10753
 		market_supply_initial_ratio: 0.257
 		
-		industries_produce: scrap, military, manufacturing, mining, automotive, engineering, labor
-		industries_consume: scrap, metallurgy, engineering, manufacturing, low_tech, kobolds, automotive
+		industries_produce: mining, manufacturing, scrap, automotive, military, labor, engineering
+		industries_consume: manufacturing, low_tech, metallurgy, scrap, automotive, kobolds, engineering
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: scrapyard, landfill, factory, manufactory
-		buildings_consume: scrapyard, metalworks, manufactory, foundry, factory
+		buildings_produce: factory, manufactory, scrapyard, landfill
+		buildings_consume: factory, foundry, manufactory, scrapyard, metalworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: ruined, abandoned, decrepit, warzone, industrial, mechanized
-		categories_consume: industrial, mechanized, developing, lawless, frontier, military
+		categories_produce: industrial, abandoned, ruined, decrepit, warzone, mechanized
+		categories_consume: military, industrial, lawless, frontier, developing, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

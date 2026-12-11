@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Shite"
 	name_short: "Shite"
 	name_imperial: "Hovnus"
@@ -56,19 +56,28 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: natural, raw, animal_products, waste, agricultural, toys
 		
 		market_price: 0.400
 		market_price_per_kg_auto: 1.877934
 		
 		industries_produce: agricultural, scrap, biology
-		industries_consume: agricultural, biology, power, chemical, scrap, munitions, colonization
+		industries_consume: agricultural, scrap, chemical, power, biology, colonization, munitions
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: farm, zoo, landfill, slum
-		buildings_consume: farm, landfill, power_plant, laboratory
+		buildings_produce: slum, farm, landfill, zoo
+		buildings_consume: power_plant, laboratory, farm, landfill
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: rural, agricultural, urban, residential, decrepit, infested
-		categories_consume: agricultural, rural, frontier, developing, overgrown
+		categories_produce: residential, urban, decrepit, agricultural, infested, rural
+		categories_consume: overgrown, frontier, agricultural, developing, rural
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Damage-based conversions.

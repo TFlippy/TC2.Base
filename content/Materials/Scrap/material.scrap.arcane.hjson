@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "EC-Scrap"
 	name_short: "EC-Scrap"
 	name_imperial: "Arkosrot"
@@ -61,14 +61,23 @@
 		market_price_per_kg_auto: 18.45161
 		market_supply_initial_ratio: 0.248
 		
-		industries_produce: arcane, high_tech, research, experimental, scrap, military
-		industries_consume: arcane, scrap, metallurgy, research, high_tech, experimental, kobolds, criminal
+		industries_produce: high_tech, scrap, military, arcane, research, experimental
+		industries_consume: high_tech, metallurgy, scrap, arcane, kobolds, research, criminal, experimental
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: laboratory, scrapyard, essenceworks, arsenal
-		buildings_consume: scrapyard, essenceworks, laboratory, black_market, foundry
+		buildings_produce: laboratory, arsenal, scrapyard, essenceworks
+		buildings_consume: foundry, laboratory, scrapyard, black_market, essenceworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: magitech, advanced, innovative, ruined, abandoned, warzone
-		categories_consume: magitech, innovative, industrial, advanced, lawless
+		categories_produce: abandoned, ruined, magitech, advanced, innovative, warzone
+		categories_consume: industrial, lawless, magitech, advanced, innovative
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Info regarding relations of other materials towards this material.

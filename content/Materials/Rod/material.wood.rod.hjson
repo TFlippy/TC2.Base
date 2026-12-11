@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Wooden Bar"
 	name_short: "Wd.Bar"
 	name_imperial: "Drevotyc"
@@ -109,20 +109,29 @@
 	commodity:
 	{
 		flags: subsidized
-		categories: construction_materials
+		categories: components, construction_materials
 		
 		market_price: 4.800
 		market_price_per_kg_auto: 8.556578
 		market_supply_initial_ratio: 0.775
 		
-		industries_produce: logging, manufacturing, low_tech
-		industries_consume: construction, furniture, low_tech, manufacturing, railway, engineering
+		industries_produce: manufacturing, low_tech, logging
+		industries_consume: manufacturing, low_tech, construction, railway, engineering, furniture
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: lumber_mill, factory, manufactory
-		buildings_consume: factory, manufactory, mine, trainyard, warehouse
+		buildings_produce: factory, manufactory, lumber_mill
+		buildings_consume: warehouse, factory, trainyard, manufactory, mine
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: forested, rural, frontier, overgrown, developing
-		categories_consume: developing, rural, frontier, industrial, expansive, urban
+		categories_produce: overgrown, frontier, developing, rural, forested
+		categories_consume: industrial, urban, frontier, developing, rural, expansive
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	fuel:

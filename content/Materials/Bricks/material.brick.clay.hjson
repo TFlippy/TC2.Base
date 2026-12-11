@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Clay Bricks"
 	name_short: "Bricks"
 	name_dumb: "Brick"
@@ -55,19 +55,28 @@
 	commodity:
 	{
 		flags: none
-		categories: construction_materials
+		categories: finished_products, construction_materials
 		
 		market_price: 2.200
 		market_price_per_kg_auto: 4.313725
 		market_supply_initial_ratio: 0.524
 		
 		industries_produce: manufacturing, low_tech, construction, labor, colonization
-		industries_consume: construction, real_estate, labor, colonization, military, engineering
+		industries_consume: military, construction, labor, real_estate, colonization, engineering
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: brickworks, labor_camp, quarry, manufactory
-		buildings_consume: apartments, walls, bunker, barracks, factory
+		buildings_produce: labor_camp, manufactory, quarry, brickworks
+		buildings_consume: factory, bunker, walls, apartments, barracks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, urban, developing, frontier
-		categories_consume: residential, urban, developing, rural, frontier, expansive, military
+		categories_produce: industrial, urban, frontier, developing
+		categories_consume: military, residential, urban, frontier, developing, rural, expansive
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Smirglum Sheet"
 	name_short: "Sg.Sheet"
 	name_imperial: "Smirglplat"
@@ -112,20 +112,29 @@
 	commodity:
 	{
 		flags: none
-		categories: metals, construction_materials, smirglum
+		categories: metals, components, construction_materials, smirglum
 		
 		market_price: 158.000
 		market_price_per_kg_auto: 17.60179
 		market_supply_initial_ratio: 0.445
 		
-		industries_produce: metallurgy, manufacturing, high_tech, arcane
-		industries_consume: high_tech, arcane, military, weapons, engineering, aviation, naval, automotive, research, experimental
+		industries_produce: manufacturing, high_tech, metallurgy, arcane
+		industries_consume: high_tech, automotive, military, arcane, research, engineering, weapons, experimental, aviation, naval
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: foundry, metalworks, manufactory, essenceworks
-		buildings_consume: factory, manufactory, arsenal, laboratory, airport, docks
+		buildings_produce: foundry, manufactory, metalworks, essenceworks
+		buildings_consume: factory, airport, docks, manufactory, laboratory, arsenal
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, magitech, advanced, modern, innovative
-		categories_consume: military, magitech, advanced, modern, innovative, fortified, powerful
+		categories_produce: industrial, magitech, advanced, innovative, modern
+		categories_consume: military, magitech, advanced, fortified, innovative, powerful, modern
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Damage-based conversions.

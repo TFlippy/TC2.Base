@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Magitronic Computron"
 	name_short: "Computron"
 	name_imperial: "Linuks"
@@ -55,20 +55,31 @@
 	commodity:
 	{
 		flags: none
-		categories: machinery, components, arcane, technology, luxury, consumer, industrial, manufactured, smirglum
+		categories: machinery, components, finished_products, arcane, technology, luxury, consumer, industrial, manufactured, smirglum
 		
 		market_price: 6870.000
 		market_price_per_kg_auto: 105.6923
 		market_supply_initial_ratio: 0.224
 		
-		industries_produce: high_tech, arcane, manufacturing, research, engineering, experimental
-		industries_consume: financial, telecommunications, military, research, administrative, aviation, education, security, media, engineering
+		industries_produce: manufacturing, high_tech, arcane, research, engineering, experimental
+		industries_consume: financial, telecommunications, military, research, education, security, media, administrative, engineering, aviation
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: laboratory, factory, manufactory, essenceworks
-		buildings_consume: office, bank, laboratory, university, exchange, skyscraper, transmitter, arsenal
+		buildings_produce: factory, manufactory, laboratory, essenceworks
+		buildings_consume: office, skyscraper, laboratory, university, exchange, arsenal, bank, transmitter
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: advanced, innovative, magitech, modern, industrial
-		categories_consume: advanced, modern, wealthy, financial, governmental, military, innovative, powerful, magitech
+		categories_produce: industrial, magitech, advanced, innovative, modern
+		categories_consume: military, governmental, financial, magitech, wealthy, advanced, innovative, powerful, modern
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.066
 	}
 	
 	// Damage-based conversions.

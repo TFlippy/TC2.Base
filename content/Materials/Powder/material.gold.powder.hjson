@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Gold Powder"
 	name_short: "Gd.Powder"
 	name_imperial: "Zlopudr"
@@ -57,20 +57,31 @@
 	commodity:
 	{
 		flags: none
-		categories: metals, refined, luxury
+		categories: metals, components, refined, luxury
 		
 		market_price: 93.600
 		market_price_per_kg_auto: 55.61629
 		market_supply_initial_ratio: 0.207
 		
 		industries_produce: mining, metallurgy, jewelry
-		industries_consume: jewelry, financial, luxury, arcane, high_tech, trading, entertainment
+		industries_consume: financial, high_tech, entertainment, arcane, trading, luxury, jewelry
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: mine, metalworks, foundry
-		buildings_consume: bank, exchange, metalworks, manufactory, laboratory, essenceworks
+		buildings_produce: foundry, mine, metalworks
+		buildings_consume: manufactory, laboratory, exchange, metalworks, bank, essenceworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: frontier, excavated, industrial
-		categories_consume: wealthy, financial, commercial, urban, advanced, magitech
+		categories_produce: industrial, frontier, excavated
+		categories_consume: commercial, urban, financial, magitech, wealthy, advanced
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.087
 	}
 	
 	// Info regarding relations of other materials towards this material.

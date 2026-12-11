@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Twuk Bits"
 	name_short: "Twuk"
 	name_imperial: "Twuk"
@@ -58,19 +58,28 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: natural, raw, animal_products, agricultural, consumer, toys
 		
 		market_price: 18.800
 		market_price_per_kg_auto: 17.01357
 		
-		industries_produce: hunting, biology, kobolds, textile
-		industries_consume: textile, kobolds, manufacturing, low_tech, military, furniture, medical
+		industries_produce: hunting, biology, textile, kobolds
+		industries_consume: manufacturing, low_tech, military, textile, kobolds, medical, furniture
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: zoo, farm
-		buildings_consume: factory, manufactory, hospital, barracks
+		buildings_produce: farm, zoo
+		buildings_consume: factory, hospital, manufactory, barracks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: wilderness, infested, overgrown, uncharted
-		categories_consume: industrial, military, developing, frontier
+		categories_produce: wilderness, overgrown, ruined, frontier, infested, rural, forested, uncharted, dangerous
+		categories_consume: military, industrial, frontier, developing
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Info regarding relations of other materials towards this material.

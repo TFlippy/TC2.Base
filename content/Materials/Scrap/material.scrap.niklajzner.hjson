@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Niklajzner Scrap"
 	name_short: "Nkz.Scrap"
 	name_imperial: "Niklsrot"
@@ -61,20 +61,29 @@
 	commodity:
 	{
 		flags: none
-		categories: metals, scrap
+		categories: metals, scrap, ores, raw, minerals, industrial
 		
 		market_price: 4.100
 		market_price_per_kg_auto: 2.29038
 		market_supply_initial_ratio: 0.142
 		
-		industries_produce: scrap, mining, metallurgy, labor, military
-		industries_consume: metallurgy, scrap, manufacturing, military, engineering, weapons
+		industries_produce: mining, metallurgy, scrap, military, labor
+		industries_consume: manufacturing, metallurgy, scrap, military, engineering, weapons
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: scrapyard, mine, labor_camp, foundry
-		buildings_consume: steel_mill, foundry, metalworks, scrapyard
+		buildings_produce: labor_camp, foundry, mine, scrapyard
+		buildings_consume: foundry, scrapyard, metalworks, steel_mill
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: ruined, abandoned, excavated, decrepit, industrial
-		categories_consume: industrial, military, mechanized, advanced, fortified
+		categories_produce: industrial, abandoned, ruined, decrepit, excavated
+		categories_consume: military, industrial, advanced, fortified, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Damage-based conversions.

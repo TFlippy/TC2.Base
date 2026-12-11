@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	$note:
 		'''
 		- Roughly 61.80% Smirglum (22.402 kg), 38.20% Gold (13.847 kg)
@@ -162,19 +162,28 @@
 	commodity:
 	{
 		flags: none
-		categories: metals, construction_materials, smirglum
+		categories: metals, components, construction_materials, smirglum
 		
 		market_price: 668.700
 		market_price_per_kg_auto: 18.44703
 		market_supply_initial_ratio: 0.631
 		
-		industries_produce: metallurgy, high_tech, arcane, experimental
-		industries_consume: high_tech, arcane, research, experimental, jewelry, luxury, weapons, military
+		industries_produce: high_tech, metallurgy, arcane, experimental
+		industries_consume: high_tech, military, arcane, research, weapons, experimental, luxury, jewelry
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: foundry, metalworks, essenceworks, laboratory
-		buildings_consume: manufactory, laboratory, university, essenceworks, arsenal, bank
+		buildings_produce: foundry, laboratory, metalworks, essenceworks
+		buildings_consume: manufactory, laboratory, university, arsenal, bank, essenceworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: magitech, advanced, innovative, wealthy
-		categories_consume: magitech, advanced, innovative, wealthy, powerful, ancient
+		categories_produce: magitech, wealthy, advanced, innovative
+		categories_consume: magitech, wealthy, advanced, innovative, powerful, ancient
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

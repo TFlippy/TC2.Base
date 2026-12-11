@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Black Powder"
 	name_short: "Gunpowder"
 	name_imperial: "Buchpudr"
@@ -56,20 +56,31 @@
 	commodity:
 	{
 		flags: none
-		categories: explosives
+		categories: components, explosives, finished_products
 		
 		market_price: 8.500
 		market_price_per_kg_auto: 30.7971
 		market_supply_initial_ratio: 0.617
 		
-		industries_produce: munitions, chemical, military, weapons
-		industries_consume: munitions, military, mining, weapons, hunting, construction, security, mercenary
+		industries_produce: chemical, military, munitions, weapons
+		industries_consume: mining, military, hunting, construction, security, mercenary, munitions, weapons
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: factory, arsenal, refinery
-		buildings_consume: arsenal, mine, barracks, bunker, artillery, minefield, quarry, constabulary
+		buildings_produce: factory, refinery, arsenal
+		buildings_consume: bunker, minefield, artillery, constabulary, mine, barracks, arsenal, quarry
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, military, fortified, mechanized
-		categories_consume: military, warzone, frontier, border, rebel, fortified, wilderness
+		categories_produce: military, industrial, fortified, mechanized
+		categories_consume: military, border, rebel, wilderness, frontier, fortified, warzone
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.320
 	}
 	
 	// Info regarding relations of other materials towards this material.

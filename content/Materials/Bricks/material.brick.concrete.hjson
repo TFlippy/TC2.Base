@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Concrete Slabs"
 	name_short: "Concrete"
 	name_dumb: "Stone Brick"
@@ -60,7 +60,7 @@
 	commodity:
 	{
 		flags: subsidized, standard
-		categories: artificial, construction_materials, industrial, manufactured, recycled
+		categories: finished_products, construction_materials, industrial, manufactured, recycled
 		
 		market_price: 7.600
 		market_price_per_kg_auto: 4.367816
@@ -70,16 +70,23 @@
 		
 		industries_produce: manufacturing, low_tech, construction, colonization, engineering, architecture
 		industries_consume: military, construction, labor, real_estate, colonization, engineering, architecture
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: factory, labor_camp, manufactory, quarry, brickworks
+		buildings_consume: none
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: industrial, urban, abandoned, ruined, fortified, excavated
 		categories_consume: military, industrial, residential, urban, advanced, developing, fortified, modern, expansive
+		categories_buy: none
+		categories_sell: none
 		
 		geography_positive: excavated, wasteland, urban, underground
 		geography_negative: damp, swamps, aerial, sky, mobile
 		
-		availability: 0.9741
+		availability: 0.3601
 	}
 	
 	// Residues from crafting/work.

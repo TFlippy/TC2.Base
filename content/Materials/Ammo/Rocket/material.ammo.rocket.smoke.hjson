@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "RG-68.1mm/SM Rocket"
 	name_short: "RG-68.1mm/SM"
 	description:
@@ -58,20 +58,31 @@
 	commodity:
 	{
 		flags: none
-		categories: weapons, explosives, munitions, dangerous, toys, manufactured
+		categories: weapons, explosives, finished_products, munitions, dangerous, toys, manufactured
 		
 		market_price: 180.000
 		market_price_per_kg_auto: 60.000
 		market_supply_initial_ratio: 0.139
 		
-		industries_produce: munitions, chemical, weapons, manufacturing, military
-		industries_consume: military, security, mercenary, entertainment, criminal, exploration
+		industries_produce: manufacturing, chemical, military, munitions, weapons
+		industries_consume: military, entertainment, exploration, security, mercenary, criminal
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: arsenal, factory, refinery
-		buildings_consume: barracks, checkpoint, constabulary, bunker, black_market, theatre
+		buildings_produce: factory, refinery, arsenal
+		buildings_consume: bunker, theatre, constabulary, checkpoint, barracks, black_market
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: military, industrial, mechanized, urban
-		categories_consume: military, rebel, warzone, border, lawless, criminal, secure
+		categories_produce: military, industrial, urban, mechanized
+		categories_consume: military, border, rebel, criminal, lawless, secure, warzone
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.088
 	}
 	
 	ammo:

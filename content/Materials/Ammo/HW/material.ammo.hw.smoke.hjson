@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "HW-106.7mm/SM Shell"
 	name_short: "HW-106.7mm/SM"
 	description:
@@ -58,20 +58,31 @@
 	commodity:
 	{
 		flags: none
-		categories: weapons, explosives, munitions, dangerous, military, manufactured
+		categories: weapons, explosives, finished_products, munitions, dangerous, military, manufactured
 		
 		market_price: 750.000
 		market_price_per_kg_auto: 93.750
 		market_supply_initial_ratio: 0.258
 		
-		industries_produce: munitions, weapons, military, chemical, manufacturing
-		industries_consume: military, naval, weapons, mercenary, security, entertainment
+		industries_produce: manufacturing, chemical, military, munitions, weapons
+		industries_consume: military, entertainment, security, mercenary, weapons, naval
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: arsenal, factory, refinery
-		buildings_consume: artillery, bunker, arsenal, docks, barracks, checkpoint
+		buildings_produce: factory, refinery, arsenal
+		buildings_consume: bunker, artillery, docks, checkpoint, barracks, arsenal
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: military, industrial, mechanized, advanced
-		categories_consume: military, warzone, border, fortified, rebel, coastal, secure
+		categories_produce: military, industrial, advanced, mechanized
+		categories_consume: military, border, rebel, secure, fortified, coastal, warzone
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.049
 	}
 	
 	ammo:

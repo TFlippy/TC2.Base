@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Ferrous Scrap"
 	name_short: "Ferr.Scrap"
 	name_imperial: "Ferosrot"
@@ -57,19 +57,28 @@
 	commodity:
 	{
 		flags: none
-		categories: metals, scrap
+		categories: metals, scrap, raw, waste, industrial, recycled
 		
 		market_price: 1.300
 		market_price_per_kg_auto: 1.12069
 		market_supply_initial_ratio: 0.277
 		
-		industries_produce: scrap, labor, construction, military, mining, manufacturing
-		industries_consume: metallurgy, scrap, manufacturing, low_tech, kobolds, construction
+		industries_produce: mining, manufacturing, scrap, military, construction, labor
+		industries_consume: manufacturing, low_tech, metallurgy, scrap, construction, kobolds
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: scrapyard, landfill, labor_camp, slum
-		buildings_consume: foundry, steel_mill, metalworks, scrapyard
+		buildings_produce: labor_camp, slum, scrapyard, landfill
+		buildings_consume: foundry, scrapyard, metalworks, steel_mill
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: ruined, abandoned, decrepit, wasteland, warzone, industrial
-		categories_consume: industrial, mechanized, developing, lawless, expansive
+		categories_produce: industrial, wasteland, abandoned, ruined, decrepit, warzone
+		categories_consume: industrial, lawless, developing, expansive, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

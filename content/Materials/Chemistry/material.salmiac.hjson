@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Salmiac"
 	name_short: "Salmiac"
 	name_imperial: "Salcmijak"
@@ -55,18 +55,27 @@
 	commodity:
 	{
 		flags: none
-		categories: food, cooking
+		categories: chemicals, refined, minerals, cooking, agricultural, consumer, industrial, commercial, toys, processed
 		
 		market_price: 19.400
 		market_price_per_kg_auto: 37.30769
 		
-		industries_produce: chemical, mining, food
-		industries_consume: chemical, metallurgy, food, medical, textile, pharmaceutical, power
+		industries_produce: mining, chemical, food
+		industries_consume: metallurgy, chemical, power, food, textile, pharmaceutical, medical
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: refinery, mine, factory
-		buildings_consume: metalworks, factory, laboratory, bakery, foundry, hospital
+		buildings_produce: factory, refinery, mine
+		buildings_consume: factory, hospital, foundry, laboratory, metalworks, bakery
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: industrial, wasteland, excavated
-		categories_consume: industrial, urban, commercial, residential
+		categories_consume: industrial, commercial, residential, urban
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

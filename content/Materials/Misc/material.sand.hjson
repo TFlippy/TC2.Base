@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Sand"
 	name_short: "Sand"
 	name_dumb: "Sand"
@@ -55,18 +55,27 @@
 	commodity:
 	{
 		flags: none
-		categories: construction_materials
+		categories: construction_materials, minerals, mined, industrial
 		
 		market_price: 1.800
 		market_price_per_kg_auto: 1.47541
 		
-		industries_produce: mining, construction, labor, low_tech
-		industries_consume: manufacturing, construction, metallurgy, chemical, military, real_estate
+		industries_produce: mining, low_tech, construction, labor
+		industries_consume: manufacturing, metallurgy, chemical, military, construction, real_estate
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: quarry, mine, labor_camp
-		buildings_consume: glassworks, foundry, brickworks, factory, bunker
+		buildings_produce: labor_camp, mine, quarry
+		buildings_consume: factory, bunker, foundry, brickworks, glassworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: wasteland, excavated, wilderness, coastal, frontier
-		categories_consume: industrial, military, urban, developing, fortified, expansive
+		categories_produce: wilderness, wasteland, frontier, coastal, excavated
+		categories_consume: military, industrial, urban, developing, fortified, expansive
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

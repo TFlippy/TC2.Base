@@ -60,7 +60,7 @@
 	commodity:
 	{
 		flags: none
-		categories: weapons, munitions, toys, manufactured
+		categories: weapons, finished_products, waste, munitions, consumer, toys, manufactured, recycled
 		
 		market_price: 1.000
 		market_price_per_kg_auto: 11.36364

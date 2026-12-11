@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Gold Chunk"
 	name_short: "Gd.Chunk"
 	name_imperial: "Zlo"
@@ -118,14 +118,25 @@
 		market_price_per_kg_auto: 42.64626
 		market_supply_initial_ratio: 0.159
 		
-		industries_produce: mining, exploration, colonization
-		industries_consume: metallurgy, financial, jewelry, luxury, trading, high_tech
+		industries_produce: mining, colonization, exploration
+		industries_consume: financial, high_tech, metallurgy, trading, luxury, jewelry
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: mine, quarry, labor_camp
-		buildings_consume: foundry, metalworks, bank, exchange
+		buildings_produce: labor_camp, mine, quarry
+		buildings_consume: foundry, exchange, metalworks, bank
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: wilderness, frontier, excavated, uncharted
-		categories_consume: wealthy, financial, commercial, mercantile
+		categories_consume: commercial, financial, wealthy, mercantile
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.061
 	}
 	
 	// Info regarding relations of other materials towards this material.

@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Cmajzl"
 	name_short: "Cmajzl"
 	name_imperial: "Cmajzl"
@@ -58,13 +58,24 @@
 		market_price_per_kg_auto: 2.745996
 		
 		industries_produce: agricultural, food, colonization
-		industries_consume: food, hospitality, labor, slaves, military, penal
+		industries_consume: military, food, hospitality, slaves, labor, penal
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: farm
-		buildings_consume: bar, labor_camp, prison, slum, barracks, market
+		buildings_consume: prison, labor_camp, slum, bar, barracks, market
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: rural, agricultural, frontier, overgrown
-		categories_consume: residential, developing, penal, rural, frontier, military
+		categories_produce: overgrown, frontier, agricultural, rural
+		categories_consume: military, residential, penal, frontier, developing, rural
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.511
 	}
 	
 	// Damage-based conversions.

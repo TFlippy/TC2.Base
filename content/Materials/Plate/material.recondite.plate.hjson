@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Recondite Sheet"
 	name_short: "Rec.Sheet"
 	name_imperial: "Rekonplat"
@@ -113,19 +113,28 @@
 	commodity:
 	{
 		flags: none
-		categories: metals, construction_materials, smirglum
+		categories: metals, components, construction_materials, smirglum
 		
 		market_price: 98.700
 		market_price_per_kg_auto: 15.04173
 		market_supply_initial_ratio: 0.784
 		
-		industries_produce: metallurgy, high_tech, arcane, experimental
-		industries_consume: high_tech, arcane, telecommunications, power, engineering, research, experimental
+		industries_produce: high_tech, metallurgy, arcane, experimental
+		industries_consume: telecommunications, high_tech, power, arcane, research, engineering, experimental
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: foundry, metalworks, essenceworks, laboratory
-		buildings_consume: manufactory, laboratory, university, essenceworks, power_plant, transmitter
+		buildings_produce: foundry, laboratory, metalworks, essenceworks
+		buildings_consume: power_plant, manufactory, laboratory, university, essenceworks, transmitter
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: industrial, magitech, advanced, innovative
-		categories_consume: magitech, advanced, innovative, modern, powerful, wealthy
+		categories_consume: magitech, wealthy, advanced, innovative, powerful, modern
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

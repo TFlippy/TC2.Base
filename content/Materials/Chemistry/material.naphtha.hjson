@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Naphtha"
 	name_short: "Naphtha"
 	name_imperial: "Nafta"
@@ -59,20 +59,29 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: chemicals, refined, fuel, consumer, industrial, processed
 		
 		market_price: 8.000
 		market_price_per_kg_auto: 10.20408
 		market_supply_initial_ratio: 0.844
 		
-		industries_produce: chemical, power, metallurgy
-		industries_consume: chemical, power, automotive, textile, military, construction, low_tech
+		industries_produce: metallurgy, chemical, power
+		industries_consume: low_tech, chemical, automotive, power, military, construction, textile
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: refinery, steel_mill, factory
-		buildings_consume: power_plant, factory, fuel_depot, docks, trainyard, arsenal
+		buildings_produce: factory, refinery, steel_mill
+		buildings_consume: factory, trainyard, power_plant, docks, arsenal, fuel_depot
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: industrial, polluted, mechanized
-		categories_consume: industrial, urban, military, expansive, mechanized
+		categories_consume: military, industrial, urban, expansive, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	fuel:

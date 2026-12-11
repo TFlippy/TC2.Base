@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Compacted Scrap"
 	name_short: "Compact Scrap"
 	name_imperial: "Komposrot"
@@ -107,20 +107,29 @@
 	commodity:
 	{
 		flags: none
-		categories: scrap
+		categories: metals, scrap, machinery, components, waste, industrial, manufactured, recycled, processed
 		
 		market_price: 12.100
 		market_price_per_kg_auto: 8.402778
 		market_supply_initial_ratio: 0.404
 		
-		industries_produce: scrap, metallurgy, manufacturing, military, logistics
-		industries_consume: metallurgy, manufacturing, scrap, low_tech, kobolds
+		industries_produce: manufacturing, metallurgy, scrap, military, logistics
+		industries_consume: manufacturing, low_tech, metallurgy, scrap, kobolds
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: scrapyard, factory, manufactory
-		buildings_consume: foundry, steel_mill, metalworks, scrapyard, factory
+		buildings_produce: factory, manufactory, scrapyard
+		buildings_consume: factory, foundry, scrapyard, metalworks, steel_mill
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, mechanized, urban, ruined, abandoned
-		categories_consume: industrial, mechanized, developing, modern, expansive
+		categories_produce: industrial, urban, abandoned, ruined, mechanized
+		categories_consume: industrial, developing, modern, expansive, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Info regarding relations of other materials towards this material.

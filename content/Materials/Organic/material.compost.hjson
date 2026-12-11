@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Compost"
 	name_short: "Compost"
 	name_imperial: "Protohovno"
@@ -63,11 +63,22 @@
 		
 		industries_produce: agricultural, scrap, biology
 		industries_consume: agricultural, biology, food, colonization
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: farm, landfill, scrapyard
+		buildings_produce: farm, scrapyard, landfill
 		buildings_consume: farm, zoo
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: rural, agricultural, urban, residential
-		categories_consume: agricultural, rural, overgrown, frontier
+		categories_produce: residential, urban, agricultural, rural
+		categories_consume: overgrown, frontier, agricultural, rural
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.309
 	}
 }

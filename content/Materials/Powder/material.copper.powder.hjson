@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Copper Powder"
 	name_short: "Cop.Powder"
 	name_imperial: "Kuprpudr"
@@ -63,14 +63,25 @@
 		market_price_per_kg_auto: 13.35674
 		market_supply_initial_ratio: 0.399
 		
-		industries_produce: metallurgy, manufacturing, scrap, mining
-		industries_consume: manufacturing, chemical, engineering, munitions, high_tech, telecommunications, weapons
+		industries_produce: mining, manufacturing, metallurgy, scrap
+		industries_consume: telecommunications, manufacturing, high_tech, chemical, munitions, engineering, weapons
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: foundry, metalworks, factory, scrapyard
-		buildings_consume: factory, manufactory, arsenal, laboratory, metalworks
+		buildings_produce: factory, foundry, scrapyard, metalworks
+		buildings_consume: factory, manufactory, laboratory, arsenal, metalworks
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: industrial, urban, modern, mechanized
-		categories_consume: military, industrial, urban, modern, mechanized, advanced
+		categories_consume: military, industrial, urban, advanced, modern, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.241
 	}
 	
 	// Damage-based conversions.

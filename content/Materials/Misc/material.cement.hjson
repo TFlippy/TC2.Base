@@ -55,7 +55,7 @@
 	commodity:
 	{
 		flags: subsidized
-		categories: construction_materials
+		categories: components, construction_materials
 		
 		market_price: 13.100
 		market_price_per_kg_auto: 9.924242
@@ -78,5 +78,7 @@
 		
 		geography_positive: none
 		geography_negative: none
+		
+		availability: 0.382
 	}
 }

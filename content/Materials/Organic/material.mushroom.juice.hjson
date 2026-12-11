@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Mushroom Juice"
 	name_short: "Mushroom J."
 	name_imperial: "Houbka"
@@ -55,19 +55,28 @@
 	commodity:
 	{
 		flags: none
-		categories: beverages, food, mushrooms, cooking, consumer, manufactured
+		categories: beverages, food, refined, natural, finished_products, mushrooms, cooking, agricultural, consumer, commercial, manufactured, processed
 		
 		market_price: 7.000
 		market_price_per_kg_auto: 9.421266
 		market_supply_initial_ratio: 0.523
 		
-		industries_produce: beverage, food, biology, agricultural
-		industries_consume: hospitality, retail, food, labor, military, security, kobolds, beverage
+		industries_produce: agricultural, biology, food, beverage
+		industries_consume: military, food, hospitality, labor, kobolds, retail, security, beverage
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: brewery, farm, factory
-		buildings_consume: bar, hotel, barracks, labor_camp, market, slum, prison
+		buildings_produce: factory, farm, brewery
+		buildings_consume: hotel, prison, labor_camp, slum, bar, barracks, market
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: overgrown, rural, agricultural, industrial
-		categories_consume: residential, urban, developing, military, lawless, commercial
+		categories_produce: industrial, overgrown, agricultural, rural
+		categories_consume: military, commercial, residential, urban, lawless, developing
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Tobacco"
 	name_short: "Tobacco"
 	name_imperial: "Tabak"
@@ -52,18 +52,27 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: drugs, natural, tobacco, consumer, toys, processed
 		
 		market_price: 3.400
 		market_price_per_kg_auto: 34.000
 		
-		industries_produce: agricultural, tobacco, colonization
-		industries_consume: tobacco, hospitality, retail, military, entertainment, criminal, trading, luxury
+		industries_produce: agricultural, colonization, tobacco
+		industries_consume: military, entertainment, hospitality, retail, criminal, tobacco, trading, luxury
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: farm
-		buildings_consume: bar, hotel, market, theatre, barracks, black_market
+		buildings_consume: hotel, theatre, bar, barracks, black_market, market
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: rural, agricultural, frontier, expansive, developing
-		categories_consume: urban, commercial, military, residential, wealthy, criminal
+		categories_produce: frontier, agricultural, developing, rural, expansive
+		categories_consume: military, commercial, residential, criminal, urban, wealthy
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

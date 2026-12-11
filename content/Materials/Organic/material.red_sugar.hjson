@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	$note:
 		'''
 		- Very sweet substance produced by hornet larvae to preserve their food/host (i.e. to keep it alive)
@@ -72,14 +72,23 @@
 		market_price_per_kg_auto: 82.29167
 		market_supply_initial_ratio: 0.241
 		
-		industries_produce: chemical, agricultural, food, biology
-		industries_consume: chemical, munitions, military, pharmaceutical, food, hospitality, luxury, retail, medical
+		industries_produce: agricultural, hunting, exploration
+		industries_consume: chemical, military, food, hospitality, retail, munitions, pharmaceutical, medical, luxury
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: farm, laboratory, factory
-		buildings_consume: laboratory, factory, arsenal, bakery, market, hospital
+		buildings_produce: none
+		buildings_consume: factory, office, hotel, hospital, skyscraper, theatre, refinery, laboratory, university, school, bar, apartments, farm, arsenal, black_market, brewery, market, bank, bakery
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, rural, agricultural, magitech
-		categories_consume: military, industrial, wealthy, urban, advanced, commercial
+		categories_produce: wilderness, overgrown, abandoned, decrepit, frontier, infested, rural, uncharted, dangerous
+		categories_consume: imperial, commercial, residential, urban, administrative, governmental, financial, wealthy, advanced, innovative, mercantile, modern
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Info regarding relations of other materials towards this material.

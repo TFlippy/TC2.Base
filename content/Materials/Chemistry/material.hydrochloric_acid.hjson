@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Hydrochloric Acid"
 	name_short: "HCl.Acid"
 	name_dumb: "Water"
@@ -60,19 +60,28 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: chemicals
 		
 		market_price: 31.600
 		market_price_per_kg_auto: 56.02837
 		market_supply_initial_ratio: 0.280
 		
-		industries_produce: chemical, metallurgy, mining
-		industries_consume: chemical, metallurgy, manufacturing, food, textile, medical, research, scrap
+		industries_produce: mining, metallurgy, chemical
+		industries_consume: manufacturing, metallurgy, scrap, chemical, food, textile, research, medical
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: refinery, factory, laboratory, metalworks
-		buildings_consume: steel_mill, metalworks, foundry, factory, laboratory, scrapyard, hospital
+		buildings_produce: factory, refinery, laboratory, metalworks
+		buildings_consume: factory, hospital, foundry, laboratory, scrapyard, metalworks, steel_mill
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: industrial, urban, polluted
-		categories_consume: industrial, advanced, mechanized, polluted
+		categories_consume: industrial, advanced, polluted, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

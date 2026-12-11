@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Steel Bar"
 	name_short: "St.Bar"
 	name_imperial: "Styltyc"
@@ -115,7 +115,7 @@
 	commodity:
 	{
 		flags: subsidized
-		categories: metals, construction_materials
+		categories: metals, components, construction_materials
 		
 		market_price: 54.902
 		market_price_per_kg_auto: 9.396069
@@ -123,12 +123,21 @@
 		
 		industries_produce: manufacturing, metallurgy
 		industries_consume: automotive, military, construction, railway, engineering, weapons, aviation, naval
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: factory, manufactory, metalworks, foundry
-		buildings_consume: warehouse, factory, trainyard, docks, manufactory, arsenal, train_station
+		buildings_produce: factory, foundry, manufactory, metalworks
+		buildings_consume: warehouse, factory, trainyard, docks, manufactory, train_station, arsenal
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: industrial, urban, advanced, fortified, modern, mechanized
 		categories_consume: military, industrial, urban, advanced, fortified, modern, expansive, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Damage-based conversions.

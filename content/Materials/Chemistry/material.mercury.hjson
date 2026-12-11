@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Mercury"
 	name_short: "Mercury"
 	name_imperial: "Merkur"
@@ -68,13 +68,24 @@
 		market_supply_initial_ratio: 0.252
 		
 		industries_produce: mining, metallurgy, chemical
-		industries_consume: chemical, metallurgy, pharmaceutical, medical, research, arcane, mining, jewelry, entertainment
+		industries_consume: mining, metallurgy, chemical, entertainment, arcane, research, pharmaceutical, medical, jewelry
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: mine, refinery, metalworks
-		buildings_consume: laboratory, metalworks, foundry, essenceworks, hospital, mine
+		buildings_produce: refinery, mine, metalworks
+		buildings_consume: hospital, foundry, mine, laboratory, metalworks, essenceworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: wasteland, excavated, frontier, polluted
-		categories_consume: industrial, advanced, magitech, innovative
+		categories_produce: wasteland, frontier, excavated, polluted
+		categories_consume: industrial, magitech, advanced, innovative
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.102
 	}
 	
 	// Damage-based conversions.

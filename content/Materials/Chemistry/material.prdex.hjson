@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Prdex"
 	name_short: "PDX"
 	name_imperial: "Prdex"
@@ -109,20 +109,29 @@
 	commodity:
 	{
 		flags: none
-		categories: explosives
+		categories: explosives, illegal, dangerous
 		
 		market_price: 258.000
 		market_price_per_kg_auto: 169.2247
 		market_supply_initial_ratio: 0.119
 		
-		industries_produce: munitions, chemical, mining, experimental
-		industries_consume: mining, construction, military, munitions, engineering, security
+		industries_produce: mining, chemical, munitions, experimental
+		industries_consume: mining, military, construction, security, munitions, engineering
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: arsenal, laboratory, factory
-		buildings_consume: mine, quarry, arsenal, bunker, minefield, factory
+		buildings_produce: factory, laboratory, arsenal
+		buildings_consume: factory, bunker, minefield, mine, arsenal, quarry
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: advanced, industrial, military, innovative
-		categories_consume: military, industrial, excavated, frontier, warzone, fortified, uncharted
+		categories_produce: military, industrial, advanced, innovative
+		categories_consume: military, industrial, frontier, fortified, warzone, excavated, uncharted
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Info regarding relations of other materials towards this material.

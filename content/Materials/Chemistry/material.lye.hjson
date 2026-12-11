@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Lye"
 	name_short: "Lye"
 	name_imperial: "Lojz"
@@ -56,19 +56,30 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: chemicals
 		
 		market_price: 5.100
 		market_price_per_kg_auto: 12.17184
 		market_supply_initial_ratio: 0.252
 		
-		industries_produce: chemical, manufacturing, low_tech
-		industries_consume: chemical, textile, food, hospitality, medical, manufacturing, scrap
+		industries_produce: manufacturing, low_tech, chemical
+		industries_consume: manufacturing, scrap, chemical, food, textile, hospitality, medical
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: refinery, factory
-		buildings_consume: factory, laboratory, hospital, hotel, paper_mill, glassworks, bakery
+		buildings_produce: factory, refinery
+		buildings_consume: factory, hotel, hospital, laboratory, bakery, glassworks, paper_mill
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, rural, developing
-		categories_consume: urban, industrial, commercial, residential
+		categories_produce: industrial, developing, rural
+		categories_consume: industrial, commercial, residential, urban
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.213
 	}
 }

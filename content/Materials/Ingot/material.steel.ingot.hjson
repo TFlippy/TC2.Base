@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Steel Brick"
 	name_short: "St.Brick"
 	name_imperial: "Stylblok"
@@ -160,7 +160,7 @@
 	commodity:
 	{
 		flags: subsidized
-		categories: metals, construction_materials, industrial
+		categories: metals, components, construction_materials, industrial
 		
 		market_price: 67.609
 		market_price_per_kg_auto: 5.74882
@@ -168,12 +168,21 @@
 		
 		industries_produce: manufacturing, metallurgy
 		industries_consume: automotive, military, construction, railway, engineering, weapons, aviation, naval
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: steel_mill, foundry, metalworks, factory
-		buildings_consume: factory, manufactory, metalworks, trainyard, docks, warehouse, arsenal
+		buildings_produce: factory, foundry, metalworks, steel_mill
+		buildings_consume: warehouse, factory, trainyard, docks, manufactory, arsenal, metalworks
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: industrial, urban, advanced, fortified, modern, excavated, mechanized
 		categories_consume: military, industrial, urban, advanced, fortified, modern, expansive, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Damage-based conversions.

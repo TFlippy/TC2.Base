@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "EC-Directors"
 	name_short: "EC-Directors"
 	name_imperial: "Direktor"
@@ -63,20 +63,31 @@
 	commodity:
 	{
 		flags: none
-		categories: machinery, components, arcane, technology, industrial, manufactured, smirglum
+		categories: machinery, components, finished_products, arcane, technology, industrial, manufactured, smirglum
 		
 		market_price: 135.000
 		market_price_per_kg_auto: 42.97183
 		market_supply_initial_ratio: 0.937
 		
-		industries_produce: arcane, high_tech, manufacturing, engineering, research
-		industries_consume: arcane, high_tech, engineering, telecommunications, military, research, experimental, power, weapons
+		industries_produce: manufacturing, high_tech, arcane, research, engineering
+		industries_consume: telecommunications, high_tech, power, military, arcane, research, engineering, weapons, experimental
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: laboratory, manufactory, factory, essenceworks
-		buildings_consume: essenceworks, laboratory, transmitter, factory, power_plant, arsenal
+		buildings_produce: factory, manufactory, laboratory, essenceworks
+		buildings_consume: factory, power_plant, laboratory, arsenal, essenceworks, transmitter
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: magitech, advanced, innovative, industrial, modern
-		categories_consume: magitech, advanced, military, industrial, innovative, powerful, modern
+		categories_produce: industrial, magitech, advanced, innovative, modern
+		categories_consume: military, industrial, magitech, advanced, innovative, powerful, modern
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.132
 	}
 	
 	// Residues from crafting/work.

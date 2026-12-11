@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Rubber"
 	name_short: "Rubber"
 	name_imperial: "Gumajz"
@@ -51,19 +51,28 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: components, refined, construction_materials, textiles, consumer, industrial, commercial, toys, processed
 		
 		market_price: 6.500
 		market_price_per_kg_auto: 20.96774
 		market_supply_initial_ratio: 0.790
 		
-		industries_produce: chemical, manufacturing, agricultural, colonization
-		industries_consume: automotive, manufacturing, military, aviation, medical, engineering, railway
+		industries_produce: agricultural, manufacturing, chemical, colonization
+		industries_consume: manufacturing, automotive, military, medical, railway, engineering, aviation
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: factory, refinery, manufactory
-		buildings_consume: factory, manufactory, metalworks, hospital, arsenal, trainyard
+		buildings_produce: factory, manufactory, refinery
+		buildings_consume: factory, hospital, trainyard, manufactory, arsenal, metalworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, polluted, mechanized, overgrown
-		categories_consume: industrial, military, mechanized, modern, advanced, urban, vehicle
+		categories_produce: industrial, overgrown, polluted, mechanized
+		categories_consume: military, industrial, urban, advanced, modern, mechanized, vehicle
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Pjerdelite"
 	name_short: "Pjerdelite"
 	name_imperial: "Pjerdelit"
@@ -61,19 +61,28 @@
 	commodity:
 	{
 		flags: none
-		categories: ores, rocks, raw, mined, smirglum
+		categories: ores, rocks, raw, construction_materials, mined, industrial, smirglum
 		
 		market_price: 6.000
 		market_price_per_kg_auto: 1.889526
 		
-		industries_produce: mining, exploration, colonization, arcane
-		industries_consume: metallurgy, arcane, high_tech, military, research, experimental
+		industries_produce: mining, arcane, colonization, exploration
+		industries_consume: high_tech, metallurgy, military, arcane, research, experimental
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: mine, borehole, quarry, labor_camp
-		buildings_consume: foundry, metalworks, essenceworks, laboratory
+		buildings_produce: labor_camp, mine, borehole, quarry
+		buildings_consume: foundry, laboratory, metalworks, essenceworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: frontier, excavated, wilderness, uncharted
-		categories_consume: magitech, advanced, military, industrial, innovative
+		categories_produce: wilderness, frontier, excavated, uncharted
+		categories_consume: military, industrial, magitech, advanced, innovative
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Residues from crafting/work.

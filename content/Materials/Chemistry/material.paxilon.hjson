@@ -58,7 +58,7 @@
 	commodity:
 	{
 		flags: none
-		categories: drugs, medicine
+		categories: drugs, finished_products, medicine
 		
 		market_price: 455.000
 		market_price_per_kg_auto: 712.0501

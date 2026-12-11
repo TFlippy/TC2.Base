@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	$note:
 		'''
 			TODO: Realistically, wet mortar can't be really stored, since it starts hardening once water is added to it.
@@ -108,19 +108,28 @@
 	commodity:
 	{
 		flags: none
-		categories: construction_materials
+		categories: components, refined, finished_products, construction_materials, consumer, industrial, processed
 		
 		market_price: 5.500
 		market_price_per_kg_auto: 4.968383
 		market_supply_initial_ratio: 0.326
 		
-		industries_produce: construction, manufacturing, low_tech, labor
-		industries_consume: construction, real_estate, military, labor, colonization, engineering
+		industries_produce: manufacturing, low_tech, construction, labor
+		industries_consume: military, construction, labor, real_estate, colonization, engineering
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: factory, manufactory, labor_camp
-		buildings_consume: walls, bunker, apartments, skyscraper, barracks
+		buildings_produce: factory, labor_camp, manufactory
+		buildings_consume: bunker, skyscraper, walls, apartments, barracks
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: industrial, urban, developing
 		categories_consume: military, residential, urban, developing, fortified, expansive
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

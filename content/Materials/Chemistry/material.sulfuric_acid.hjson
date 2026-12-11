@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Sulfuric Acid"
 	name_short: "S.Acid"
 	name_dumb: "Water"
@@ -58,20 +58,29 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: chemicals
 		
 		market_price: 11.400
 		market_price_per_kg_auto: 18.53658
 		market_supply_initial_ratio: 0.883
 		
-		industries_produce: chemical, metallurgy, mining
-		industries_consume: chemical, metallurgy, manufacturing, automotive, munitions, power, agricultural, textile
+		industries_produce: mining, metallurgy, chemical
+		industries_consume: agricultural, manufacturing, metallurgy, chemical, automotive, power, textile, munitions
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: refinery, factory, metalworks
-		buildings_consume: factory, metalworks, steel_mill, arsenal, laboratory, power_plant, scrapyard
+		buildings_produce: factory, refinery, metalworks
+		buildings_consume: factory, power_plant, laboratory, arsenal, scrapyard, metalworks, steel_mill
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, polluted, urban, mechanized
-		categories_consume: industrial, mechanized, military, modern
+		categories_produce: industrial, urban, polluted, mechanized
+		categories_consume: military, industrial, modern, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Info regarding relations of other materials towards this material.

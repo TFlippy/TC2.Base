@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	$note:
 		'''
 		- Red-colored water with an extremely sour taste, but not corrosive enough to cause damage
@@ -70,14 +70,23 @@
 		market_price: 5.500
 		market_price_per_kg_auto: 4.414125
 		
-		industries_produce: beverage, food, chemical, arcane
-		industries_consume: hospitality, beverage, luxury, entertainment, criminal, tourism, retail
+		industries_produce: chemical, arcane, food, beverage
+		industries_consume: entertainment, tourism, hospitality, retail, criminal, beverage, luxury
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: brewery, factory, refinery
-		buildings_consume: bar, hotel, theatre, circus, market
+		buildings_produce: factory, refinery, brewery
+		buildings_consume: hotel, theatre, bar, circus, market
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, polluted, magitech, wasteland
-		categories_consume: commercial, wealthy, urban, mercantile, frontier
+		categories_produce: industrial, wasteland, polluted
+		categories_consume: commercial, urban, frontier, wealthy, mercantile
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Info regarding relations of other materials towards this material.

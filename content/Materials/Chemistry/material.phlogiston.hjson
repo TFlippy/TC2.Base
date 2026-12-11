@@ -66,7 +66,7 @@
 	commodity:
 	{
 		flags: subsidized, standard
-		categories: chemicals, refined, artificial, arcane, construction_materials, fuel, energy, dangerous, consumer, industrial
+		categories: chemicals, refined, finished_products, arcane, construction_materials, fuel, dangerous, consumer, industrial
 		
 		market_price: 35.000
 		market_price_per_kg_auto: 61.18881
@@ -91,7 +91,7 @@
 		geography_positive: none
 		geography_negative: none
 		
-		availability: 0.188
+		availability: 0.295
 		transportability: 0.720
 		reusability: 0.002
 		complexity: 0.619

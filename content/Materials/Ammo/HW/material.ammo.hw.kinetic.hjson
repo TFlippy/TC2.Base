@@ -58,7 +58,7 @@
 	commodity:
 	{
 		flags: none
-		categories: weapons, explosives, munitions, dangerous, military, manufactured, smirglum
+		categories: weapons, explosives, finished_products, munitions, dangerous, military, manufactured, smirglum
 		
 		market_price: 976.000
 		market_price_per_kg_auto: 48.800
@@ -81,6 +81,8 @@
 		
 		geography_positive: none
 		geography_negative: none
+		
+		availability: 0.066
 	}
 	
 	ammo:

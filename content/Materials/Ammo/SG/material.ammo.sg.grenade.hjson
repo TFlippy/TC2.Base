@@ -60,7 +60,7 @@
 	commodity:
 	{
 		flags: none
-		categories: weapons, explosives, munitions, dangerous, military, manufactured
+		categories: weapons, explosives, finished_products, munitions, dangerous, consumer, military, manufactured
 		
 		market_price: 42.000
 		market_price_per_kg_auto: 381.8182

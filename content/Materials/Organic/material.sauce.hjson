@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Universal Brown Sauce"
 	name_short: "Sauce"
 	name_imperial: "UHO"
@@ -56,19 +56,28 @@
 	commodity:
 	{
 		flags: none
-		categories: food, cooking, consumer, manufactured, processed
+		categories: food, finished_products, cooking, consumer, manufactured, processed
 		
 		market_price: 6.500
 		market_price_per_kg_auto: 7.629108
 		market_supply_initial_ratio: 0.655
 		
-		industries_produce: food, manufacturing, agricultural
-		industries_consume: hospitality, retail, food, military, labor, security
+		industries_produce: agricultural, manufacturing, food
+		industries_consume: military, food, hospitality, labor, retail, security
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: factory, farm
-		buildings_consume: bar, hotel, barracks, labor_camp, market, hospital, prison
+		buildings_consume: hotel, hospital, prison, labor_camp, bar, barracks, market
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: industrial, urban, agricultural
-		categories_consume: residential, urban, military, commercial, developing
+		categories_consume: military, commercial, residential, urban, developing
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

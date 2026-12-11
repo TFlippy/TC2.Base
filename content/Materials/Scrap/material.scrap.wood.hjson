@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Wooden Debris"
 	name_short: "Wood Db."
 	name_imperial: "Drevosrot"
@@ -57,20 +57,29 @@
 	commodity:
 	{
 		flags: none
-		categories: scrap
+		categories: scrap, natural, wood, fuel, consumer, industrial, processed
 		
 		market_price: 0.200
 		market_price_per_kg_auto: 0.42735
 		market_supply_initial_ratio: 0.069
 		
-		industries_produce: logging, scrap, labor, construction, military, low_tech
-		industries_consume: low_tech, kobolds, power, furniture, scrap, labor
+		industries_produce: low_tech, scrap, military, logging, construction, labor
+		industries_consume: low_tech, scrap, power, labor, kobolds, furniture
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: lumber_mill, scrapyard, labor_camp, slum
-		buildings_consume: lumber_mill, slum, paper_mill, power_plant, scrapyard
+		buildings_produce: labor_camp, slum, lumber_mill, scrapyard
+		buildings_consume: power_plant, slum, lumber_mill, scrapyard, paper_mill
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: ruined, abandoned, forested, decrepit, warzone, rural
-		categories_consume: rural, frontier, developing, lawless, residential, wasteland
+		categories_produce: abandoned, ruined, decrepit, rural, warzone, forested
+		categories_consume: wasteland, residential, lawless, frontier, developing, rural
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Damage-based conversions.

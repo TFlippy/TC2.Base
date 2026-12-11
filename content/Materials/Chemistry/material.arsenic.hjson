@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Arsenic"
 	name_short: "Arsenic"
 	name_imperial: "Arzen"
@@ -57,19 +57,28 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: chemicals
 		
 		market_price: 21.400
 		market_price_per_kg_auto: 97.27273
 		market_supply_initial_ratio: 0.218
 		
 		industries_produce: mining, metallurgy, chemical
-		industries_consume: chemical, metallurgy, pharmaceutical, agricultural, criminal, military, munitions
+		industries_consume: agricultural, metallurgy, chemical, military, munitions, pharmaceutical, criminal
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: mine, metalworks, refinery
-		buildings_consume: laboratory, factory, metalworks, foundry, black_market
+		buildings_produce: refinery, mine, metalworks
+		buildings_consume: factory, foundry, laboratory, black_market, metalworks
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: industrial, wasteland, frontier, excavated
 		categories_consume: industrial, criminal, lawless, advanced
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

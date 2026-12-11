@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Furry Scrap"
 	name_short: "Furscrap"
 	name_imperial: "Chluposrot"
@@ -55,19 +55,28 @@
 	commodity:
 	{
 		flags: none
-		categories: scrap, animals
+		categories: scrap, natural, raw, textiles, animal_products, leather, agricultural, recycled
 		
 		market_price: 1.900
 		market_price_per_kg_auto: 4.051173
 		market_supply_initial_ratio: 0.038
 		
-		industries_produce: hunting, scrap, textile, labor
-		industries_consume: textile, scrap, low_tech, kobolds, hunting
+		industries_produce: scrap, hunting, textile, labor
+		industries_consume: low_tech, scrap, hunting, textile, kobolds
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: scrapyard, slum, labor_camp
-		buildings_consume: scrapyard, slum, market
+		buildings_produce: labor_camp, slum, scrapyard
+		buildings_consume: slum, scrapyard, market
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: wilderness, frontier, rural, lawless, overgrown
-		categories_consume: frontier, rural, developing, lawless, commercial
+		categories_produce: wilderness, overgrown, lawless, frontier, rural
+		categories_consume: commercial, lawless, frontier, developing, rural
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

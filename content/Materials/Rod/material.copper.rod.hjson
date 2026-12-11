@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Copper Bar"
 	name_short: "Cop.Bar"
 	name_imperial: "Kuprtyc"
@@ -116,22 +116,31 @@
 	commodity:
 	{
 		flags: subsidized
-		categories: metals, construction_materials
+		categories: metals, components, construction_materials
 		
 		market_price: 86.500
 		market_price_per_kg_auto: 12.90709
 		market_supply_initial_ratio: 0.758
 		
-		industries_produce: metallurgy, manufacturing
-		industries_consume: manufacturing, military, munitions, weapons, engineering, automotive, power, telecommunications, construction, naval
+		industries_produce: manufacturing, metallurgy
+		industries_consume: telecommunications, manufacturing, automotive, power, military, construction, munitions, engineering, weapons, naval
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: factory, foundry, manufactory, metalworks
-		buildings_consume: factory, manufactory, arsenal, power_plant, metalworks, laboratory
+		buildings_consume: factory, power_plant, manufactory, laboratory, arsenal, metalworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, urban, modern, mechanized, advanced
-		categories_consume: military, industrial, urban, modern, mechanized, advanced, developing, expansive
+		categories_produce: industrial, urban, advanced, modern, mechanized
+		categories_consume: military, industrial, urban, advanced, developing, modern, expansive, mechanized
+		categories_buy: none
+		categories_sell: none
 		
-		availability: 0.895
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.179
 	}
 	
 	// Damage-based conversions.

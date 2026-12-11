@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Mixed Scrap"
 	name_short: "Mix.Scrap"
 	name_imperial: "Multisrot"
@@ -57,19 +57,28 @@
 	commodity:
 	{
 		flags: none
-		categories: scrap
+		categories: scrap, waste, consumer, industrial, recycled
 		
 		market_price: 5.900
 		market_price_per_kg_auto: 4.275362
 		market_supply_initial_ratio: 0.232
 		
-		industries_produce: scrap, labor, military, construction, mining
-		industries_consume: scrap, low_tech, kobolds, metallurgy, manufacturing
+		industries_produce: mining, scrap, military, construction, labor
+		industries_consume: manufacturing, low_tech, metallurgy, scrap, kobolds
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: scrapyard, landfill, labor_camp, slum
-		buildings_consume: scrapyard, foundry, metalworks, landfill
+		buildings_produce: labor_camp, slum, scrapyard, landfill
+		buildings_consume: foundry, scrapyard, landfill, metalworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: ruined, abandoned, decrepit, wasteland, warzone, lawless
-		categories_consume: lawless, developing, wasteland, industrial, frontier
+		categories_produce: wasteland, abandoned, ruined, decrepit, lawless, warzone
+		categories_consume: industrial, wasteland, lawless, frontier, developing
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

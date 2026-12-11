@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Plantstuff"
 	name_short: "Plants"
 	name_imperial: "Strdi"
@@ -56,19 +56,28 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: natural, raw, harvested, herbs, plants, agricultural
 		
 		market_price: 0.350
 		market_price_per_kg_auto: 1.902174
 		
-		industries_produce: agricultural, colonization, biology, logging
-		industries_consume: food, textile, pharmaceutical, chemical, low_tech, biology, labor, agricultural
+		industries_produce: agricultural, logging, biology, colonization
+		industries_consume: agricultural, low_tech, chemical, biology, food, textile, labor, pharmaceutical
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: farm, lumber_mill
-		buildings_consume: farm, zoo, bakery, brewery, laboratory, factory
+		buildings_produce: lumber_mill, farm
+		buildings_consume: factory, laboratory, farm, brewery, zoo, bakery
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: agricultural, rural, overgrown, forested, wilderness
-		categories_consume: agricultural, rural, residential, developing, frontier, urban
+		categories_produce: wilderness, overgrown, agricultural, rural, forested
+		categories_consume: residential, urban, frontier, agricultural, developing, rural
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Damage-based conversions.

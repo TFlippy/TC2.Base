@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	$note:
 		'''
 		- Hexagonal prism-shaped smirglum core, roughly 4.3cm wide, 0.139cm thick, with each side being about 2.15cm
@@ -70,20 +70,29 @@
 	commodity:
 	{
 		flags: none
-		categories: artificial, consumer
+		categories: finished_products, consumer
 		
 		market_price: 1.000
 		market_price_per_kg_auto: 16.000
 		market_supply_initial_ratio: 1.000
 		
 		industries_produce: financial, administrative, criminal, trading
-		industries_consume: financial, retail, wholesale, trading, hospitality, entertainment, mercenary, criminal, real_estate
+		industries_consume: financial, entertainment, hospitality, real_estate, retail, wholesale, mercenary, criminal, trading
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: black_market, bank
 		buildings_consume: customs, exchange, black_market, market, bank
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: imperial, commercial, criminal, governmental, financial, wealthy, mercantile
 		categories_consume: commercial, financial, wealthy, mercantile
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Info regarding relations of other materials towards this material.

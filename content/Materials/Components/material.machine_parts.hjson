@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Machine Parts"
 	name_short: "M.Parts"
 	name_imperial: "Robokram"
@@ -51,22 +51,31 @@
 	commodity:
 	{
 		flags: subsidized
-		categories: metals, construction_materials
+		categories: metals, components, finished_products, construction_materials
 		
 		market_price: 11.200
 		market_price_per_kg_auto: 43.49515
 		market_supply_initial_ratio: 0.766
 		
-		industries_produce: manufacturing, metallurgy, engineering, low_tech
-		industries_consume: automotive, engineering, manufacturing, mining, military, railway, agricultural, naval, aviation, construction, power
+		industries_produce: manufacturing, low_tech, metallurgy, engineering
+		industries_consume: agricultural, mining, manufacturing, automotive, power, military, construction, railway, engineering, aviation, naval
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: factory, manufactory, metalworks
-		buildings_consume: factory, manufactory, metalworks, mine, trainyard, power_plant, farm, docks, arsenal
+		buildings_consume: factory, trainyard, power_plant, docks, manufactory, mine, farm, arsenal, metalworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, urban, mechanized, modern, advanced
-		categories_consume: industrial, military, mechanized, developing, frontier, agricultural, modern, vehicle
+		categories_produce: industrial, urban, advanced, modern, mechanized
+		categories_consume: military, industrial, frontier, agricultural, developing, modern, mechanized, vehicle
+		categories_buy: none
+		categories_sell: none
 		
-		availability: 0.845
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.300
 	}
 	
 	// Damage-based conversions.

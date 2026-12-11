@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	$note:
 		'''
 			- Porous pumice-like rock/mineral, very rich in pure carbon/graphite (roughly 90.7% by mass)
@@ -62,19 +62,28 @@
 	commodity:
 	{
 		flags: none
-		categories: ores, rocks, raw, coal, minerals, mined, industrial
+		categories: ores, rocks, raw, fuel, minerals, mined, industrial
 		
 		market_price: 5.800
 		market_price_per_kg_auto: 8.504399
 		
-		industries_produce: mining, exploration, colonization
-		industries_consume: power, metallurgy, manufacturing, chemical, railway, naval, military
+		industries_produce: mining, colonization, exploration
+		industries_consume: manufacturing, metallurgy, chemical, power, military, railway, naval
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: mine, borehole, labor_camp, quarry
-		buildings_consume: power_plant, foundry, steel_mill, refinery, factory, trainyard, metalworks
+		buildings_produce: labor_camp, mine, borehole, quarry
+		buildings_consume: factory, trainyard, power_plant, foundry, refinery, metalworks, steel_mill
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: frontier, wilderness, excavated, developing
-		categories_consume: industrial, urban, mechanized, modern, developing, expansive, military
+		categories_produce: wilderness, frontier, developing, excavated
+		categories_consume: military, industrial, urban, developing, modern, expansive, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	fuel:

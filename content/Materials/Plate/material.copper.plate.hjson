@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Copper Sheet"
 	name_short: "Cop.Sheet"
 	name_imperial: "Kuprplat"
@@ -114,22 +114,31 @@
 	commodity:
 	{
 		flags: subsidized
-		categories: metals, construction_materials
+		categories: metals, components, construction_materials
 		
 		market_price: 38.500
 		market_price_per_kg_auto: 14.32292
 		market_supply_initial_ratio: 0.920
 		
-		industries_produce: metallurgy, manufacturing
-		industries_consume: manufacturing, military, munitions, weapons, engineering, automotive, power, telecommunications, construction, naval, aviation, railway
+		industries_produce: manufacturing, metallurgy
+		industries_consume: telecommunications, manufacturing, automotive, power, military, construction, munitions, railway, engineering, weapons, aviation, naval
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: factory, foundry, manufactory, metalworks
-		buildings_consume: factory, manufactory, arsenal, power_plant, metalworks, laboratory, trainyard, docks
+		buildings_consume: factory, trainyard, power_plant, docks, manufactory, laboratory, arsenal, metalworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, urban, modern, mechanized, advanced
-		categories_consume: military, industrial, urban, modern, mechanized, advanced, developing, expansive
+		categories_produce: industrial, urban, advanced, modern, mechanized
+		categories_consume: military, industrial, urban, advanced, developing, modern, expansive, mechanized
+		categories_buy: none
+		categories_sell: none
 		
-		availability: 0.954
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.217
 	}
 	
 	// Damage-based conversions.

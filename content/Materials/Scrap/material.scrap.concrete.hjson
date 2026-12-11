@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Concrete Debris"
 	name_short: "Cnc.Debris"
 	name_imperial: "Betosrot"
@@ -59,19 +59,28 @@
 	commodity:
 	{
 		flags: none
-		categories: scrap
+		categories: scrap, construction_materials, waste, industrial, processed
 		
 		market_price: 0.350
 		market_price_per_kg_auto: 0.248227
 		market_supply_initial_ratio: 0.080
 		
-		industries_produce: construction, scrap, labor, military, mining
-		industries_consume: construction, scrap, low_tech, labor, real_estate, colonization
+		industries_produce: mining, scrap, military, construction, labor
+		industries_consume: low_tech, scrap, construction, labor, real_estate, colonization
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: scrapyard, landfill, labor_camp, slum
-		buildings_consume: landfill, scrapyard, brickworks, walls
+		buildings_produce: labor_camp, slum, scrapyard, landfill
+		buildings_consume: walls, scrapyard, landfill, brickworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: ruined, abandoned, warzone, decrepit, urban
-		categories_consume: fortified, developing, frontier, wasteland, military
+		categories_produce: urban, abandoned, ruined, decrepit, warzone
+		categories_consume: military, wasteland, frontier, developing, fortified
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

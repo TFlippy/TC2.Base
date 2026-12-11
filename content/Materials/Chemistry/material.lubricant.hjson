@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Lubricant"
 	name_short: "Lubricant"
 	name_imperial: "Rychlomaz"
@@ -58,19 +58,30 @@
 	commodity:
 	{
 		flags: none
-		categories: chemicals, refined, artificial, construction_materials, consumer, industrial, toys, manufactured, processed
+		categories: chemicals, refined, finished_products, construction_materials, consumer, industrial, toys, manufactured, processed
 		
 		market_price: 9.690
 		market_price_per_kg_auto: 44.24657
 		market_supply_initial_ratio: 0.865
 		
-		industries_produce: chemical, manufacturing, power
-		industries_consume: manufacturing, automotive, railway, engineering, mining, military, metallurgy, entertainment, aviation
+		industries_produce: manufacturing, chemical, power
+		industries_consume: mining, manufacturing, metallurgy, automotive, military, entertainment, railway, engineering, aviation
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: refinery, factory
-		buildings_consume: factory, trainyard, manufactory, mine, docks, train_station, metalworks
+		buildings_produce: factory, refinery
+		buildings_consume: factory, trainyard, docks, manufactory, mine, train_station, metalworks
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: industrial, urban, mechanized
-		categories_consume: industrial, mechanized, military, modern, urban, expansive
+		categories_consume: military, industrial, urban, modern, expansive, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.183
 	}
 }

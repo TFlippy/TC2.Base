@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Eggs"
 	name_short: "Eggs"
 	name_imperial: "Vejco"
@@ -63,12 +63,23 @@
 		market_supply_initial_ratio: 0.377
 		
 		industries_produce: agricultural, food
-		industries_consume: food, hospitality, retail, labor, military, security, slaves
+		industries_consume: military, food, hospitality, slaves, labor, retail, security
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: farm, zoo
-		buildings_consume: bakery, bar, hotel, barracks, hospital, market, labor_camp, prison
+		buildings_consume: hotel, hospital, prison, labor_camp, bar, barracks, market, bakery
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: rural, agricultural, frontier
-		categories_consume: residential, urban, military, commercial, developing
+		categories_produce: frontier, agricultural, rural
+		categories_consume: military, commercial, residential, urban, developing
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.291
 	}
 }

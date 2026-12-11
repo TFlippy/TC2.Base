@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Formic Acid"
 	name_short: "Fc.Acid"
 	name_dumb: "Fornicated Acid"
@@ -58,19 +58,30 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: chemicals
 		
 		market_price: 27.600
 		market_price_per_kg_auto: 41.37931
 		market_supply_initial_ratio: 0.224
 		
 		industries_produce: chemical, logging, biology
-		industries_consume: chemical, textile, agricultural, food, metallurgy, manufacturing
+		industries_consume: agricultural, manufacturing, metallurgy, chemical, food, textile
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: refinery, factory, laboratory
-		buildings_consume: factory, laboratory, metalworks, farm
+		buildings_produce: factory, refinery, laboratory
+		buildings_consume: factory, laboratory, farm, metalworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, forested, rural
-		categories_consume: industrial, agricultural, urban
+		categories_produce: industrial, rural, forested
+		categories_consume: industrial, urban, agricultural
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.097
 	}
 }

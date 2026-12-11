@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Gold Gravel"
 	name_short: "Gd.Gravel"
 	name_imperial: "Zlosterk"
@@ -57,13 +57,24 @@
 		market_price: 39.000
 		market_price_per_kg_auto: 15.600
 		
-		industries_produce: mining, exploration, colonization
-		industries_consume: metallurgy, financial, jewelry, luxury, trading
+		industries_produce: mining, colonization, exploration
+		industries_consume: financial, metallurgy, trading, luxury, jewelry
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: mine, quarry, labor_camp
-		buildings_consume: foundry, metalworks, refinery, exchange
+		buildings_produce: labor_camp, mine, quarry
+		buildings_consume: foundry, refinery, exchange, metalworks
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: wilderness, frontier, excavated, uncharted
-		categories_consume: wealthy, financial, commercial, mercantile
+		categories_consume: commercial, financial, wealthy, mercantile
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.038
 	}
 }

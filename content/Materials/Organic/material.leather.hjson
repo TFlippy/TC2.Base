@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Bonded Leather"
 	name_short: "Leather"
 	name_imperial: "Pletivo"
@@ -54,19 +54,30 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: components, textiles, animal_products, leather, consumer, processed
 		
 		market_price: 10.200
 		market_price_per_kg_auto: 31.875
 		market_supply_initial_ratio: 0.286
 		
-		industries_produce: hunting, agricultural, textile, low_tech
-		industries_consume: textile, manufacturing, furniture, military, automotive, luxury, retail, low_tech
+		industries_produce: agricultural, low_tech, hunting, textile
+		industries_consume: manufacturing, low_tech, automotive, military, textile, retail, furniture, luxury
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: farm, zoo, manufactory
-		buildings_consume: factory, manufactory, arsenal, market, barracks
+		buildings_produce: manufactory, farm, zoo
+		buildings_consume: factory, manufactory, barracks, arsenal, market
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: rural, agricultural, wilderness, frontier
-		categories_consume: military, industrial, urban, mechanized, wealthy, commercial
+		categories_produce: wilderness, frontier, agricultural, rural
+		categories_consume: military, industrial, commercial, urban, wealthy, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.356
 	}
 }

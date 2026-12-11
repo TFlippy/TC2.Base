@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	$note: "- They're cheaper than their base materials due to government subsidies "
 	name: "Limelights"
 	name_short: "Limelights"
@@ -60,22 +60,31 @@
 	commodity:
 	{
 		flags: subsidized
-		categories: none
+		categories: components, finished_products
 		
 		market_price: 92.000
 		market_price_per_kg_auto: 26.90058
 		market_supply_initial_ratio: 0.991
 		
-		industries_produce: manufacturing, arcane, chemical, high_tech
-		industries_consume: entertainment, military, mining, exploration, security, hospitality, railway, media
+		industries_produce: manufacturing, high_tech, chemical, arcane
+		industries_consume: mining, military, entertainment, hospitality, exploration, security, media, railway
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: factory, manufactory, essenceworks
-		buildings_consume: theatre, bar, hotel, lighthouse, mine, circus, bunker, trainyard
+		buildings_consume: bunker, hotel, trainyard, lighthouse, theatre, mine, bar, circus
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: industrial, magitech, advanced, modern
-		categories_consume: urban, commercial, wealthy, military, frontier, developing, magitech, coastal
+		categories_consume: military, commercial, urban, magitech, frontier, wealthy, developing, coastal
+		categories_buy: none
+		categories_sell: none
 		
-		availability: 0.974
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.232
 	}
 	
 	// Damage-based conversions.

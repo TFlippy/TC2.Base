@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Hydrazine"
 	name_short: "Hydrazine"
 	name_imperial: "Hydrazin"
@@ -61,20 +61,29 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: chemicals
 		
 		market_price: 57.100
 		market_price_per_kg_auto: 87.44257
 		market_supply_initial_ratio: 0.431
 		
 		industries_produce: chemical, military, experimental
-		industries_consume: military, munitions, aviation, research, power, experimental, criminal
+		industries_consume: power, military, research, munitions, criminal, experimental, aviation
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: refinery, laboratory, arsenal
-		buildings_consume: arsenal, airport, laboratory, bunker, artillery
+		buildings_consume: bunker, airport, artillery, laboratory, arsenal
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, advanced, military
-		categories_consume: military, advanced, innovative, secure, warzone
+		categories_produce: military, industrial, advanced
+		categories_consume: military, advanced, secure, innovative, warzone
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	fuel:

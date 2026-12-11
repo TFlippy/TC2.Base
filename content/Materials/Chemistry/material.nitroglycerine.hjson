@@ -61,7 +61,7 @@
 	commodity:
 	{
 		flags: none
-		categories: explosives
+		categories: explosives, finished_products
 		
 		market_price: 64.600
 		market_price_per_kg_auto: 164.3766

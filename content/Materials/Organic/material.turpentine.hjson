@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Turpentine"
 	name_short: "Turpentine"
 	name_imperial: "Terpentyn"
@@ -57,20 +57,29 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: chemicals
 		
 		market_price: 6.900
 		market_price_per_kg_auto: 8.214286
 		market_supply_initial_ratio: 0.608
 		
-		industries_produce: chemical, logging, agricultural, colonization
-		industries_consume: chemical, manufacturing, construction, low_tech, power, naval, pharmaceutical
+		industries_produce: agricultural, chemical, logging, colonization
+		industries_consume: manufacturing, low_tech, chemical, power, construction, pharmaceutical, naval
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: refinery, lumber_mill, factory
-		buildings_consume: factory, manufactory, laboratory, power_plant, fuel_depot, docks
+		buildings_produce: factory, refinery, lumber_mill
+		buildings_consume: factory, power_plant, docks, manufactory, laboratory, fuel_depot
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: forested, industrial, rural, frontier
-		categories_consume: industrial, coastal, urban, mechanized, developing, military
+		categories_produce: industrial, frontier, rural, forested
+		categories_consume: military, industrial, urban, developing, coastal, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	fuel:

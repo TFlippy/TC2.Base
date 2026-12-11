@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Sulfur"
 	name_short: "Sulfur"
 	name_imperial: "Sulfur"
@@ -55,20 +55,29 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: chemicals
 		
 		market_price: 7.500
 		market_price_per_kg_auto: 32.6087
 		market_supply_initial_ratio: 0.474
 		
 		industries_produce: mining, chemical
-		industries_consume: chemical, munitions, agricultural, pharmaceutical, metallurgy, textile, arcane, military
+		industries_consume: agricultural, metallurgy, chemical, military, arcane, textile, munitions, pharmaceutical
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: mine, refinery, quarry
-		buildings_consume: factory, arsenal, laboratory, farm, essenceworks
+		buildings_produce: refinery, mine, quarry
+		buildings_consume: factory, laboratory, farm, arsenal, essenceworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: wasteland, excavated, frontier, polluted
-		categories_consume: industrial, military, agricultural, magitech
+		categories_produce: wasteland, frontier, excavated, polluted
+		categories_consume: military, industrial, magitech, agricultural
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Damage-based conversions.

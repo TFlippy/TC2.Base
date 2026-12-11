@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Steel Scrap"
 	name_short: "St.Scrap"
 	name_imperial: "Stylsrot"
@@ -63,20 +63,29 @@
 	commodity:
 	{
 		flags: none
-		categories: metals, scrap
+		categories: metals, scrap, raw, industrial, recycled, processed
 		
 		market_price: 7.857001
 		market_price_per_kg_auto: 4.389151
 		market_supply_initial_ratio: 0.649
 		
-		industries_produce: scrap, manufacturing, metallurgy, military, construction, labor, mining
-		industries_consume: metallurgy, scrap, manufacturing, low_tech, kobolds, construction, engineering
+		industries_produce: mining, manufacturing, metallurgy, scrap, military, construction, labor
+		industries_consume: manufacturing, low_tech, metallurgy, scrap, construction, kobolds, engineering
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: scrapyard, landfill, labor_camp, metalworks
-		buildings_consume: foundry, steel_mill, metalworks, scrapyard, manufactory
+		buildings_produce: labor_camp, scrapyard, landfill, metalworks
+		buildings_consume: foundry, manufactory, scrapyard, metalworks, steel_mill
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: ruined, abandoned, decrepit, warzone, industrial, urban
-		categories_consume: industrial, mechanized, developing, expansive, lawless
+		categories_produce: industrial, urban, abandoned, ruined, decrepit, warzone
+		categories_consume: industrial, lawless, developing, expansive, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Damage-based conversions.

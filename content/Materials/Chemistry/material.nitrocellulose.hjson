@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Nitrocellulose"
 	name_short: "Nitrocel."
 	name_imperial: "Nitrocel"
@@ -55,19 +55,28 @@
 	commodity:
 	{
 		flags: none
-		categories: explosives
+		categories: explosives, finished_products
 		
 		market_price: 26.100
 		market_price_per_kg_auto: 75.21614
 		market_supply_initial_ratio: 0.711
 		
-		industries_produce: munitions, chemical, manufacturing
-		industries_consume: munitions, military, weapons, mining, security, hunting, entertainment, mercenary
+		industries_produce: manufacturing, chemical, munitions
+		industries_consume: mining, military, hunting, entertainment, security, mercenary, munitions, weapons
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: factory, arsenal, refinery
-		buildings_consume: arsenal, factory, mine, barracks, bunker, quarry
+		buildings_produce: factory, refinery, arsenal
+		buildings_consume: factory, bunker, mine, barracks, arsenal, quarry
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, military, advanced, mechanized
-		categories_consume: military, warzone, industrial, frontier, fortified, rebel
+		categories_produce: military, industrial, advanced, mechanized
+		categories_consume: military, industrial, rebel, frontier, fortified, warzone
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

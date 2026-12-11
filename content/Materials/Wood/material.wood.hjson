@@ -160,7 +160,7 @@
 	commodity:
 	{
 		flags: none
-		categories: natural, construction_materials, industrial, processed
+		categories: components, natural, construction_materials, industrial, processed
 		
 		market_price: 9.300
 		market_price_per_kg_auto: 4.353933
@@ -169,11 +169,21 @@
 		
 		industries_produce: agricultural, logging, hunting, colonization
 		industries_consume: mining, low_tech, construction, logistics, slaves, labor, kobolds, colonization, railway, furniture
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: labor_camp, lumber_mill
 		buildings_consume: warehouse, factory, hospital, trainyard, docks, prison, labor_camp, manufactory, mine, slum, train_station, farm, zoo, circus, quarry, brickworks, bakery
+		buildings_buy: none
+		buildings_sell: none
 		
+		categories_produce: none
 		categories_consume: industrial, residential, urban, frontier, agricultural, developing, coastal, expansive
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	fuel:

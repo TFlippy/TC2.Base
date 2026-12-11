@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Methylamine"
 	name_short: "Methylamine"
 	name_imperial: "Metylamin"
@@ -61,20 +61,31 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: chemicals
 		
 		market_price: 39.500
 		market_price_per_kg_auto: 62.89809
 		market_supply_initial_ratio: 0.309
 		
 		industries_produce: chemical, criminal
-		industries_consume: chemical, criminal, pharmaceutical, agricultural, research
+		industries_consume: agricultural, chemical, research, pharmaceutical, criminal
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: refinery, laboratory, black_market
-		buildings_consume: laboratory, black_market, factory, slum
+		buildings_consume: factory, slum, laboratory, black_market
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: industrial, criminal, lawless
-		categories_consume: criminal, lawless, industrial, advanced
+		categories_consume: industrial, criminal, lawless, advanced
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.153
 	}
 	
 	// Info regarding relations of other materials towards this material.

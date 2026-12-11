@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "LC-9.4mm/LV Ammo"
 	name_short: "LC-9.4mm/LV"
 	description:
@@ -59,20 +59,31 @@
 	commodity:
 	{
 		flags: none
-		categories: weapons, munitions, military, manufactured
+		categories: weapons, finished_products, munitions, consumer, military, manufactured
 		
 		market_price: 4.000
 		market_price_per_kg_auto: 400.000
 		market_supply_initial_ratio: 0.641
 		
-		industries_produce: munitions, weapons, manufacturing, metallurgy, low_tech
-		industries_consume: military, security, mercenary, criminal, hunting, weapons, penal
+		industries_produce: manufacturing, low_tech, metallurgy, munitions, weapons
+		industries_consume: military, hunting, security, mercenary, criminal, weapons, penal
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: factory, arsenal, manufactory, metalworks
-		buildings_consume: barracks, constabulary, checkpoint, bunker, black_market, prison, arsenal
+		buildings_produce: factory, manufactory, arsenal, metalworks
+		buildings_consume: bunker, prison, constabulary, checkpoint, barracks, arsenal, black_market
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, military, urban, mechanized
-		categories_consume: military, border, frontier, lawless, criminal, rebel, warzone, secure, penal
+		categories_produce: military, industrial, urban, mechanized
+		categories_consume: military, border, rebel, penal, criminal, lawless, frontier, secure, warzone
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.446
 	}
 	
 	ammo:

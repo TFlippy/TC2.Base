@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Mystery Meat"
 	name_short: "Meat"
 	name_imperial: "Masek"
@@ -55,20 +55,31 @@
 	commodity:
 	{
 		flags: none
-		categories: food, raw, cooking
+		categories: natural, raw, harvested, animal_products, cooking, agricultural, meat, consumer, toys
 		
 		market_price: 7.000
 		market_price_per_kg_auto: 8.423586
 		market_supply_initial_ratio: 0.186
 		
-		industries_produce: hunting, agricultural, food
-		industries_consume: food, hospitality, retail, labor, military, security, slaves, penal, kobolds
+		industries_produce: agricultural, hunting, food
+		industries_consume: military, food, hospitality, slaves, labor, kobolds, retail, security, penal
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: farm, zoo
-		buildings_consume: bar, hotel, barracks, labor_camp, prison, hospital, slum, market
+		buildings_consume: hotel, hospital, prison, labor_camp, slum, bar, barracks, market
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: rural, agricultural, wilderness, frontier, forested
-		categories_consume: residential, urban, military, developing, penal, commercial
+		categories_produce: wilderness, frontier, agricultural, rural, forested
+		categories_consume: military, commercial, residential, penal, urban, developing
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.456
 	}
 	
 	// Damage-based conversions.

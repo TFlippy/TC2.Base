@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Cloth"
 	name_short: "Cloth"
 	name_imperial: "Hadr"
@@ -58,20 +58,31 @@
 	commodity:
 	{
 		flags: none
-		categories: construction_materials
+		categories: components, refined, construction_materials, textiles, consumer, industrial, commercial, processed
 		
 		market_price: 5.900
 		market_price_per_kg_auto: 16.38889
 		market_supply_initial_ratio: 0.725
 		
-		industries_produce: textile, manufacturing, low_tech, agricultural
-		industries_consume: textile, furniture, manufacturing, military, medical, construction, labor, retail
+		industries_produce: agricultural, manufacturing, low_tech, textile
+		industries_consume: manufacturing, military, construction, textile, labor, retail, medical, furniture
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: factory, manufactory, farm
-		buildings_consume: factory, manufactory, hospital, barracks, slum, market
+		buildings_consume: factory, hospital, manufactory, slum, barracks, market
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, urban, rural, agricultural
-		categories_consume: urban, residential, military, industrial, developing, commercial
+		categories_produce: industrial, urban, agricultural, rural
+		categories_consume: military, industrial, commercial, residential, urban, developing
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.435
 	}
 	
 	// Damage-based conversions.

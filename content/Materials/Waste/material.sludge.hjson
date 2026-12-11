@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Toxic Sludge"
 	name_short: "Sludge"
 	name_imperial: "Slunk"
@@ -57,18 +57,27 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: chemicals
 		
 		market_price: 0.100
 		market_price_per_kg_auto: 0.181818
 		
-		industries_produce: chemical, mining, scrap, manufacturing, metallurgy, power
-		industries_consume: chemical, scrap, research, biology, low_tech
+		industries_produce: mining, manufacturing, metallurgy, scrap, chemical, power
+		industries_consume: low_tech, scrap, chemical, biology, research
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: refinery, factory, mine, power_plant
-		buildings_consume: landfill, refinery, laboratory, scrapyard
+		buildings_produce: factory, power_plant, refinery, mine
+		buildings_consume: refinery, laboratory, scrapyard, landfill
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, polluted, mechanized, decrepit, wasteland
-		categories_consume: polluted, wasteland, abandoned, lawless, industrial
+		categories_produce: industrial, wasteland, decrepit, polluted, mechanized
+		categories_consume: industrial, wasteland, abandoned, lawless, polluted
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

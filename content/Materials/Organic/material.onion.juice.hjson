@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Onion Juice"
 	name_short: "Onion J."
 	name_imperial: "Cibulka"
@@ -56,19 +56,28 @@
 	commodity:
 	{
 		flags: none
-		categories: beverages, food, cooking, consumer, manufactured
+		categories: beverages, food, finished_products, cooking, consumer, manufactured
 		
 		market_price: 12.000
 		market_price_per_kg_auto: 17.21911
 		market_supply_initial_ratio: 0.548
 		
-		industries_produce: beverage, food, agricultural
-		industries_consume: hospitality, retail, food, labor, military, security, beverage
+		industries_produce: agricultural, food, beverage
+		industries_consume: military, food, hospitality, labor, retail, security, beverage
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: brewery, farm
-		buildings_consume: bar, hotel, barracks, market, labor_camp, slum
+		buildings_produce: farm, brewery
+		buildings_consume: hotel, labor_camp, slum, bar, barracks, market
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: rural, agricultural, industrial
-		categories_consume: residential, urban, commercial, developing, military
+		categories_produce: industrial, agricultural, rural
+		categories_consume: military, commercial, residential, urban, developing
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	$note: "- TODO: Desc"
 	name: "Smirgrafit Clay"
 	name_short: "Smirgrafit"
@@ -107,20 +107,29 @@
 	commodity:
 	{
 		flags: none
-		categories: metals, refined, artificial, arcane, construction_materials, industrial, military, manufactured, processed, smirglum
+		categories: metals, components, refined, arcane, construction_materials, industrial, military, manufactured, processed, smirglum
 		
 		market_price: 50.000
 		market_price_per_kg_auto: 8.476012
 		market_supply_initial_ratio: 0.806
 		
-		industries_produce: manufacturing, arcane, chemical, high_tech, research, engineering
-		industries_consume: metallurgy, military, arcane, high_tech, engineering, weapons, munitions, experimental, aviation
+		industries_produce: manufacturing, high_tech, chemical, arcane, research, engineering
+		industries_consume: high_tech, metallurgy, military, arcane, munitions, engineering, weapons, experimental, aviation
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: factory, laboratory, refinery, essenceworks
-		buildings_consume: foundry, metalworks, steel_mill, arsenal, laboratory, bunker
+		buildings_produce: factory, refinery, laboratory, essenceworks
+		buildings_consume: bunker, foundry, laboratory, arsenal, metalworks, steel_mill
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: industrial, magitech, advanced, innovative, polluted
-		categories_consume: military, industrial, magitech, advanced, fortified, modern, powerful
+		categories_consume: military, industrial, magitech, advanced, fortified, powerful, modern
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Info regarding relations of other materials towards this material.

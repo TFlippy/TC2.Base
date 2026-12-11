@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Charred Remains"
 	name_short: "Char"
 	name_imperial: "Cernosrot"
@@ -56,19 +56,28 @@
 	commodity:
 	{
 		flags: none
-		categories: scrap
+		categories: chemicals, waste, industrial, processed
 		
 		market_price: 0.600
 		market_price_per_kg_auto: 1.282051
 		market_supply_initial_ratio: 0.118
 		
-		industries_produce: scrap, labor, military, construction, logging
-		industries_consume: scrap, low_tech, kobolds, agricultural, chemical, labor
+		industries_produce: scrap, military, logging, construction, labor
+		industries_consume: agricultural, low_tech, scrap, chemical, labor, kobolds
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: scrapyard, landfill, slum, labor_camp
-		buildings_consume: scrapyard, landfill, farm, slum
+		buildings_produce: labor_camp, slum, scrapyard, landfill
+		buildings_consume: slum, farm, scrapyard, landfill
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: ruined, warzone, abandoned, wasteland, decrepit
-		categories_consume: lawless, wasteland, developing, rural, agricultural
+		categories_produce: wasteland, abandoned, ruined, decrepit, warzone
+		categories_consume: wasteland, lawless, agricultural, developing, rural
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "EC-LF Pellets"
 	name_short: "EC-LF Pt."
 	name_imperial: "Lajfr-Arkpelet"
@@ -69,19 +69,28 @@
 	commodity:
 	{
 		flags: none
-		categories: components, arcane, illegal, dangerous, manufactured, smirglum
+		categories: components, finished_products, arcane, illegal, dangerous, manufactured, smirglum
 		
 		market_price: 100.000
 		market_price_per_kg_auto: 56.14823
 		market_supply_initial_ratio: 0.088
 		
-		industries_produce: arcane, biology, experimental, research, criminal
-		industries_consume: arcane, biology, medical, research, experimental, criminal, pharmaceutical, military
+		industries_produce: arcane, biology, research, criminal, experimental
+		industries_consume: military, arcane, biology, research, pharmaceutical, medical, criminal, experimental
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: essenceworks, laboratory, black_market
-		buildings_consume: laboratory, hospital, black_market, essenceworks, university, zoo
+		buildings_produce: laboratory, black_market, essenceworks
+		buildings_consume: hospital, laboratory, university, black_market, zoo, essenceworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: magitech, lawless, criminal, advanced
-		categories_consume: lawless, criminal, magitech, advanced, secure, dangerous
+		categories_produce: criminal, lawless, magitech, advanced
+		categories_consume: criminal, lawless, magitech, advanced, secure, dangerous
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

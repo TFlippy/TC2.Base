@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Trinitrotoluene"
 	name_short: "TNT"
 	name_imperial: "Trojnitol"
@@ -58,19 +58,28 @@
 	commodity:
 	{
 		flags: none
-		categories: explosives
+		categories: components, chemicals, explosives, refined, finished_products, dangerous, industrial, military, processed
 		
 		market_price: 76.400
 		market_price_per_kg_auto: 147.6899
 		market_supply_initial_ratio: 0.613
 		
-		industries_produce: munitions, chemical, military
-		industries_consume: munitions, military, mining, construction, security, mercenary, weapons, railway
+		industries_produce: chemical, military, munitions
+		industries_consume: mining, military, construction, security, mercenary, munitions, railway, weapons
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: factory, arsenal, refinery
-		buildings_consume: arsenal, mine, quarry, bunker, minefield, barracks, artillery, trainyard
+		buildings_produce: factory, refinery, arsenal
+		buildings_consume: bunker, trainyard, minefield, artillery, mine, barracks, arsenal, quarry
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, military, mechanized
-		categories_consume: military, warzone, frontier, rebel, border, industrial, excavated, fortified
+		categories_produce: military, industrial, mechanized
+		categories_consume: military, border, industrial, rebel, frontier, fortified, warzone, excavated
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

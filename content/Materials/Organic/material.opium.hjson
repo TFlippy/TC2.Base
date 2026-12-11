@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Opium"
 	name_short: "Opium"
 	name_imperial: "Opijum"
@@ -52,18 +52,27 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: drugs, chemicals, natural, crops, medicine, raw, harvested, herbs, plants, agricultural, consumer
 		
 		market_price: 7.700
 		market_price_per_kg_auto: 77.000
 		
-		industries_produce: pharmaceutical, agricultural, criminal
-		industries_consume: pharmaceutical, medical, criminal, chemical, military, trading
+		industries_produce: agricultural, pharmaceutical, criminal
+		industries_consume: chemical, military, pharmaceutical, medical, criminal, trading
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: farm, black_market
-		buildings_consume: laboratory, hospital, black_market, factory, slum
+		buildings_consume: factory, hospital, slum, laboratory, black_market
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: rural, lawless, uncharted, frontier, agricultural
-		categories_consume: criminal, lawless, urban, military, warzone, developing
+		categories_produce: lawless, frontier, agricultural, rural, uncharted
+		categories_consume: military, criminal, urban, lawless, developing, warzone
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

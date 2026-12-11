@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Rubble"
 	name_short: "Rubble"
 	name_imperial: "Domosrot"
@@ -59,19 +59,28 @@
 	commodity:
 	{
 		flags: none
-		categories: scrap
+		categories: waste, processed
 		
 		market_price: 0.200
 		market_price_per_kg_auto: 0.124224
 		market_supply_initial_ratio: 0.023
 		
-		industries_produce: construction, scrap, labor, military, mining
-		industries_consume: construction, scrap, low_tech, labor, military, colonization, railway
+		industries_produce: mining, scrap, military, construction, labor
+		industries_consume: low_tech, scrap, military, construction, labor, colonization, railway
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: scrapyard, landfill, labor_camp, quarry, slum
-		buildings_consume: landfill, scrapyard, walls, brickworks, bunker
+		buildings_produce: labor_camp, slum, scrapyard, landfill, quarry
+		buildings_consume: bunker, walls, scrapyard, landfill, brickworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: ruined, abandoned, warzone, decrepit, wasteland, urban
-		categories_consume: fortified, developing, frontier, military, wasteland, expansive
+		categories_produce: wasteland, urban, abandoned, ruined, decrepit, warzone
+		categories_consume: military, wasteland, frontier, developing, fortified, expansive
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Krakatite"
 	name_short: "Krakatite"
 	name_imperial: "Krakatit"
@@ -52,18 +52,27 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: ores, chemicals, rocks, raw, mined, agricultural, industrial
 		
 		market_price: 3.400
 		market_price_per_kg_auto: 2.556391
 		
-		industries_produce: mining, exploration, chemical
-		industries_consume: chemical, munitions, military, weapons, mining
+		industries_produce: mining, chemical, exploration
+		industries_consume: mining, chemical, military, munitions, weapons
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: mine, borehole, quarry
-		buildings_consume: refinery, arsenal, factory, manufactory, laboratory
+		buildings_consume: factory, manufactory, refinery, laboratory, arsenal
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: wasteland, wilderness, dangerous, polluted, uncharted
-		categories_consume: military, industrial, warzone, rebel, criminal, lawless
+		categories_produce: wilderness, wasteland, polluted, uncharted, dangerous
+		categories_consume: military, industrial, rebel, criminal, lawless, warzone
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Himlkarzenus"
 	name_short: "Himlkarzenus"
 	name_imperial: "Himlkarzenus"
@@ -66,20 +66,29 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: ores, chemicals, raw, minerals, mined, dangerous
 		
 		market_price: 10.210
 		market_price_per_kg_auto: 7.752468
 		market_supply_initial_ratio: 0.139
 		
-		industries_produce: mining, exploration, colonization
-		industries_consume: chemical, munitions, military, weapons, trading, criminal
+		industries_produce: mining, colonization, exploration
+		industries_consume: chemical, military, munitions, criminal, trading, weapons
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: mine, borehole, quarry
-		buildings_consume: refinery, arsenal, factory, black_market, exchange
+		buildings_consume: factory, refinery, exchange, arsenal, black_market
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: wasteland, wilderness, frontier, dangerous, uncharted
-		categories_consume: military, criminal, lawless, industrial, mercantile, warzone, rebel
+		categories_produce: wilderness, wasteland, frontier, uncharted, dangerous
+		categories_consume: military, industrial, rebel, criminal, lawless, mercantile, warzone
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Damage-based conversions.

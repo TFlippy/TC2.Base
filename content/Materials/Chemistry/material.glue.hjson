@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Glue"
 	name_short: "Glue"
 	name_imperial: "Lepik"
@@ -54,22 +54,31 @@
 	commodity:
 	{
 		flags: subsidized
-		categories: construction_materials
+		categories: components, finished_products, construction_materials
 		
 		market_price: 3.900
 		market_price_per_kg_auto: 39.000
 		market_supply_initial_ratio: 0.970
 		
-		industries_produce: chemical, manufacturing, low_tech, hunting
-		industries_consume: manufacturing, construction, furniture, logging, automotive, textile, literature, aviation
+		industries_produce: manufacturing, low_tech, chemical, hunting
+		industries_consume: manufacturing, automotive, logging, construction, textile, literature, aviation, furniture
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: factory, refinery, manufactory
-		buildings_consume: factory, manufactory, lumber_mill, paper_mill, warehouse
+		buildings_produce: factory, manufactory, refinery
+		buildings_consume: warehouse, factory, manufactory, lumber_mill, paper_mill
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: industrial, urban, mechanized
-		categories_consume: industrial, urban, commercial, developing, frontier
+		categories_consume: industrial, commercial, urban, frontier, developing
+		categories_buy: none
+		categories_sell: none
 		
-		availability: 0.861
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.402
 	}
 	
 	// Residues from crafting/work.

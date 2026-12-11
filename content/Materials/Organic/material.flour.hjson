@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Flour"
 	name_short: "Flour"
 	name_imperial: "Muka"
@@ -60,13 +60,24 @@
 		market_price_per_kg_auto: 3.159558
 		market_supply_initial_ratio: 0.398
 		
-		industries_produce: food, agricultural, manufacturing
-		industries_consume: food, hospitality, retail, labor, military, security
+		industries_produce: agricultural, manufacturing, food
+		industries_consume: military, food, hospitality, labor, retail, security
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: factory, farm
-		buildings_consume: bakery, brewery, bar, hotel, barracks, labor_camp, prison, market
+		buildings_consume: hotel, prison, labor_camp, bar, barracks, brewery, market, bakery
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: agricultural, rural, industrial
-		categories_consume: residential, urban, military, developing, commercial
+		categories_produce: industrial, agricultural, rural
+		categories_consume: military, commercial, residential, urban, developing
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.322
 	}
 }

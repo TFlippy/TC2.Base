@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Copper Gravel"
 	name_short: "Cop.Gravel"
 	name_imperial: "Kuprsterk"
@@ -63,14 +63,25 @@
 		market_price: 5.900
 		market_price_per_kg_auto: 5.130435
 		
-		industries_produce: mining, exploration, colonization
-		industries_consume: metallurgy, manufacturing, munitions, chemical
+		industries_produce: mining, colonization, exploration
+		industries_consume: manufacturing, metallurgy, chemical, munitions
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: mine, quarry, labor_camp
-		buildings_consume: foundry, metalworks, refinery
+		buildings_produce: labor_camp, mine, quarry
+		buildings_consume: foundry, refinery, metalworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: frontier, wilderness, excavated, developing
-		categories_consume: industrial, urban, mechanized, developing
+		categories_produce: wilderness, frontier, developing, excavated
+		categories_consume: industrial, urban, developing, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.211
 	}
 	
 	// Damage-based conversions.

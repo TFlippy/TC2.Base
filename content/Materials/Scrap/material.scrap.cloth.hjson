@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Tattered Cloth"
 	name_short: "Tatters"
 	name_imperial: "Hadrsrot"
@@ -55,20 +55,29 @@
 	commodity:
 	{
 		flags: none
-		categories: scrap
+		categories: scrap, textiles, waste, consumer, recycled
 		
 		market_price: 0.800
 		market_price_per_kg_auto: 2.996255
 		market_supply_initial_ratio: 0.171
 		
-		industries_produce: scrap, textile, labor, military, hospitality
-		industries_consume: textile, scrap, low_tech, kobolds, manufacturing, medical
+		industries_produce: scrap, military, textile, hospitality, labor
+		industries_consume: manufacturing, low_tech, scrap, textile, kobolds, medical
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: scrapyard, slum, landfill, labor_camp
-		buildings_consume: paper_mill, scrapyard, factory, slum
+		buildings_produce: labor_camp, slum, scrapyard, landfill
+		buildings_consume: factory, slum, scrapyard, paper_mill
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: ruined, abandoned, decrepit, warzone, residential
-		categories_consume: developing, lawless, urban, industrial, residential
+		categories_produce: residential, abandoned, ruined, decrepit, warzone
+		categories_consume: industrial, residential, urban, lawless, developing
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Damage-based conversions.

@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Hydrogen Peroxide"
 	name_short: "H.Peroxide"
 	name_imperial: "Hydroperoxid"
@@ -61,19 +61,28 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: chemicals
 		
 		market_price: 53.000
 		market_price_per_kg_auto: 76.14943
 		market_supply_initial_ratio: 0.586
 		
-		industries_produce: chemical, pharmaceutical, research
-		industries_consume: medical, pharmaceutical, military, aviation, textile, research, munitions
+		industries_produce: chemical, research, pharmaceutical
+		industries_consume: military, textile, research, munitions, pharmaceutical, medical, aviation
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: refinery, laboratory, factory
-		buildings_consume: hospital, laboratory, arsenal, factory, airport
+		buildings_produce: factory, refinery, laboratory
+		buildings_consume: factory, hospital, airport, laboratory, arsenal
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: advanced, industrial, modern
-		categories_consume: advanced, military, urban, modern, innovative
+		categories_produce: industrial, advanced, modern
+		categories_consume: military, urban, advanced, innovative, modern
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

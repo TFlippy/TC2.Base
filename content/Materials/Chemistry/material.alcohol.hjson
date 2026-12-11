@@ -70,14 +70,25 @@
 		market_price_per_kg_auto: 16.36905
 		market_supply_initial_ratio: 0.384
 		
-		industries_produce: alcohol, beverage, chemical, agricultural
-		industries_consume: alcohol, hospitality, medical, chemical, entertainment, pharmaceutical, tourism
+		industries_produce: agricultural, chemical, beverage, alcohol
+		industries_consume: chemical, entertainment, tourism, hospitality, pharmaceutical, medical, alcohol
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: brewery, refinery, factory
+		buildings_produce: factory, refinery, brewery
 		buildings_consume: hotel, hospital, docks, refinery, slum, university, bar, black_market, brewery, circus
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, agricultural, rural, lawless
+		categories_produce: industrial, lawless, agricultural, rural
 		categories_consume: commercial, urban, lawless, frontier, wealthy
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.474
 	}
 	
 	fuel:

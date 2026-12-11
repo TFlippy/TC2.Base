@@ -60,7 +60,7 @@
 	commodity:
 	{
 		flags: none
-		categories: weapons, munitions, toys, manufactured
+		categories: weapons, finished_products, munitions, consumer, toys, manufactured
 		
 		market_price: 9.000
 		market_price_per_kg_auto: 94.73685
@@ -83,6 +83,8 @@
 		
 		geography_positive: none
 		geography_negative: none
+		
+		availability: 0.216
 	}
 	
 	ammo:

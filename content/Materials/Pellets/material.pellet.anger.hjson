@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "EC-GR Pellets"
 	name_short: "EC-GR Pt."
 	name_imperial: "Magor-Arkpelet"
@@ -69,19 +69,28 @@
 	commodity:
 	{
 		flags: none
-		categories: components, arcane, dangerous, manufactured, smirglum
+		categories: components, finished_products, arcane, dangerous, manufactured, smirglum
 		
 		market_price: 67.000
 		market_price_per_kg_auto: 37.61932
 		market_supply_initial_ratio: 0.191
 		
-		industries_produce: arcane, high_tech, research, experimental
-		industries_consume: arcane, military, munitions, weapons, experimental, criminal, research
+		industries_produce: high_tech, arcane, research, experimental
+		industries_consume: military, arcane, research, munitions, criminal, weapons, experimental
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: essenceworks, laboratory, manufactory
-		buildings_consume: arsenal, essenceworks, laboratory, barracks
+		buildings_produce: manufactory, laboratory, essenceworks
+		buildings_consume: laboratory, barracks, arsenal, essenceworks
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: magitech, advanced, innovative
-		categories_consume: magitech, military, warzone, dangerous, lawless, secure
+		categories_consume: military, lawless, magitech, secure, warzone, dangerous
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

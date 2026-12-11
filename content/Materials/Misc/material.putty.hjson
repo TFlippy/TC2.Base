@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	$note:
 		'''
 		- Something between Structure Gel from SOMA and the fluid used by the "strange dogs" on Laconia in The Expanse books
@@ -66,7 +66,7 @@
 	commodity:
 	{
 		flags: none
-		categories: chemicals, refined, artificial, arcane, construction_materials, industrial, manufactured
+		categories: components, chemicals, refined, finished_products, arcane, construction_materials, industrial, manufactured
 		
 		market_price: 91.000
 		market_price_per_kg_auto: 59.36073
@@ -74,10 +74,21 @@
 		
 		industries_produce: manufacturing, high_tech, chemical, arcane, research, engineering, experimental
 		industries_consume: manufacturing, high_tech, metallurgy, automotive, military, arcane, construction, real_estate, research, colonization, security, railway, engineering, weapons, experimental, aviation, naval, architecture
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: refinery, laboratory, university, essenceworks
+		buildings_consume: none
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: industrial, magitech, advanced, innovative, modern, polluted
+		categories_consume: none
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Info regarding relations of other materials towards this material.

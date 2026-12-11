@@ -63,7 +63,7 @@
 	commodity:
 	{
 		flags: none
-		categories: weapons, explosives, munitions, dangerous, military, manufactured
+		categories: weapons, explosives, finished_products, munitions, dangerous, military, manufactured
 		
 		market_price: 350.000
 		market_price_per_kg_auto: 102.9412
@@ -86,6 +86,8 @@
 		
 		geography_positive: none
 		geography_negative: none
+		
+		availability: 0.086
 	}
 	
 	ammo:

@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Magitronic Actuators"
 	name_short: "Actuators"
 	name_imperial: "Aktuator"
@@ -55,20 +55,29 @@
 	commodity:
 	{
 		flags: none
-		categories: machinery, components, arcane, technology, industrial, manufactured, smirglum
+		categories: machinery, components, finished_products, arcane, technology, industrial, manufactured, smirglum
 		
 		market_price: 650.000
 		market_price_per_kg_auto: 81.250
 		market_supply_initial_ratio: 0.962
 		
-		industries_produce: manufacturing, high_tech, arcane, engineering, research
-		industries_consume: engineering, automotive, aviation, military, weapons, research, experimental, naval, manufacturing
+		industries_produce: manufacturing, high_tech, arcane, research, engineering
+		industries_consume: manufacturing, automotive, military, research, engineering, weapons, experimental, aviation, naval
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: factory, manufactory, laboratory
-		buildings_consume: factory, manufactory, arsenal, laboratory, airport, trainyard
+		buildings_consume: factory, airport, trainyard, manufactory, laboratory, arsenal
+		buildings_buy: none
+		buildings_sell: none
 		
 		categories_produce: industrial, magitech, advanced, innovative, modern
-		categories_consume: military, industrial, advanced, magitech, mechanized, modern, innovative, fortified
+		categories_consume: military, industrial, magitech, advanced, fortified, innovative, modern, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Residues from crafting/work.

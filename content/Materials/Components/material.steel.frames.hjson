@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Steel Frames"
 	name_short: "St.Frames"
 	name_imperial: "Stylfram"
@@ -54,20 +54,29 @@
 	commodity:
 	{
 		flags: subsidized
-		categories: metals, construction_materials
+		categories: metals, components, construction_materials
 		
 		market_price: 24.832
 		market_price_per_kg_auto: 9.9328
 		market_supply_initial_ratio: 0.953
 		
-		industries_produce: manufacturing, metallurgy, low_tech, engineering
-		industries_consume: construction, military, real_estate, engineering, railway, colonization, automotive, naval, mining
+		industries_produce: manufacturing, low_tech, metallurgy, engineering
+		industries_consume: mining, automotive, military, construction, real_estate, colonization, railway, engineering, naval
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: factory, manufactory, metalworks
-		buildings_consume: skyscraper, bunker, warehouse, factory, docks, trainyard, mine, tower
+		buildings_consume: warehouse, factory, bunker, trainyard, docks, skyscraper, tower, mine
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, urban, mechanized, modern, fortified
-		categories_consume: military, industrial, urban, fortified, expansive, developing, modern
+		categories_produce: industrial, urban, fortified, modern, mechanized
+		categories_consume: military, industrial, urban, developing, fortified, modern, expansive
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Damage-based conversions.

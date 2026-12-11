@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Paper"
 	name_short: "Paper"
 	name_imperial: "Papyr"
@@ -53,20 +53,29 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: finished_products
 		
 		market_price: 5.200
 		market_price_per_kg_auto: 12.17799
 		market_supply_initial_ratio: 0.557
 		
-		industries_produce: manufacturing, logging, low_tech
-		industries_consume: literature, media, administrative, education, propaganda, financial, retail, security, trading
+		industries_produce: manufacturing, low_tech, logging
+		industries_consume: financial, retail, education, security, media, administrative, trading, literature, propaganda
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: paper_mill, factory
-		buildings_consume: office, school, university, bank, customs, constabulary, exchange
+		buildings_produce: factory, paper_mill
+		buildings_consume: office, constabulary, customs, university, school, exchange, bank
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, forested, urban, modern
-		categories_consume: administrative, governmental, financial, authoritarian, regulated, urban, commercial, imperial
+		categories_produce: industrial, urban, modern, forested
+		categories_consume: imperial, commercial, urban, administrative, governmental, financial, authoritarian, regulated
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Damage-based conversions.

@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Kruskite"
 	name_short: "Kruskite"
 	name_imperial: "Kruskit"
@@ -61,19 +61,28 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: ores, rocks, raw, mined
 		
 		market_price: 1.400
 		market_price_per_kg_auto: 1.909959
 		
-		industries_produce: mining, colonization, construction
-		industries_consume: construction, low_tech, manufacturing, chemical
+		industries_produce: mining, construction, colonization
+		industries_consume: manufacturing, low_tech, chemical, construction
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: quarry, mine, labor_camp
-		buildings_consume: brickworks, factory, manufactory, refinery
+		buildings_produce: labor_camp, mine, quarry
+		buildings_consume: factory, manufactory, refinery, brickworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: wilderness, frontier, excavated, rural
-		categories_consume: urban, industrial, developing, expansive
+		categories_produce: wilderness, frontier, rural, excavated
+		categories_consume: industrial, urban, developing, expansive
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Info regarding relations of other materials towards this material.

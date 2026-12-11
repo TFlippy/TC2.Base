@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	$note:
 		'''
 		- Strange crystals with a green glow
@@ -66,7 +66,7 @@
 	commodity:
 	{
 		flags: illegal
-		categories: artificial, arcane, raw, jewelry, illegal, dangerous, luxury, industrial, military
+		categories: refined, arcane, illegal, dangerous, luxury, industrial, military, processed
 		
 		market_price: 874.000
 		market_price_min: 820.000
@@ -75,23 +75,28 @@
 		market_supply_initial_ratio: 0.090
 		
 		industries_produce: mining, arcane, exploration, criminal
-		industries_consume: arcane, research, jewelry, experimental, luxury, high_tech, military, weapons
-		
-		buildings_produce: mine, black_market
-		buildings_consume: laboratory, university, essenceworks, arsenal, black_market
-		
-		categories_produce: magitech, ancient, uncharted, excavated, dangerous, lawless
-		categories_consume: magitech, wealthy, powerful, advanced, innovative, criminal, military
-		
+		industries_consume: high_tech, military, arcane, research, weapons, experimental, luxury, jewelry
+		industries_buy: none
 		industries_sell: arcane, research, exploration, criminal, experimental, jewelry
 		
+		buildings_produce: mine, black_market
+		buildings_consume: laboratory, university, arsenal, black_market, essenceworks
 		buildings_buy: laboratory, university, black_market, circus, essenceworks
 		buildings_sell: black_market
+		
+		categories_produce: lawless, magitech, excavated, ancient, uncharted, dangerous
+		categories_consume: military, criminal, magitech, wealthy, advanced, innovative, powerful
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 		
 		quantity_retail: 0.200
 		quantity_wholesale: 1.000
 		quantity_industry: 7.000
 		
+		availability: 0.025
 		reusability: 0.800
 		rarity: 0.900
 	}

@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Toxwater"
 	name_short: "T.Water"
 	name_imperial: "Smrtvoda"
@@ -57,18 +57,27 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: chemicals
 		
 		market_price: 0.900
 		market_price_per_kg_auto: 0.604027
 		
-		industries_produce: chemical, manufacturing, mining, metallurgy, munitions
-		industries_consume: chemical, scrap, military, weapons, research, criminal
+		industries_produce: mining, manufacturing, metallurgy, chemical, munitions
+		industries_consume: scrap, chemical, military, research, criminal, weapons
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: refinery, factory, landfill, mine
-		buildings_consume: refinery, landfill, laboratory, arsenal, scrapyard
+		buildings_produce: factory, refinery, mine, landfill
+		buildings_consume: refinery, laboratory, arsenal, scrapyard, landfill
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: polluted, industrial, wasteland, ruined, decrepit, warzone
-		categories_consume: industrial, military, wasteland, warzone, polluted, lawless
+		categories_produce: industrial, wasteland, ruined, decrepit, warzone, polluted
+		categories_consume: military, industrial, wasteland, lawless, warzone, polluted
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

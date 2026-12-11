@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Copper Scrap"
 	name_short: "Cop.Scrap"
 	name_imperial: "Kuprsrot"
@@ -61,20 +61,29 @@
 	commodity:
 	{
 		flags: none
-		categories: metals, scrap
+		categories: metals, scrap, components, industrial, recycled, processed
 		
 		market_price: 16.400
 		market_price_per_kg_auto: 7.987699
 		market_supply_initial_ratio: 0.257
 		
-		industries_produce: scrap, labor, manufacturing, telecommunications, military, construction
-		industries_consume: metallurgy, scrap, manufacturing, munitions, engineering, kobolds, low_tech
+		industries_produce: telecommunications, manufacturing, scrap, military, construction, labor
+		industries_consume: manufacturing, low_tech, metallurgy, scrap, kobolds, munitions, engineering
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: scrapyard, landfill, labor_camp, slum
-		buildings_consume: foundry, metalworks, scrapyard, manufactory, arsenal
+		buildings_produce: labor_camp, slum, scrapyard, landfill
+		buildings_consume: foundry, manufactory, arsenal, scrapyard, metalworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: ruined, abandoned, decrepit, warzone, industrial, urban
-		categories_consume: industrial, mechanized, urban, developing, military
+		categories_produce: industrial, urban, abandoned, ruined, decrepit, warzone
+		categories_consume: military, industrial, urban, developing, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Damage-based conversions.

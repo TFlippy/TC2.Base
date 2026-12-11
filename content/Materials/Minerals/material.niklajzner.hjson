@@ -60,7 +60,7 @@
 	commodity:
 	{
 		flags: none
-		categories: metals
+		categories: metals, ores, raw, construction_materials, minerals, mined, industrial
 		
 		market_price: 4.300
 		market_price_per_kg_auto: 2.41573

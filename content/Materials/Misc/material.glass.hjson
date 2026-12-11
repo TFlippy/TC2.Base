@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Glass"
 	name_short: "Glass"
 	name_imperial: "Vokno"
@@ -111,20 +111,31 @@
 	commodity:
 	{
 		flags: subsidized
-		categories: construction_materials
+		categories: components, finished_products, construction_materials
 		
 		market_price: 38.000
 		market_price_per_kg_auto: 54.28572
 		market_supply_initial_ratio: 0.820
 		
-		industries_produce: manufacturing, chemical, low_tech, high_tech
-		industries_consume: construction, real_estate, automotive, aviation, hospitality, luxury, research, retail
+		industries_produce: manufacturing, low_tech, high_tech, chemical
+		industries_consume: automotive, construction, hospitality, real_estate, retail, research, aviation, luxury
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: glassworks, factory, manufactory
-		buildings_consume: skyscraper, hotel, apartments, laboratory, office, bar, hospital
+		buildings_produce: factory, manufactory, glassworks
+		buildings_consume: office, hotel, hospital, skyscraper, laboratory, bar, apartments
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, urban, modern, advanced
-		categories_consume: urban, residential, commercial, wealthy, modern, advanced, innovative
+		categories_produce: industrial, urban, advanced, modern
+		categories_consume: commercial, residential, urban, wealthy, advanced, innovative, modern
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
+		
+		availability: 0.183
 	}
 	
 	// Damage-based conversions.

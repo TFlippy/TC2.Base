@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Salt"
 	name_short: "Salt"
 	name_imperial: "Salc"
@@ -55,18 +55,27 @@
 	commodity:
 	{
 		flags: none
-		categories: food, cooking
+		categories: chemicals, raw, minerals, cooking, mined, agricultural, consumer, industrial, commercial, toys
 		
 		market_price: 10.700
 		market_price_per_kg_auto: 20.57692
 		
-		industries_produce: mining, exploration, colonization
-		industries_consume: food, chemical, fishing, hunting, hospitality, agricultural, pharmaceutical
+		industries_produce: mining, colonization, exploration
+		industries_consume: agricultural, chemical, hunting, food, fishing, hospitality, pharmaceutical
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: mine, quarry, labor_camp
-		buildings_consume: bakery, brewery, factory, refinery, bar, hotel
+		buildings_produce: labor_camp, mine, quarry
+		buildings_consume: factory, hotel, refinery, bar, brewery, bakery
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: wilderness, frontier, coastal, excavated, rural
-		categories_consume: commercial, urban, residential, agricultural, coastal, rural, developing
+		categories_produce: wilderness, frontier, rural, coastal, excavated
+		categories_consume: commercial, residential, urban, agricultural, developing, rural, coastal
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }
