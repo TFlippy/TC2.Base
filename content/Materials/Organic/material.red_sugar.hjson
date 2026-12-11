@@ -89,6 +89,8 @@
 		
 		geography_positive: none
 		geography_negative: none
+		
+		availability: 0.069
 	}
 	
 	// Info regarding relations of other materials towards this material.

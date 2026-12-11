@@ -56,7 +56,7 @@
 	commodity:
 	{
 		flags: none
-		categories: food, raw, animal_products, cooking
+		categories: food, natural, raw, harvested, animal_products, cooking, agricultural, consumer
 		
 		market_price: 9.600
 		market_price_per_kg_auto: 24.000
@@ -80,6 +80,6 @@
 		geography_positive: none
 		geography_negative: none
 		
-		availability: 0.291
+		availability: 0.256
 	}
 }

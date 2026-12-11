@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Pestilence"
 	name_short: "Pestilence"
 	name_imperial: "Velehnus"
@@ -51,19 +51,28 @@
 	
 	commodity:
 	{
-		flags: none
-		categories: none
+		flags: illegal
+		categories: natural, herbs, mushrooms, plants, agricultural, livestock, illegal, dangerous, toys
 		
 		market_price: 6.660
 		market_price_per_kg_auto: 27.40741
 		
-		industries_produce: biology, scrap, chemical
-		industries_consume: biology, military, weapons, chemical, research, experimental, arcane
+		industries_produce: scrap, chemical, biology
+		industries_consume: chemical, military, arcane, biology, research, weapons, experimental
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: landfill, scrapyard, zoo
+		buildings_produce: scrapyard, landfill, zoo
 		buildings_consume: laboratory, arsenal, essenceworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: infested, polluted, wasteland, ruined, decrepit
-		categories_consume: warzone, military, magitech, advanced, innovative
+		categories_produce: wasteland, ruined, decrepit, infested, polluted
+		categories_consume: military, magitech, advanced, innovative, warzone
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

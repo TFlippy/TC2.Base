@@ -68,7 +68,7 @@
 	
 	commodity:
 	{
-		flags: none
+		flags: illegal
 		categories: components, finished_products, arcane, illegal, dangerous, manufactured, smirglum
 		
 		market_price: 100.000

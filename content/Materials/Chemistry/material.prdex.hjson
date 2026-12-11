@@ -108,7 +108,7 @@
 	
 	commodity:
 	{
-		flags: none
+		flags: illegal
 		categories: chemicals, explosives, refined, finished_products, illegal, dangerous, industrial, military, processed
 		
 		market_price: 258.000
@@ -132,6 +132,8 @@
 		
 		geography_positive: none
 		geography_negative: none
+		
+		availability: 0.027
 	}
 	
 	// Info regarding relations of other materials towards this material.

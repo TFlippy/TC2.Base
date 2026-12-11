@@ -76,6 +76,8 @@
 		
 		geography_positive: none
 		geography_negative: none
+		
+		availability: 0.111
 	}
 	
 	// Damage-based conversions.

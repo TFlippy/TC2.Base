@@ -78,6 +78,8 @@
 		
 		geography_positive: none
 		geography_negative: none
+		
+		availability: 0.121
 	}
 	
 	// Residues from crafting/work.

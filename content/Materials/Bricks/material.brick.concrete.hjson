@@ -59,7 +59,7 @@
 	
 	commodity:
 	{
-		flags: subsidized, standard
+		flags: subsidized
 		categories: finished_products, construction_materials, industrial, manufactured, recycled
 		
 		market_price: 7.600

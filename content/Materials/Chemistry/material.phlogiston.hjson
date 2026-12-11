@@ -65,7 +65,7 @@
 	
 	commodity:
 	{
-		flags: subsidized, standard
+		flags: subsidized
 		categories: chemicals, refined, finished_products, arcane, construction_materials, fuel, dangerous, consumer, industrial
 		
 		market_price: 35.000

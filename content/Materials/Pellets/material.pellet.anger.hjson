@@ -68,7 +68,7 @@
 	
 	commodity:
 	{
-		flags: none
+		flags: illegal
 		categories: components, finished_products, arcane, dangerous, toys, manufactured, smirglum
 		
 		market_price: 67.000
