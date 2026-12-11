@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Niklajzner Sheet"
 	name_short: "Nkz.Sheet"
 	name_imperial: "Niklajzplat"
@@ -112,20 +112,29 @@
 	commodity:
 	{
 		flags: none
-		categories: metals, construction_materials
+		categories: metals, construction_materials, industrial, processed
 		
 		market_price: 11.000
 		market_price_per_kg_auto: 4.693634
 		market_supply_initial_ratio: 0.362
 		
-		industries_produce: mining, metallurgy, manufacturing
-		industries_consume: metallurgy, manufacturing, construction, military, engineering, weapons, automotive, railway, naval
+		industries_produce: mining, manufacturing, metallurgy
+		industries_consume: manufacturing, metallurgy, automotive, military, construction, railway, engineering, weapons, naval
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: mine, foundry, metalworks, factory
-		buildings_consume: steel_mill, foundry, metalworks, factory, manufactory, arsenal
+		buildings_produce: factory, foundry, mine, metalworks
+		buildings_consume: factory, foundry, manufactory, arsenal, metalworks, steel_mill
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, excavated, frontier, developing
-		categories_consume: industrial, military, urban, fortified, modern, mechanized, developing, expansive
+		categories_produce: industrial, frontier, developing, excavated
+		categories_consume: military, industrial, urban, developing, fortified, modern, expansive, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Damage-based conversions.

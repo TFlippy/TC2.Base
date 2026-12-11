@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Insect Meat"
 	name_short: "Insect"
 	name_imperial: "Hmyst"
@@ -52,20 +52,29 @@
 	commodity:
 	{
 		flags: none
-		categories: food, raw, cooking
+		categories: food, raw, animal_products, cooking, toys
 		
 		market_price: 2.000
 		market_price_per_kg_auto: 5.167959
 		market_supply_initial_ratio: 0.170
 		
-		industries_produce: biology, agricultural, hunting, kobolds
-		industries_consume: food, kobolds, slaves, labor, penal, biology
+		industries_produce: agricultural, hunting, biology, kobolds
+		industries_consume: biology, food, slaves, labor, kobolds, penal
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: farm, zoo
-		buildings_consume: labor_camp, prison, slum, zoo, market
+		buildings_consume: prison, labor_camp, slum, zoo, market
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: wilderness, infested, overgrown, rural, uncharted
-		categories_consume: developing, lawless, penal, residential
+		categories_produce: wilderness, overgrown, infested, rural, uncharted
+		categories_consume: residential, penal, lawless, developing
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Info regarding relations of other materials towards this material.

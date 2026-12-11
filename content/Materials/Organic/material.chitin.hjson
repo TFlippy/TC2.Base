@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Chitin"
 	name_short: "Chitin"
 	name_dumb: "Gems"
@@ -51,19 +51,28 @@
 	commodity:
 	{
 		flags: none
-		categories: none
+		categories: animal_products
 		
 		market_price: 7.800
 		market_price_per_kg_auto: 16.250
 		market_supply_initial_ratio: 0.299
 		
-		industries_produce: hunting, biology, agricultural, kobolds
-		industries_consume: low_tech, manufacturing, military, weapons, chemical, arcane, kobolds
+		industries_produce: agricultural, hunting, biology, kobolds
+		industries_consume: manufacturing, low_tech, chemical, military, arcane, kobolds, weapons
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: farm, zoo
-		buildings_consume: manufactory, factory, arsenal, laboratory, essenceworks
+		buildings_consume: factory, manufactory, laboratory, arsenal, essenceworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: wilderness, infested, rural, overgrown, uncharted
-		categories_consume: military, frontier, developing, industrial, magitech
+		categories_produce: wilderness, overgrown, infested, rural, uncharted
+		categories_consume: military, industrial, magitech, frontier, developing
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

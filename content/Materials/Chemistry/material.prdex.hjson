@@ -109,7 +109,7 @@
 	commodity:
 	{
 		flags: none
-		categories: explosives, illegal, dangerous
+		categories: chemicals, explosives, refined, finished_products, illegal, dangerous, industrial, military, processed
 		
 		market_price: 258.000
 		market_price_per_kg_auto: 169.2247

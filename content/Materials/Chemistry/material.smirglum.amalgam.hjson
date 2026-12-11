@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Smirglum Amalgam"
 	name_short: "Sg.Amalgam"
 	name_imperial: "Smirglmerkur"
@@ -64,20 +64,29 @@
 	commodity:
 	{
 		flags: none
-		categories: metals, smirglum
+		categories: metals, industrial, processed, smirglum
 		
 		market_price: 28.100
 		market_price_per_kg_auto: 7.089336
 		market_supply_initial_ratio: 0.203
 		
-		industries_produce: mining, metallurgy, arcane, chemical
-		industries_consume: metallurgy, arcane, research, high_tech, scrap
+		industries_produce: mining, metallurgy, chemical, arcane
+		industries_consume: high_tech, metallurgy, scrap, arcane, research
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: mine, metalworks, refinery
-		buildings_consume: foundry, metalworks, essenceworks, laboratory
+		buildings_produce: refinery, mine, metalworks
+		buildings_consume: foundry, laboratory, metalworks, essenceworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: wasteland, excavated, polluted, magitech
-		categories_consume: magitech, advanced, innovative, industrial
+		categories_produce: wasteland, magitech, excavated, polluted
+		categories_consume: industrial, magitech, advanced, innovative
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Damage-based conversions.

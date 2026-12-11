@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Tar"
 	name_short: "Tar"
 	name_imperial: "Kolomazut"
@@ -52,18 +52,27 @@
 	commodity:
 	{
 		flags: none
-		categories: construction_materials
+		categories: construction_materials, toys
 		
 		market_price: 2.100
 		market_price_per_kg_auto: 5.250
 		
-		industries_produce: chemical, mining, logging, low_tech
-		industries_consume: construction, railway, naval, military, low_tech, chemical, power, automotive
+		industries_produce: mining, low_tech, chemical, logging
+		industries_consume: low_tech, chemical, automotive, power, military, construction, railway, naval
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: refinery, borehole, factory
-		buildings_consume: trainyard, docks, factory, power_plant, manufactory
+		buildings_produce: factory, refinery, borehole
+		buildings_consume: factory, trainyard, power_plant, docks, manufactory
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, polluted, wasteland, mechanized, frontier
-		categories_consume: industrial, urban, developing, military, expansive, coastal
+		categories_produce: industrial, wasteland, frontier, polluted, mechanized
+		categories_consume: military, industrial, urban, developing, coastal, expansive
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

@@ -59,7 +59,7 @@
 	commodity:
 	{
 		flags: none
-		categories: chemicals
+		categories: drugs, chemicals, refined, fuel, consumer, industrial, toys, processed
 		
 		market_price: 14.700
 		market_price_per_kg_auto: 20.13699

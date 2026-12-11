@@ -53,7 +53,7 @@
 	commodity:
 	{
 		flags: none
-		categories: food, finished_products, cooking, consumer, manufactured, processed
+		categories: food, finished_products, cooking, consumer, toys, manufactured, processed
 		
 		market_price: 2.100
 		market_price_per_kg_auto: 5.121951

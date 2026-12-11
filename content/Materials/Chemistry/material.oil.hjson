@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Oil"
 	name_short: "Oil"
 	name_imperial: "Olej"
@@ -66,14 +66,23 @@
 		market_price_per_kg_auto: 11.64659
 		market_supply_initial_ratio: 0.831
 		
-		industries_produce: chemical, agricultural, food, hunting
-		industries_consume: food, hospitality, manufacturing, metallurgy, medical, entertainment, furniture, engineering
+		industries_produce: agricultural, chemical, hunting, food
+		industries_consume: manufacturing, metallurgy, entertainment, food, hospitality, medical, engineering, furniture
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: refinery, farm, factory
-		buildings_consume: bar, hotel, factory, metalworks, hospital, lumber_mill, bakery, market
+		buildings_produce: factory, refinery, farm
+		buildings_consume: factory, hotel, hospital, bar, lumber_mill, metalworks, market, bakery
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: agricultural, rural, industrial, coastal
-		categories_consume: urban, commercial, residential, industrial, agricultural
+		categories_produce: industrial, agricultural, rural, coastal
+		categories_consume: industrial, commercial, residential, urban, agricultural
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	fuel:

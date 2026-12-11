@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Vinegar"
 	name_short: "Vinegar"
 	name_imperial: "Chcankus"
@@ -63,14 +63,23 @@
 		market_price_per_kg_auto: 6.006006
 		market_supply_initial_ratio: 0.540
 		
-		industries_produce: food, beverage, agricultural, alcohol, chemical
-		industries_consume: food, hospitality, retail, chemical, labor, military
+		industries_produce: agricultural, chemical, food, beverage, alcohol
+		industries_consume: chemical, military, food, hospitality, labor, retail
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: brewery, factory, farm
-		buildings_consume: bar, hotel, bakery, barracks, labor_camp, market, hospital
+		buildings_produce: factory, farm, brewery
+		buildings_consume: hotel, hospital, labor_camp, bar, barracks, market, bakery
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: rural, agricultural, industrial
-		categories_consume: residential, urban, military, developing, commercial
+		categories_produce: industrial, agricultural, rural
+		categories_consume: military, commercial, residential, urban, developing
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Info regarding relations of other materials towards this material.

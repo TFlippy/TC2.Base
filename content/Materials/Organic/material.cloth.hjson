@@ -58,7 +58,7 @@
 	commodity:
 	{
 		flags: none
-		categories: components, refined, construction_materials, textiles, consumer, industrial, commercial, processed
+		categories: components, refined, construction_materials, textiles, consumer, industrial, toys, processed
 		
 		market_price: 5.900
 		market_price_per_kg_auto: 16.38889

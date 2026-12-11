@@ -157,7 +157,7 @@
 	commodity:
 	{
 		flags: none
-		categories: metals, components, refined, luxury
+		categories: metals, components, refined, luxury, consumer, industrial, processed
 		
 		market_price: 624.000
 		market_price_per_kg_auto: 38.32811

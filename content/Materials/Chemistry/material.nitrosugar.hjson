@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Nitrosugar"
 	name_short: "Nitrosugar"
 	name_imperial: "Nitrocukrus"
@@ -59,20 +59,29 @@
 	commodity:
 	{
 		flags: none
-		categories: food, explosives, cooking
+		categories: food, chemicals, explosives, refined, animal_products, cooking, dangerous, consumer, industrial, processed
 		
 		market_price: 41.400
 		market_price_per_kg_auto: 110.6952
 		market_supply_initial_ratio: 0.418
 		
-		industries_produce: munitions, chemical, military
-		industries_consume: munitions, weapons, military, medical, mining, research
+		industries_produce: chemical, military, munitions
+		industries_consume: mining, military, research, munitions, medical, weapons
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: arsenal, laboratory, factory
-		buildings_consume: arsenal, factory, mine, laboratory, hospital
+		buildings_produce: factory, laboratory, arsenal
+		buildings_consume: factory, hospital, mine, laboratory, arsenal
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: advanced, military, industrial
-		categories_consume: military, industrial, warzone, advanced, innovative
+		categories_produce: military, industrial, advanced
+		categories_consume: military, industrial, advanced, innovative, warzone
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Info regarding relations of other materials towards this material.

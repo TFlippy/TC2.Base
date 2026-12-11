@@ -55,7 +55,7 @@
 	commodity:
 	{
 		flags: none
-		categories: beverages, food, refined, natural, finished_products, mushrooms, cooking, agricultural, consumer, commercial, manufactured, processed
+		categories: beverages, food, refined, natural, finished_products, mushrooms, cooking, agricultural, consumer, manufactured, processed
 		
 		market_price: 7.000
 		market_price_per_kg_auto: 9.421266

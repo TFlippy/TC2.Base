@@ -112,7 +112,7 @@
 	commodity:
 	{
 		flags: subsidized
-		categories: metals, components, construction_materials
+		categories: metals, components, refined, construction_materials, processed
 		
 		market_price: 20.3312
 		market_price_per_kg_auto: 8.6752

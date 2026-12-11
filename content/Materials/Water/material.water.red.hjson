@@ -65,7 +65,7 @@
 	commodity:
 	{
 		flags: none
-		categories: beverages, food, water, luxury, consumer, manufactured, processed
+		categories: beverages, food, chemicals, refined, water, waste, luxury, consumer, manufactured, processed
 		
 		market_price: 5.500
 		market_price_per_kg_auto: 4.414125

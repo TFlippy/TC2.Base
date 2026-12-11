@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Arcanite Chunk"
 	name_short: "Arc.Chunk"
 	name_imperial: "Arkanit"
@@ -111,20 +111,29 @@
 	commodity:
 	{
 		flags: none
-		categories: metals, smirglum
+		categories: metals, raw, consumer, industrial, processed, smirglum
 		
 		market_price: 436.000
 		market_price_per_kg_auto: 12.49126
 		market_supply_initial_ratio: 0.346
 		
-		industries_produce: mining, exploration, arcane, experimental
-		industries_consume: metallurgy, arcane, high_tech, research, experimental, military
+		industries_produce: mining, arcane, exploration, experimental
+		industries_consume: high_tech, metallurgy, military, arcane, research, experimental
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: mine, borehole, labor_camp
-		buildings_consume: foundry, metalworks, essenceworks, laboratory, university
+		buildings_produce: labor_camp, mine, borehole
+		buildings_consume: foundry, laboratory, university, metalworks, essenceworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: ancient, excavated, uncharted, frontier
-		categories_consume: magitech, advanced, innovative, wealthy, powerful
+		categories_produce: frontier, excavated, ancient, uncharted
+		categories_consume: magitech, wealthy, advanced, innovative, powerful
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Info regarding relations of other materials towards this material.

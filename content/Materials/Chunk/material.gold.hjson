@@ -112,7 +112,7 @@
 	commodity:
 	{
 		flags: none
-		categories: metals
+		categories: metals, raw, jewelry, luxury, industrial, processed
 		
 		market_price: 1230.000
 		market_price_per_kg_auto: 42.64626

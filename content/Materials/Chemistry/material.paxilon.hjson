@@ -58,7 +58,7 @@
 	commodity:
 	{
 		flags: none
-		categories: drugs, finished_products, medicine
+		categories: drugs, chemicals, refined, finished_products, medicine, consumer, industrial, toys, processed
 		
 		market_price: 455.000
 		market_price_per_kg_auto: 712.0501

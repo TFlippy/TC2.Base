@@ -53,7 +53,7 @@
 	commodity:
 	{
 		flags: none
-		categories: finished_products
+		categories: refined, finished_products, paper, consumer, toys, processed
 		
 		market_price: 5.200
 		market_price_per_kg_auto: 12.17799

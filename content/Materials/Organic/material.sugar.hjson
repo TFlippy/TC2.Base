@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Sugar"
 	name_short: "Sugar"
 	name_imperial: "Cukrus"
@@ -58,13 +58,22 @@
 		market_price_per_kg_auto: 10.28571
 		market_supply_initial_ratio: 0.383
 		
-		industries_produce: food, agricultural, manufacturing
-		industries_consume: food, beverage, alcohol, hospitality, retail, pharmaceutical
+		industries_produce: agricultural, manufacturing, food
+		industries_consume: food, hospitality, retail, pharmaceutical, beverage, alcohol
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: farm, factory
-		buildings_consume: bakery, brewery, bar, hotel, market, hospital
+		buildings_produce: factory, farm
+		buildings_consume: hotel, hospital, bar, brewery, market, bakery
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: agricultural, rural, coastal, industrial
-		categories_consume: urban, residential, commercial, wealthy, developing, mercantile
+		categories_produce: industrial, agricultural, rural, coastal
+		categories_consume: commercial, residential, urban, wealthy, developing, mercantile
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

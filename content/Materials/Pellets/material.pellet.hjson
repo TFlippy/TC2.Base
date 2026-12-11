@@ -74,7 +74,7 @@
 	commodity:
 	{
 		flags: none
-		categories: components, finished_products, manufactured, smirglum
+		categories: components, finished_products, arcane, manufactured, smirglum
 		
 		market_price: 20.000
 		market_price_per_kg_auto: 11.22965

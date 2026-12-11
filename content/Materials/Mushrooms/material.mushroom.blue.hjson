@@ -51,7 +51,7 @@
 	commodity:
 	{
 		flags: none
-		categories: chemicals, natural, medicine, raw, harvested, mushrooms, plants, agricultural, luxury, consumer, industrial, commercial, toys
+		categories: chemicals, natural, medicine, raw, harvested, mushrooms, plants, agricultural, luxury, consumer, industrial, toys
 		
 		market_price: 25.400
 		market_price_per_kg_auto: 90.71429

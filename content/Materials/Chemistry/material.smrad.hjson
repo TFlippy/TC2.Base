@@ -67,7 +67,7 @@
 	commodity:
 	{
 		flags: none
-		categories: components, arcane, technology, construction_materials, consumer, industrial, commercial, toys, processed
+		categories: components, arcane, technology, construction_materials, consumer, industrial, toys, processed
 		
 		market_price: 27.700
 		market_price_per_kg_auto: 37.08166

@@ -66,7 +66,7 @@
 	commodity:
 	{
 		flags: none
-		categories: components, chemicals, refined, finished_products, arcane, construction_materials, industrial, manufactured
+		categories: components, chemicals, refined, finished_products, arcane, construction_materials, industrial, toys, manufactured
 		
 		market_price: 91.000
 		market_price_per_kg_auto: 59.36073

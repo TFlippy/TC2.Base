@@ -60,7 +60,7 @@
 	commodity:
 	{
 		flags: subsidized
-		categories: components, finished_products
+		categories: components, finished_products, arcane, construction_materials, toys
 		
 		market_price: 92.000
 		market_price_per_kg_auto: 26.90058

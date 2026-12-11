@@ -53,7 +53,7 @@
 	commodity:
 	{
 		flags: none
-		categories: natural, raw, harvested, mushrooms
+		categories: natural, raw, construction_materials, harvested, mushrooms, toys
 		
 		market_price: 0.700
 		market_price_per_kg_auto: 3.017241

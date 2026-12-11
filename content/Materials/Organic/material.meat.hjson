@@ -55,7 +55,7 @@
 	commodity:
 	{
 		flags: none
-		categories: natural, raw, harvested, animal_products, cooking, agricultural, meat, consumer, toys
+		categories: food, natural, raw, harvested, animal_products, cooking, agricultural, meat, consumer, toys
 		
 		market_price: 7.000
 		market_price_per_kg_auto: 8.423586

@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Smirgrafit Scrap (Dusty)"
 	name_short: "Sgft.Dustscrap"
 	name_imperial: "Smirgrafosmradosrot"
@@ -59,20 +59,29 @@
 	commodity:
 	{
 		flags: none
-		categories: metals, scrap, smirglum
+		categories: metals, scrap, arcane, smirglum
 		
 		market_price: 15.510
 		market_price_per_kg_auto: 8.086127
 		market_supply_initial_ratio: 0.269
 		
-		industries_produce: scrap, metallurgy, manufacturing, military, mining, arcane
-		industries_consume: metallurgy, scrap, manufacturing, military, arcane, weapons, research, engineering
+		industries_produce: mining, manufacturing, metallurgy, scrap, military, arcane
+		industries_consume: manufacturing, metallurgy, scrap, military, arcane, research, engineering, weapons
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: scrapyard, foundry, metalworks, landfill
-		buildings_consume: foundry, steel_mill, metalworks, scrapyard, arsenal, laboratory
+		buildings_produce: foundry, scrapyard, landfill, metalworks
+		buildings_consume: foundry, laboratory, arsenal, scrapyard, metalworks, steel_mill
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, warzone, ruined, abandoned
-		categories_consume: industrial, military, magitech, advanced, fortified, mechanized
+		categories_produce: industrial, abandoned, ruined, warzone
+		categories_consume: military, industrial, magitech, advanced, fortified, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Info regarding relations of other materials towards this material.

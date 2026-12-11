@@ -58,7 +58,7 @@
 	commodity:
 	{
 		flags: none
-		categories: chemicals
+		categories: chemicals, animal_products
 		
 		market_price: 27.600
 		market_price_per_kg_auto: 41.37931

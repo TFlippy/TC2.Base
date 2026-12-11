@@ -54,7 +54,7 @@
 	commodity:
 	{
 		flags: subsidized
-		categories: components, finished_products, construction_materials
+		categories: components, finished_products, construction_materials, toys
 		
 		market_price: 3.900
 		market_price_per_kg_auto: 39.000

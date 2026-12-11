@@ -54,7 +54,7 @@
 	commodity:
 	{
 		flags: none
-		categories: food, cooking
+		categories: food, refined, natural, cooking, agricultural, consumer, processed
 		
 		market_price: 2.000
 		market_price_per_kg_auto: 3.159558

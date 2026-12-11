@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Purified Water"
 	name_short: "P.Water"
 	name_imperial: "Vejvoda"
@@ -58,19 +58,28 @@
 	commodity:
 	{
 		flags: none
-		categories: beverages, food, water, cooking, consumer, processed
+		categories: beverages, food, water, cooking, consumer, toys, processed
 		
 		market_price: 2.600
 		market_price_per_kg_auto: 2.600
 		market_supply_initial_ratio: 0.566
 		
-		industries_produce: food, beverage, chemical, logistics
-		industries_consume: food, hospitality, medical, military, tourism, retail, beverage, alcohol
+		industries_produce: chemical, logistics, food, beverage
+		industries_consume: military, tourism, food, hospitality, retail, medical, beverage, alcohol
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: borehole, factory, market
-		buildings_consume: hotel, hospital, bar, barracks, brewery, bakery, apartments, market
+		buildings_produce: factory, borehole, market
+		buildings_consume: hotel, hospital, bar, apartments, barracks, brewery, market, bakery
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: modern, urban, advanced, rural, secure
-		categories_consume: residential, urban, military, commercial, wealthy, modern, regulated
+		categories_produce: urban, advanced, secure, rural, modern
+		categories_consume: military, commercial, residential, urban, wealthy, modern, regulated
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

@@ -55,7 +55,7 @@
 	commodity:
 	{
 		flags: none
-		categories: chemicals, raw, minerals, cooking, mined, agricultural, consumer, industrial, commercial, toys
+		categories: chemicals, raw, minerals, cooking, mined, agricultural, consumer, industrial, toys
 		
 		market_price: 10.700
 		market_price_per_kg_auto: 20.57692

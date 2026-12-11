@@ -52,7 +52,7 @@
 	commodity:
 	{
 		flags: none
-		categories: metals
+		categories: metals, raw
 		
 		market_price: 39.000
 		market_price_per_kg_auto: 15.600

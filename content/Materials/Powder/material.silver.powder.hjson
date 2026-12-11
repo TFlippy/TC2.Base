@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Silver Powder"
 	name_short: "Sv.Powder"
 	name_imperial: "Spejblpudr"
@@ -57,19 +57,28 @@
 	commodity:
 	{
 		flags: none
-		categories: metals, refined, luxury
+		categories: metals, components, refined, luxury
 		
 		market_price: 39.000
 		market_price_per_kg_auto: 42.63562
 		market_supply_initial_ratio: 0.403
 		
 		industries_produce: mining, metallurgy, jewelry
-		industries_consume: jewelry, financial, luxury, medical, high_tech, entertainment, telecommunications
+		industries_consume: financial, telecommunications, high_tech, entertainment, medical, luxury, jewelry
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: mine, metalworks, foundry
-		buildings_consume: bank, exchange, manufactory, laboratory, hospital, theatre
+		buildings_produce: foundry, mine, metalworks
+		buildings_consume: hospital, theatre, manufactory, laboratory, exchange, bank
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: frontier, excavated, industrial
-		categories_consume: wealthy, financial, commercial, urban, advanced
+		categories_produce: industrial, frontier, excavated
+		categories_consume: commercial, urban, financial, wealthy, advanced
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

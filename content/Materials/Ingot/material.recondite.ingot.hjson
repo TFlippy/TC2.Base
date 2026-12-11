@@ -164,7 +164,7 @@
 	commodity:
 	{
 		flags: none
-		categories: metals, components, construction_materials, smirglum
+		categories: metals, components, refined, construction_materials, processed, smirglum
 		
 		market_price: 382.100
 		market_price_per_kg_auto: 11.25608

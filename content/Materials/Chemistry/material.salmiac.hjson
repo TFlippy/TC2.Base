@@ -55,7 +55,7 @@
 	commodity:
 	{
 		flags: none
-		categories: chemicals, refined, minerals, cooking, agricultural, consumer, industrial, commercial, toys, processed
+		categories: chemicals, refined, minerals, cooking, agricultural, consumer, industrial, processed
 		
 		market_price: 19.400
 		market_price_per_kg_auto: 37.30769
