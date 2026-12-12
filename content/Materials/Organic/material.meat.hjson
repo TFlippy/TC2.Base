@@ -57,8 +57,8 @@
 		flags: none
 		categories: food, natural, raw, harvested, animal_products, cooking, agricultural, meat, consumer, toys
 		
-		market_price: 7.000
-		market_price_per_kg_auto: 8.423586
+		market_price: 3.300
+		market_price_per_kg_auto: 4.452467
 		market_supply_initial_ratio: 0.186
 		
 		industries_produce: agricultural, hunting, food
