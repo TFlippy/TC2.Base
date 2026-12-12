@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.72.1"
+	$version: "0.1.77.0"
 	name: "Alcoholic"
 	desc:
 		'''
@@ -157,11 +157,11 @@
 						{
 							type: work
 							work: fermenting
-							amount: 200.000
+							amount: 100.000
 							amount_min: 250.000
 							difficulty: 5
-							snapping: 50.000
-							falloff: 0.698
+							snapping: 25.000
+							falloff: 0.678
 							loss: 0.102
 							group: 0
 							flags: conditional

@@ -155,9 +155,9 @@ workshop:
 interactable:
 {
 	flags: none
+	window_size: [640, 584]
+	window_size_misc: [96, 0]
 	priority: 1.300
-	window_size: [624.000, 584.000]
-	window_size_misc: [96.000, 0.000]
 }
 
 fermenter:
