@@ -1,16 +1,120 @@
 ﻿{
-	$version: "0.1.63.2"
-	name: "Cmajzl Vinegar"
+	$version: "0.1.77.0"
+	name: "Fermented Cmajzl"
 	desc:
 		'''
-		TODO: Desc
+		Heap of cmajlz
 		'''
 	tips: []
 	
 	stages:
 	[
 		{
-			name: "Cultures"
+			name: "Feedstock"
+			
+			type: feedstock
+			flags: important, wip
+			tags: material, ingredient
+			// Damage type used for discarding leftover resources.
+			discard_damage_type: shovel
+			
+			ratio: 1.000
+			
+			options:
+			[
+				{
+					name: "Thick"
+					desc: " densely packed with some mushrooms and meat"
+					
+					type: undefined
+					flags: wip, incomplete
+					
+					prefix: "Thick "
+					
+					requirements:
+					[
+						{
+							type: resource
+							material: cmajzl
+							amount: 3.000
+							snapping: 1.000
+							falloff: 0.905
+							loss: 0.988
+							group: 0
+							flags: argument, primary, prerequisite
+						}
+						{
+							type: resource
+							material: mushroom
+							amount: 16.000
+							snapping: 10.000
+							falloff: 0.958
+							loss: 0.988
+							group: 0
+							flags: filler, prerequisite
+						}
+						{
+							type: resource
+							material: meat
+							amount: 4.000
+							snapping: 2.000
+							falloff: 0.948
+							loss: 0.992
+							group: 0
+							flags: prerequisite
+						}
+						{
+							type: resource
+							material: water
+							amount: 2.000
+							snapping: 1.000
+							falloff: 0.868
+							loss: 0.702
+							group: 0
+							flags: prerequisite
+						}
+						{
+							type: work
+							work: mashing
+							amount: 30.000
+							amount_min: 60.000
+							difficulty: 4
+							snapping: 15.000
+							falloff: 0.819
+							loss: 0.035
+							group: 0
+							flags: conditional
+						}
+					]
+					
+					products:
+					[
+						{
+							type: resource
+							material: alcohol
+							amount: 0.118
+							amount_extra: 0.024
+							snapping: 0.100
+							group: 0
+							ratio: 0.247
+							flags: primary, compact, scale_to_mass
+						}
+						{
+							type: resource
+							material: mush
+							amount: 0.481913
+							amount_extra: 0.1054
+							snapping: 0.100
+							group: 0
+							ratio: 0.176
+							flags: waste, residue, scale_to_mass
+						}
+					]
+				}
+			]
+		}
+		{
+			name: "Culture"
 			
 			type: ingredients
 			flags: wip
@@ -19,46 +123,117 @@
 			discard_damage_type: shovel
 			
 			ratio: 1.000
-			mass_base: 0.000
 			
 			options:
 			[
 				{
-					name: "<TODO>"
+					name: "Sweetrot"
+					desc: ", which is then let to ferment with extra added sugar and rot."
 					
 					type: undefined
-					flags: wip, incomplete
+					flags: wip
+					
+					suffix: "sauce"
 					
 					requirements:
 					[
 						{
 							type: resource
-							material: mushroom.red
-							amount: 1.140
-							snapping: 0.100
-							falloff: 0.691
-							loss: 0.063
+							material: sugar
+							amount: 2.000
+							snapping: 1.000
+							falloff: 0.867
+							loss: 0.980
 							group: 0
+							flags: prerequisite
 						}
 						{
 							type: resource
 							material: rot
-							amount: 0.576132
+							amount: 0.35391
 							snapping: 0.100
-							falloff: 0.881
-							loss: 0.075
+							falloff: 0.757
+							loss: 0.965
 							group: 0
+							flags: prerequisite
+						}
+						{
+							type: work
+							work: blending
+							amount: 30.000
+							amount_min: 20.000
+							difficulty: 5
+							snapping: 15.000
+							falloff: 0.730
+							loss: 0.047
+							group: 0
+							flags: conditional
 						}
 						{
 							type: work
 							work: fermenting
-							amount: 120.000
-							amount_min: 100.000
-							difficulty: 4
-							snapping: 15.000
-							falloff: 0.845
+							amount: 40.000
+							amount_min: 150.000
+							difficulty: 5
+							snapping: 20.000
+							falloff: 0.794
+							loss: 0.110
 							group: 1
 							flags: conditional
+						}
+					]
+					
+					products:
+					[
+						{
+							type: resource
+							material: alcohol
+							amount: 0.146
+							amount_extra: 0.002
+							snapping: 0.100
+							group: 0
+							ratio: 0.408
+							flags: primary, compact, scale_to_mass
+						}
+						{
+							type: resource
+							material: sauce
+							amount: 0.213928
+							amount_extra: 0.066288
+							snapping: 0.100
+							group: 0
+							ratio: 0.776
+							flags: byproduct, compact, scale_to_mass
+						}
+						{
+							type: resource
+							material: mush
+							amount: 0.122
+							amount_extra: 0.025
+							snapping: 0.100
+							group: 0
+							ratio: 0.286
+							flags: waste, residue, scale_to_mass
+						}
+						{
+							type: resource
+							material: methane
+							amount: 50.000
+							amount_extra: 20.000
+							snapping: 1.000
+							group: 0
+							ratio: 0.647
+							flags: pollutant, residue, spawn, hidden, scale_to_mass
+						}
+						{
+							type: resource
+							material: carbon_dioxide
+							amount: 60.86363
+							amount_extra: 10.000
+							snapping: 1.000
+							group: 0
+							ratio: 1.000
+							flags: pollutant, waste, spawn, hidden, scale_to_mass
 						}
 					]
 					
@@ -74,85 +249,14 @@
 					}
 				}
 			]
-			
-			products:
-			[
-				{
-					type: resource
-					material: vinegar
-					amount: 8.300
-					amount_extra: 3.900
-					group: 0
-					flags: primary
-				}
-			]
-		}
-		{
-			name: "Additives"
-			
-			type: additives
-			flags: wip
-			tags: none
-			// Damage type used for discarding leftover resources.
-			discard_damage_type: shovel
-			
-			ratio: 1.000
-			mass_base: 0.000
-			
-			options:
-			[
-				{
-					name: "<TODO>"
-					
-					type: undefined
-					flags: wip, incomplete
-					
-					requirements:
-					[
-						{
-							type: resource
-							material: sugar
-							amount: 0.400
-							snapping: 0.100
-							falloff: 0.881
-							loss: 0.075
-							group: 0
-						}
-					]
-				}
-			]
-			
-			requirements:
-			[
-				{
-					type: work
-					work: mashing
-					amount: 75.000
-					amount_min: 50.000
-					difficulty: 8
-					snapping: 15.000
-					falloff: 0.842
-					group: 0
-					flags: conditional
-				}
-			]
-		}
-	]
-	
-	requirements:
-	[
-		{
-			type: resource
-			material: cmajzl
-			amount: 10.000
-			group: 0
-			flags: primary, prerequisite
 		}
 	]
 	
 	type: workshop
-	flags: disabled, production, ignore_tools, wip, no_cancel, converted
+	flags: production, ignore_tools, wip, no_cancel
 	tags: simple, organic, agriculture, fermenting, processing
+	hints: none
+	connotations: none
 	infrastructure: liquid_container, fermenter
 	infrastructure_exclude: none
 	
@@ -164,7 +268,7 @@
 		size: [16, 16]
 		frame: [3, 0]
 	}
-	icon_offset: [4.000, 2.000]
+	icon_offset: [8.000, 0.000]
 	
 	icon_extra:
 	{
@@ -175,10 +279,11 @@
 	
 	icon_c:
 	{
+		texture: resource.alcohol
 		size: [16, 16]
-		frame: [1, 0]
+		frame: [2, 0]
 	}
-	icon_c_offset: [6.000, -4.000]
+	icon_c_offset: [-14.000, -8.000]
 	
 	color_frame: "0xff9b8d19"
 	color_button: "0xff9dd80f"
