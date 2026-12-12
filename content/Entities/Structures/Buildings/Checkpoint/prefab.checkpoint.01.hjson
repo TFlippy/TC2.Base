@@ -129,7 +129,7 @@ spawn:
 dormitory:
 {
 	species: human
-	flags: no_kit_selection, no_kit_requirements, region_only, no_gui
+	flags: no_kit_selection, no_kit_requirements, nerf_money, region_only, no_gui
 	characters_capacity: 6
 	characters_initial_count: 1
 	repopulate_interval: 60.000

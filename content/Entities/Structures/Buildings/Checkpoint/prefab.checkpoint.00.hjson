@@ -156,7 +156,7 @@ entrance.linkable:
 
 dormitory:
 {
-	flags: no_kit_selection, no_kit_requirements, region_only, no_gui
+	flags: no_kit_selection, no_kit_requirements, nerf_money, region_only, no_gui
 	species: human
 	
 	characters_capacity: 4
