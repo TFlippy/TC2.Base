@@ -281,7 +281,7 @@ lootable:
 		{
 			material: "red_sugar"
 			min: 0.000
-			max: 3.500
+			max: 3.100
 		}
 	]
 }

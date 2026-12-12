@@ -125,7 +125,7 @@ control:
 
 aimable:
 {
-	min: -0.750
+	min: -1.100
 	max: 0.600
 }
 

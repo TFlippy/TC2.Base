@@ -180,7 +180,6 @@ dormitory:
 	asset_flags: recycle
 	character_flags_filter:
 	{
-		require: sedentary
 		include: bureaucrat, construction, educated, military, nobility, professional, civillian, law, social, commerce, engineer, soldier, artist, sedentary, politician, middle_class, upper_middle_class, upper_class
 		exclude: slave, unskilled, lowlife, illiterate, lower_class, elite_class
 	}

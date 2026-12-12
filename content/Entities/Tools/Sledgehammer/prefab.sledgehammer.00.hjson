@@ -22,8 +22,8 @@ body:
 		
 		mass: 10.500
 		radius: 0.150
-		friction: 0.450
-		elasticity: 0.650
+		friction: 0.550
+		elasticity: 0.150
 		
 		cog_offset: [0.000, -0.500]
 		

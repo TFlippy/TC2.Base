@@ -56,13 +56,13 @@
 	commodity:
 	{
 		flags: none
-		categories: food, finished_products, cooking, consumer, manufactured, processed
+		categories: food, natural, finished_products, intermediate, cooking, agricultural, consumer, retail, processed
 		
 		market_price: 6.500
 		market_price_per_kg_auto: 7.629108
 		market_supply_initial_ratio: 0.655
 		
-		industries_produce: agricultural, manufacturing, food
+		industries_produce: agricultural, low_tech, hunting, food, fishing, beverage
 		industries_consume: military, food, hospitality, labor, retail, security
 		industries_buy: none
 		industries_sell: none

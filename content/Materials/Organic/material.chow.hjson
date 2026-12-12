@@ -55,25 +55,25 @@
 	
 	commodity:
 	{
-		flags: none
-		categories: food, finished_products, cooking, consumer, manufactured, processed
+		flags: subsidized
+		categories: food, finished_products, cooking, agricultural, consumer, retail, manufactured, processed
 		
-		market_price: 4.000
-		market_price_per_kg_auto: 8.000
+		market_price: 8.000
+		market_price_per_kg_auto: 16.000
 		market_supply_initial_ratio: 0.482
 		
-		industries_produce: agricultural, manufacturing, food
-		industries_consume: military, hospitality, slaves, labor, retail, security, penal
+		industries_produce: agricultural, manufacturing, hunting, food, fishing
+		industries_consume: military, entertainment, tourism, food, hospitality, slaves, labor, kobolds, retail, colonization, security, penal
 		industries_buy: none
 		industries_sell: none
 		
-		buildings_produce: factory, farm, bakery
-		buildings_consume: hotel, hospital, prison, labor_camp, slum, bar, barracks, market
+		buildings_produce: factory, docks, labor_camp, manufactory, farm, zoo, bakery
+		buildings_consume: office, hotel, hospital, airport, trainyard, docks, prison, labor_camp, theatre, constabulary, mine, checkpoint, slum, university, school, bar, apartments, barracks, train_station, market
 		buildings_buy: none
 		buildings_sell: none
 		
 		categories_produce: industrial, urban, agricultural, rural
-		categories_consume: military, residential, penal, urban, frontier, developing
+		categories_consume: military, commercial, residential, penal, urban, frontier, developing, overpopulated
 		categories_buy: none
 		categories_sell: none
 		
