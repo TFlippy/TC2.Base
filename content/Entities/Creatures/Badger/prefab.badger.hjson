@@ -231,6 +231,7 @@ climber:
 	climb_speed: 16.000
 	climb_force: 3200.000
 	cling_force: 2000.000
+	flags: align_direction
 
 	@shape.circle:
 	{
@@ -362,21 +363,31 @@ faction:
 		{
 			@shape.circle:
 			{
+				material: flesh
+				miss_chance: 0.000
+				flags: none
+				tags: none
+				
+				layer: entity, solid, creature, organic, flammable
+				mask: world, vehicle
+				exclude: barbed, dead
+				
 				mass: 25.000
 				radius: 0.500
 				friction: 0.400
 				elasticity: 0.150
-				material: flesh
-				layer: entity, solid, creature, flammable
-				mask: world, vehicle
-				exclude: barbed, dead
+				
+				rigidity_static: 0.700
+				cog_offset: [0.000, 0.000]
+				
+				offset: [0.000, 0.000]
 			}
 		}
 			
 		organic:
 		{
 			h_species: badger
-			tags: waist, legs
+			tags: waist, legs, butt
 			flags: none
 			pain_base: 1500.000
 			pain_modifier: 1.000
@@ -465,7 +476,7 @@ faction:
 
 		norotate:
 		{
-			flags: no_share
+			// flags: no_share
 			speed: 5.000
 			
 			multiplier: 7.000
