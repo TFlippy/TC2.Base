@@ -53,8 +53,8 @@
 		flags: none
 		categories: food, natural, raw, harvested, mushrooms, cooking
 		
-		market_price: 1.100
-		market_price_per_kg_auto: 4.661017
+		market_price: 2.100
+		market_price_per_kg_auto: 8.898305
 		market_supply_initial_ratio: 0.403
 		
 		industries_produce: agricultural, biology, food, kobolds

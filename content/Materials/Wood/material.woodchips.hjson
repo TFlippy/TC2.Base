@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Woodchips"
 	name_short: "Wood Ch."
 	name_imperial: "Drevosterk"
@@ -63,13 +63,22 @@
 		market_price_per_kg_auto: 1.172414
 		market_supply_initial_ratio: 0.116
 		
-		industries_produce: logging, furniture, low_tech, colonization
-		industries_consume: power, agricultural, low_tech, labor, manufacturing, construction, chemical
+		industries_produce: low_tech, logging, colonization, furniture
+		industries_consume: agricultural, manufacturing, low_tech, chemical, power, construction, labor
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: lumber_mill, labor_camp, manufactory
-		buildings_consume: power_plant, paper_mill, farm, zoo, factory, slum
+		buildings_produce: labor_camp, manufactory, lumber_mill
+		buildings_consume: factory, power_plant, slum, farm, zoo, paper_mill
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: forested, frontier, rural, industrial
-		categories_consume: industrial, residential, developing, rural, agricultural, frontier
+		categories_produce: industrial, frontier, rural, forested
+		categories_consume: industrial, residential, frontier, agricultural, developing, rural
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

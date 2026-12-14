@@ -103,18 +103,27 @@
 		flags: none
 		categories: natural, raw, wood, harvested
 		
-		market_price: 28.000
-		market_price_per_kg_auto: 4.024724
+		market_price: 27.240
+		market_price_per_kg_auto: 3.915481
 		market_supply_initial_ratio: 0.200
 		
-		industries_produce: logging, agricultural, colonization
+		industries_produce: agricultural, logging, colonization
 		industries_consume: low_tech, construction, food, labor, colonization, furniture
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: lumber_mill, labor_camp
+		buildings_produce: labor_camp, lumber_mill
 		buildings_consume: factory, lumber_mill
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: forested, frontier, wilderness, rural
+		categories_produce: wilderness, frontier, rural, forested
 		categories_consume: industrial, residential, urban, frontier, agricultural, developing, secure, fortified, rural, expansive, forested, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Damage-based conversions.
