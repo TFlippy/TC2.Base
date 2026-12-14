@@ -121,7 +121,7 @@ namespace TC2.Base.Components
 				if (substance_data.melting_point != 0.00f) heat.temperature_melt = substance_data.melting_point;
 				if (substance_data.autoignition_temperature != 0.00f) heat.temperature_ignite = substance_data.autoignition_temperature;
 				heat.temperature_breakdown = substance_data.boiling_point;
-				if (substance_data.color_flame != default) heat.flame_tint = substance_data.color_flame;
+				if (substance_data.color_flame) heat.flame_tint = substance_data.color_flame;
 
 				if (heat.flags.HasAny(Data.Flags.Meltable))
 				{

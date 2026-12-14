@@ -165,33 +165,4 @@
 		kobold: 15000
 		giant: 900
 	}
-	
-	// Urban development, population density.
-	urbanization: 0.920
-	// Availability and utilization of advanced technology.
-	technology: 0.910
-	// Industrial production, mechanization, engineering.
-	industrialization: 0.780
-	// Literacy, availability of education, skilled workers.
-	education: 0.850
-	// Standard of living, overall wealth of population and government.
-	wealth: 1.141
-	// Nature, wildlife, overgrowth, untamed nature.
-	wilderness: 0.040
-	// Environmental damage, pollution, wastelandness.
-	devastation: 0.397
-	// Brutality of nature and population.
-	savagery: 0.050
-	// Lawlessness, lack of organization.
-	anarchy: 0.040
-	// Economic strength, employment rate, flow of goods.
-	economy: 0.860
-	// Variance of population's social classes.
-	inequality: 0.437
-	// Crime rate, personal safety.
-	safety: 0.823
-	// Rate of expansion, economic and population growth.
-	growth: 0.038
-	// Military strength, security, access to weapons.
-	military: 1.649
 }
