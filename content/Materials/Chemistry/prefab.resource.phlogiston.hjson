@@ -89,7 +89,7 @@ health:
 
 explosive:
 {
-	radius: 10.000
+	radius: 4.000
 	power: 4.100
 	damage_entity: 6000.000
 	damage_terrain: 8000.000
@@ -111,7 +111,7 @@ explosive:
 	smoke_velocity_multiplier: 0.400
 	smoke_color: "0xffd8d8d8"
 	
-	flash_duration_multiplier: 1.450
+	flash_duration_multiplier: 1.150
 	flash_intensity_multiplier: 0.100
 	
 	fire_amount: 1.750
@@ -129,14 +129,14 @@ cluster:
 	velocity: [0.000, -20.000]
 	radius: 0.480
 	prefab: projectile.phlogiston
-	spread: 2.000
+	spread: 1.000
 	speed: 4.000
-	speed_modifier_min: 0.000
-	speed_modifier_max: 0.800
-	lifetime_modifier_min: 0.000
+	speed_modifier_min: 0.100
+	speed_modifier_max: 1.400
+	lifetime_modifier_min: 0.050
 	lifetime_modifier_max: 0.400
-	min_explode_lifetime: 0.020
-	count: 8
+	min_explode_lifetime: 0.070
+	count: 5
 	flags: align_normal
 }
 
