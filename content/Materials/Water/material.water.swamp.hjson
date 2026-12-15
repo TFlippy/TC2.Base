@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Blackwater"
 	name_short: "B.Water"
 	name_imperial: "Srajvoda"
@@ -52,6 +52,7 @@
 	color_item: "0xffffffff"
 	color_dust: "0xffffffff"
 	color_gib: "0xffffffff"
+	color_liquid: [0.078, 0.133, 0.047, 0.978]
 	
 	colliders: []
 	
@@ -63,12 +64,22 @@
 		market_price: 0.300
 		market_price_per_kg_auto: 0.23753
 		
-		industries_produce: hunting, labor, low_tech, biology
-		industries_consume: chemical, biology, research, kobolds, pharmaceutical
+		industries_produce: low_tech, hunting, biology, labor
+		industries_consume: chemical, biology, kobolds, research, pharmaceutical
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_consume: laboratory, refinery, landfill, zoo, slum
+		buildings_produce: none
+		buildings_consume: refinery, slum, laboratory, landfill, zoo
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: overgrown, wilderness, infested, uncharted, dangerous
-		categories_consume: infested, wasteland, lawless, polluted, frontier
+		categories_produce: wilderness, overgrown, infested, uncharted, dangerous
+		categories_consume: wasteland, lawless, frontier, infested, polluted
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

@@ -39,7 +39,7 @@
 
 			if (any)
 			{
-				any &= inventory.resource == extinguisher.h_material_fuel;
+				any &= inventory.resource; // == extinguisher.h_material_fuel;
 			}
 
 			if (any)
@@ -58,8 +58,13 @@
 				{
 					extinguisher.t_next_use = time + random.NextFloatExtra(0.14f, 0.07f);
 
+					// TODO: make the sprayed liquid actually affected by the material properties
+					ref var material_data = ref inventory.resource.GetMaterial();
+
+					//ref var substance_data = ref 
+
 #if SERVER
-					inventory.Remove(extinguisher.h_material_fuel, extinguisher.fuel_usage);
+					inventory.Remove(inventory.resource.material, extinguisher.fuel_usage);
 #endif
 
 					Span<LinecastResult> results = FixedArray.CreateSpan16NoInit<LinecastResult>(out var results_buffer);
@@ -211,7 +216,7 @@
 			if (lmb)
 			{
 				//is_active = inventory.resource == extinguisher.h_material_fuel;
-				is_active = inventory.resource == extinguisher.h_material_fuel;
+				is_active = inventory.resource; // == extinguisher.h_material_fuel;
 			}
 
 			sound_mix.modifier = is_active ? 1.00f : 0.00f;
@@ -237,91 +242,105 @@
 			{
 				extinguisher.t_last_sound = info.WorldTime;
 
-				var aim_dir = transform.GetDirection();
-
-				var pos_a = transform.LocalToWorld(extinguisher.offset) + (aim_dir * 0.50f);
-				//var pos_b = pos_a + (aim_dir * extinguisher.max_length * 0.1250f);
-
-				for (var i = 0; i < 2; i++)
+				ref var material_data = ref inventory.resource.GetMaterial();
+				if (material_data.IsNotNull())
 				{
+					var aim_dir = transform.GetDirection();
+					var color_liquid = material_data.color_liquid;
+					if (!color_liquid) color_liquid = ColorBGRA.RGBA(0.169f, 0.204f, 0.192f, 0.886f);
+
+					color_liquid = color_liquid.WithColorMult(1.20f);
+					var color_liquid_b = ColorBGRA.White.Lerp(color_liquid, color_liquid.a.Pow2());
+					color_liquid.a = 0.990f;
+					//var color_liquid_b = color_liquid.Lerp(ColorBGRA.White, 0.70f);
+					//color_liquid_b.m_value *= 2.50f;
+
+					var pos_a = transform.LocalToWorld(extinguisher.offset) + (aim_dir * 0.50f);
+					//var pos_b = pos_a + (aim_dir * extinguisher.max_length * 0.1250f);
+
+					for (var i = 0; i < 2; i++)
+					{
+						Particle.Spawn(ref region, new Particle.Data()
+						{
+							texture = Blob.tex_splash_00_smooth,
+							lifetime = random.NextFloatRange(0.30f, 0.50f),
+							pos = pos_a,
+							vel = body.GetVelocity() + (aim_dir * random.NextFloatRange(5.00f, 40.00f)) + random.NextUnitVector2Range(0.10f, 2.50f),
+							fps = random.NextByteRange(12, 16),
+							frame_count = 16,
+							frame_count_total = 16,
+							frame_offset = random.NextByteRange(0, 8),
+							scale = random.NextFloatRange(1.50f, 1.30f),
+							//rotation = random.NextFloat(MathF.PI),
+							//angular_velocity = random.NextFloat(MathF.PI * 10.00f),
+							growth = random.NextFloatRange(0.30f, 5.00f),
+							stretch = new Vector2(random.NextFloatRange(1.20f, 2.00f), random.NextFloatRange(0.10f, 0.30f)),
+							force = random.NextUnitVector2Range(2, 8) + new Vector2(0.00f, random.NextFloatRange(10, 40)),
+							//color_a = random.NextColorRange(0xffffffff, ColorBGRA.RGBA(0.269f, 0.304f, 0.292f, 0.886f)),
+							color_a = random.NextColorRange(color_liquid_b, color_liquid),
+							color_b = color_liquid_b.WithAlpha(0.90f), // new Color32BGRA(150, 255, 255, 255),
+							drag = random.NextFloatRange(0.04f, 0.11f),
+							angular_velocity = random.NextFloatRange(-0.20f, 0.40f),
+							face_dir_ratio = 1.00f,
+						});
+					}
+
 					Particle.Spawn(ref region, new Particle.Data()
 					{
 						texture = Blob.tex_splash_00_smooth,
-						lifetime = random.NextFloatRange(0.30f, 0.50f),
+						lifetime = random.NextFloatRange(0.30f, 0.40f),
 						pos = pos_a,
-						vel = body.GetVelocity() + (aim_dir * random.NextFloatRange(5.00f, 40.00f)) + random.NextUnitVector2Range(0.10f, 2.50f),
-						fps = random.NextByteRange(12, 16),
+						vel = body.GetVelocity() + (aim_dir * random.NextFloatRange(15.00f, 35.00f)) + random.NextUnitVector2Range(0.10f, 1.50f),
+						//fps = random.NextByteRange(4, 12),
+						//frame_count = 16,
+						//frame_count_total = 16,
+						//frame_offset = random.NextByteRange(2, 6),
+						scale = random.NextFloatRange(1.10f, 1.70f),
+						// rotation = dir.GetAngleRadiansFast() + MathF.PI * 0.50f,
+						angular_velocity = random.NextFloat(4.00f),
+						face_dir_ratio = 1.00f,
+						growth = random.NextFloatRange(3.50f, 6.80f),
+						//pos = pos_prev + random.NextVector2(1.20f),
+						//vel = (dir * dist * 8) + random.NextVector2(2.80f),
+						fps = random.NextByteRange(4, 12),
 						frame_count = 16,
 						frame_count_total = 16,
-						frame_offset = random.NextByteRange(0, 8),
-						scale = random.NextFloatRange(1.50f, 1.30f),
-						//rotation = random.NextFloat(MathF.PI),
-						//angular_velocity = random.NextFloat(MathF.PI * 10.00f),
-						growth = random.NextFloatRange(0.30f, 5.00f),
-						stretch = new Vector2(random.NextFloatRange(1.20f, 2.00f), random.NextFloatRange(0.10f, 0.30f)),
-						force = random.NextUnitVector2Range(2, 8) + new Vector2(0.00f, random.NextFloatRange(10, 40)),
-						color_a = random.NextColorRange(0xffffffff, ColorBGRA.RGBA(0.269f, 0.304f, 0.292f, 0.886f)),
-						color_b = new Color32BGRA(150, 255, 255, 255),
-						drag = random.NextFloatRange(0.04f, 0.11f),
-						angular_velocity = random.NextFloatRange(-0.20f, 0.40f),
-						face_dir_ratio = 1.00f,
+						frame_offset = random.NextByteRange(2, 6),
+						//scale = random.NextFloatRange(0.80f, 1.00f),
+						//rotation = random.NextFloat(8.00f),
+						//angular_velocity = random.NextFloat(0.50f),
+						//face_dir_ratio = 1.00f,
+						//growth = random.NextFloatRange(0.50f, 1.80f),
+						drag = random.NextFloatRange(0.05f, 0.09f),
+						stretch = new Vector2(1.00f, 0.50f),
+						//color_a = random.NextColor32Range(0xffffffff, 0xff5e9ac3),
+						//color_a = random.NextColorRange(0xffffffff, ColorBGRA.RGBA(0.169f, 0.204f, 0.192f, 0.886f)),
+						color_a = random.NextColorRange(color_liquid_b, color_liquid),
+						color_b = color_liquid_b.WithAlpha(0.20f), // new Color32BGRA(0x00ffffff),
+						force = new Vector2(0.00f, random.NextFloatExtra(25.00f, 30.00f))
 					});
+
+					//Particle.Spawn(ref region, new Particle.Data()
+					//{
+					//	texture = Light.tex_light_fire_00,
+					//	lifetime = random.NextFloatRange(0.12f, 0.20f),
+					//	pos = pos_a,
+					//	//vel = new Vector2(0.70f, -1.10f) * (1.00f + (modifier2 * 0.10f)),
+					//	vel = body.GetVelocity() + (aim_dir * random.NextFloatRange(15.00f, 35.00f)) + random.NextUnitVector2Range(0.10f, 1.50f),
+					//	//force = new Vector2(0, 2.50f) * random.NextFloatRange(0.90f, 1.10f),
+					//	scale = random.NextFloatRange(1.10f, 1.30f),
+					//	//rotation = random.NextFloatRange(-10.00f, 10.00f),
+					//	//angular_velocity = random.NextFloat(1.00f),
+					//	growth = random.NextFloatRange(15.00f, 35.00f),
+					//	drag = random.NextFloatRange(0.07f, 0.10f),
+					//	stretch = new Vector2(random.NextFloatRange(1.55f, 1.74f), random.NextFloatRange(0.30f, 0.40f)),
+					//	color_a = ColorBGRA.RGBA(1.00f, 0.70f, 0.30f, random.NextFloatExtra(5.00f, 10.00f)),
+					//	color_b = ColorBGRA.RGBA(0.50f, 0.10f, 0.00f, 0.00f),
+					//	glow = random.NextFloatRange(8.00f, 20.00f),
+					//	force = random.NextUnitVector2Range(1, 2) + new Vector2(0.00f, random.NextFloatRange(-15, 15)) + (aim_dir * 3.00f),
+					//	face_dir_ratio = 1.00f
+					//});
 				}
-
-				Particle.Spawn(ref region, new Particle.Data()
-				{
-					texture = Blob.tex_splash_00_smooth,
-					lifetime = random.NextFloatRange(0.30f, 0.40f),
-					pos = pos_a,
-					vel = body.GetVelocity() + (aim_dir * random.NextFloatRange(15.00f, 35.00f)) + random.NextUnitVector2Range(0.10f, 1.50f),
-					//fps = random.NextByteRange(4, 12),
-					//frame_count = 16,
-					//frame_count_total = 16,
-					//frame_offset = random.NextByteRange(2, 6),
-					scale = random.NextFloatRange(1.10f, 1.70f),
-					// rotation = dir.GetAngleRadiansFast() + MathF.PI * 0.50f,
-					angular_velocity = random.NextFloat(4.00f),
-					face_dir_ratio = 1.00f,
-					growth = random.NextFloatRange(3.50f, 6.80f),
-					//pos = pos_prev + random.NextVector2(1.20f),
-					//vel = (dir * dist * 8) + random.NextVector2(2.80f),
-					fps = random.NextByteRange(4, 12),
-					frame_count = 16,
-					frame_count_total = 16,
-					frame_offset = random.NextByteRange(2, 6),
-					//scale = random.NextFloatRange(0.80f, 1.00f),
-					//rotation = random.NextFloat(8.00f),
-					//angular_velocity = random.NextFloat(0.50f),
-					//face_dir_ratio = 1.00f,
-					//growth = random.NextFloatRange(0.50f, 1.80f),
-					drag = random.NextFloatRange(0.05f, 0.09f),
-					stretch = new Vector2(1.00f, 0.50f),
-					//color_a = random.NextColor32Range(0xffffffff, 0xff5e9ac3),
-					color_a = random.NextColorRange(0xffffffff, ColorBGRA.RGBA(0.169f, 0.204f, 0.192f, 0.886f)),
-					color_b = new Color32BGRA(0x00ffffff),
-					force = new Vector2(0.00f, random.NextFloatExtra(25.00f, 30.00f))
-				});
-
-				//Particle.Spawn(ref region, new Particle.Data()
-				//{
-				//	texture = Light.tex_light_fire_00,
-				//	lifetime = random.NextFloatRange(0.12f, 0.20f),
-				//	pos = pos_a,
-				//	//vel = new Vector2(0.70f, -1.10f) * (1.00f + (modifier2 * 0.10f)),
-				//	vel = body.GetVelocity() + (aim_dir * random.NextFloatRange(15.00f, 35.00f)) + random.NextUnitVector2Range(0.10f, 1.50f),
-				//	//force = new Vector2(0, 2.50f) * random.NextFloatRange(0.90f, 1.10f),
-				//	scale = random.NextFloatRange(1.10f, 1.30f),
-				//	//rotation = random.NextFloatRange(-10.00f, 10.00f),
-				//	//angular_velocity = random.NextFloat(1.00f),
-				//	growth = random.NextFloatRange(15.00f, 35.00f),
-				//	drag = random.NextFloatRange(0.07f, 0.10f),
-				//	stretch = new Vector2(random.NextFloatRange(1.55f, 1.74f), random.NextFloatRange(0.30f, 0.40f)),
-				//	color_a = ColorBGRA.RGBA(1.00f, 0.70f, 0.30f, random.NextFloatExtra(5.00f, 10.00f)),
-				//	color_b = ColorBGRA.RGBA(0.50f, 0.10f, 0.00f, 0.00f),
-				//	glow = random.NextFloatRange(8.00f, 20.00f),
-				//	force = random.NextUnitVector2Range(1, 2) + new Vector2(0.00f, random.NextFloatRange(-15, 15)) + (aim_dir * 3.00f),
-				//	face_dir_ratio = 1.00f
-				//});
 			}
 #endif
 		}

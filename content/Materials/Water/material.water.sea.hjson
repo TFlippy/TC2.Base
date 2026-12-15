@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Seawater"
 	name_short: "S.Water"
 	name_imperial: "Salcvoda"
@@ -52,6 +52,7 @@
 	color_item: "0xffffffff"
 	color_dust: "0xffffffff"
 	color_gib: "0xffffffff"
+	color_liquid: [0.169, 0.204, 0.192, 0.491]
 	
 	colliders: []
 	
@@ -63,13 +64,22 @@
 		market_price: 0.300
 		market_price_per_kg_auto: 0.279851
 		
-		industries_produce: fishing, naval, low_tech, logistics
-		industries_consume: chemical, naval, power, fishing, food, manufacturing
+		industries_produce: low_tech, logistics, fishing, naval
+		industries_consume: manufacturing, chemical, power, food, fishing, naval
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: docks
-		buildings_consume: refinery, power_plant, docks, factory
+		buildings_consume: factory, power_plant, docks, refinery
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: coastal, wilderness, frontier
-		categories_consume: coastal, industrial, mechanized, urban, developing
+		categories_produce: wilderness, frontier, coastal
+		categories_consume: industrial, urban, developing, coastal, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

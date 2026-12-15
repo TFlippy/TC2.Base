@@ -269,6 +269,25 @@
 			]
 		}
 		{
+			rarity: 3.850
+			weight: 6.000
+			
+			flags: has_prefabs
+			chance: 1.000
+			
+			products:
+			[
+				{
+					type: prefab
+					prefab: extinguisher.00
+					amount: 1.000
+					amount_extra: 1.000
+					snapping: 1.000
+					group: 0
+				}
+			]
+		}
+		{
 			rarity: 3.170
 			weight: 7.700
 			

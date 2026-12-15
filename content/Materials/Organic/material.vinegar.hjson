@@ -49,7 +49,7 @@
 	color_item: "0xd2ee9e10"
 	color_dust: "0xd2ee9e10"
 	color_gib: "0xd2ee9e10"
-	color_liquid: [0.936, 0.623, 0.065, 0.824]
+	color_liquid: [0.901, 0.579, 0.035, 0.767]
 	
 	centroid_default: [0.000, 0.225]
 	colliders: []

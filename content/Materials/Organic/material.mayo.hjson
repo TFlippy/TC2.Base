@@ -20,7 +20,7 @@
 	
 	// Inventory material type.
 	type: slime
-	flags: malleable, sticky, food, organic, viscous, bottled, manufactured, processed
+	flags: malleable, sticky, food, liquid, organic, viscous, bottled, manufactured, processed
 	display_flags: none
 	spawn_flags:
 	{
@@ -49,6 +49,7 @@
 	color_item: "0xffffffff"
 	color_dust: "0xffffffff"
 	color_gib: "0xffffffff"
+	color_liquid: [1.000, 0.930, 0.726, 1.504]
 	
 	centroid_default: [0.000, 0.250]
 	colliders: []

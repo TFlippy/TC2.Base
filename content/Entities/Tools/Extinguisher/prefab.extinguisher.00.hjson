@@ -1,7 +1,7 @@
 $name: "Fire Extinguisher"
 $desc: 
 	'''
-	TODO: Desc
+	Liquid-spraying device used for extinguishing accidents during metalworking, construction and cooking.
 	'''
 $tags: []
 
@@ -17,7 +17,7 @@ body:
 		tags: none
 		
 		layer: entity, solid, item
-		mask: world
+		mask: world, essence
 		exclude: none
 		
 		mass: 10.000
@@ -35,7 +35,7 @@ body:
 
 extinguisher:
 {
-	offset: [1.000, 0.500]
+	offset: [1.250, 0.500]
 	thickness: 2.000
 	damage: 250.000
 	damage_extra: 100.000

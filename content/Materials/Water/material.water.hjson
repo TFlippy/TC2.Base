@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Raw Water"
 	name_short: "Water"
 	name_imperial: "Pravoda"
@@ -61,6 +61,7 @@
 	color_item: "0xffffffff"
 	color_dust: "0xffffffff"
 	color_gib: "0xffffffff"
+	color_liquid: [0.169, 0.204, 0.192, 0.537]
 	
 	colliders: []
 	
@@ -73,13 +74,22 @@
 		market_price_per_kg_auto: 0.400
 		market_supply_initial_ratio: 0.469
 		
-		industries_produce: agricultural, low_tech, labor, food, mining
-		industries_consume: agricultural, food, chemical, power, metallurgy, textile, beverage, military, manufacturing
+		industries_produce: agricultural, mining, low_tech, food, labor
+		industries_consume: agricultural, manufacturing, metallurgy, chemical, power, military, food, textile, beverage
+		industries_buy: none
+		industries_sell: none
 		
 		buildings_produce: borehole, farm
-		buildings_consume: farm, power_plant, brewery, bakery, refinery, steel_mill, factory, foundry, barracks
+		buildings_consume: factory, power_plant, foundry, refinery, barracks, farm, brewery, steel_mill, bakery
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: wilderness, rural, agricultural, overgrown, frontier, forested
-		categories_consume: industrial, agricultural, urban, residential, rural, mechanized, military
+		categories_produce: wilderness, overgrown, frontier, agricultural, rural, forested
+		categories_consume: military, industrial, residential, urban, agricultural, rural, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }

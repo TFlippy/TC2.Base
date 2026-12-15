@@ -51,6 +51,7 @@
 	color_item: "0xffffffff"
 	color_dust: "0xffffffff"
 	color_gib: "0xffffffff"
+	color_liquid: [0.660, 0.221, 0.403, 0.945]
 	
 	centroid_default: [0.000, 0.250]
 	colliders: []

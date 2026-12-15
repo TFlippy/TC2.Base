@@ -51,6 +51,7 @@
 	color_item: "0xffffffff"
 	color_dust: "0xffffffff"
 	color_gib: "0xffffffff"
+	color_liquid: [0.378, 0.325, 0.067, 0.981]
 	
 	colliders: []
 	

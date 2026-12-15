@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Wastewater"
 	name_short: "W.Water"
 	name_imperial: "Fujvoda"
@@ -52,6 +52,7 @@
 	color_item: "0xffffffff"
 	color_dust: "0xffffffff"
 	color_gib: "0xffffffff"
+	color_liquid: [0.118, 0.098, 0.078, 0.949]
 	
 	colliders: []
 	
@@ -63,13 +64,22 @@
 		market_price: 0.200
 		market_price_per_kg_auto: 0.168919
 		
-		industries_produce: chemical, manufacturing, labor, scrap, low_tech
-		industries_consume: scrap, kobolds, low_tech, chemical, labor
+		industries_produce: manufacturing, low_tech, scrap, chemical, labor
+		industries_consume: low_tech, scrap, chemical, labor, kobolds
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: slum, factory, landfill, labor_camp
-		buildings_consume: landfill, scrapyard, slum, refinery
+		buildings_produce: factory, labor_camp, slum, landfill
+		buildings_consume: refinery, slum, scrapyard, landfill
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: polluted, decrepit, ruined, wasteland, industrial, infested
-		categories_consume: abandoned, polluted, wasteland, lawless, decrepit, developing
+		categories_produce: industrial, wasteland, ruined, decrepit, infested, polluted
+		categories_consume: wasteland, abandoned, decrepit, lawless, developing, polluted
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 }
