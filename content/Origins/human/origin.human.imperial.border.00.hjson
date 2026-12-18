@@ -1,19 +1,19 @@
 ﻿{
-	$version: "0.1.67.1"
+	$version: "0.1.77.0"
 	name: "Border Guard"
 	desc:
 		'''
 		TODO
 		'''
 	
-	money: 680.000
+	money: 380.000
+	
+	species: human
+	faction: krumpelstejn.guard
+	
 	age: [16.000, 20.000, 23.000, 28.000, 30.000, 32.000, 35.000, 45.000, 65.000]
 	genders: male, female
 	gender_ratio: 0.130
-	species: human
-	faction: krumpelstejn.guard
-	cost: 0.000
-	flags: none
 	
 	character_flags: criminal, military, armed, lowlife, hunter, soldier, alcoholic, nomad, brawler, outdoor, strong, thief, murderer, terrorist, lower_middle_class, middle_class
 	character_flags_optional: educated, medical, professional, laborer, engineer, alchemist, culinary, insane, illiterate, junkie, evil
@@ -24,26 +24,64 @@
 	service_flags: mercenary, extortion, sabotage
 	service_flags_optional: recruitment, espionage, imprisonment, waste_management
 	
-	crime_flags: none
 	crime_flags_optional: drugs, slavery, prostitution, trafficking, vandalism, terrorism, smuggling, arson, extortion, tax_evasion, jaywalking, vagrancy, insubordination, misconduct
+	
+	requirements:
+	[
+		{
+			type: resource
+			material: money
+			amount: 779.000
+			group: 0
+		}
+	]
+	
+	experience:
+	{
+		handguns: 11
+		rifles: 9
+		explosives: 7
+		mining: 1
+		woodcutting: 2
+		construction: 5
+		masonry: 1
+		carpentry: 3
+		engineering: 3
+		blacksmithing: 2
+		arcanology: 5
+		strength: 11
+		dexterity: 7
+		endurance: 9
+		intellect: 5
+		geology: 1
+		metallurgy: 3
+		medicine: 4
+		commerce: 4
+		charisma: 5
+		leadership: 4
+		blades: 8
+		axes: 4
+		clubs: 5
+		alchemistry: 3
+		farming: 1
+		animals: 5
+		scavenging: 8
+		law: 3
+	}
 	
 	kit_filter_primary:
 	{
 		chance: 1.000
-		
 		categories:
 		{
 			require: gun
 			include: weapon, illegal, gun, long_range, short_range, inaccurate, military, industrial, wrecked, contraband
 			exclude: primitive, expensive, fancy
-			weight: 1.000
 		}
 	}
-	
 	kit_filter_secondary:
 	{
 		chance: 1.000
-		
 		categories:
 		{
 			require: weapon
@@ -52,56 +90,40 @@
 			weight: 0.800
 		}
 	}
-	
 	kit_filter_tool:
 	{
 		chance: 0.502
-		
 		categories:
 		{
-			require: none
 			include: weapon, dangerous, illegal, melee, short_range, destructive, cheap, military, industrial, wrecked, contraband
-			exclude: none
 			weight: 0.700
 		}
 	}
-	
 	kit_filter_utility:
 	{
 		chance: 0.745
-		
 		categories:
 		{
-			require: none
 			include: weapon, food, dangerous, illegal, explosive, destructive, drug, chemical, consumable, military, contraband
-			exclude: none
 			weight: 0.800
 		}
 	}
-	
 	kit_filter_head:
 	{
 		chance: 0.851
-		
 		categories:
 		{
 			require: armor
 			include: armor, illegal, destructive, cheap, military, industrial, wrecked, contraband
-			exclude: none
-			weight: 1.000
 		}
 	}
-	
 	kit_filter_chest:
 	{
 		chance: 0.502
-		
 		categories:
 		{
 			require: armor
 			include: armor, illegal, destructive, cheap, military, industrial, wrecked, contraband
-			exclude: none
-			weight: 1.000
 		}
 	}
 	
@@ -196,112 +218,5 @@
 			max: 0.000
 			weight: 0.820
 		}
-		
-		safety:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		pollution:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		destruction:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		inequality:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		unrest:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		corruption:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		prestige:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		elevation:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-	}
-	
-	requirements:
-	[
-		{
-			type: resource
-			material: money
-			amount: 779.000
-			group: 0
-		}
-	]
-	
-	experience:
-	{
-		handguns: 11
-		rifles: 9
-		explosives: 7
-		mining: 1
-		woodcutting: 2
-		construction: 5
-		masonry: 1
-		carpentry: 3
-		engineering: 3
-		blacksmithing: 2
-		arcanology: 5
-		strength: 11
-		dexterity: 7
-		endurance: 9
-		intellect: 5
-		geology: 1
-		metallurgy: 3
-		medicine: 4
-		commerce: 4
-		charisma: 5
-		leadership: 4
-		blades: 8
-		axes: 4
-		clubs: 5
-		alchemistry: 3
-		farming: 1
-		animals: 5
-		scavenging: 8
-		law: 3
 	}
 }

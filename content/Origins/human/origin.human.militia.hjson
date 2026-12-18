@@ -1,93 +1,112 @@
 ﻿{
-	$version: "0.1.67.1"
+	$version: "0.1.77.0"
 	name: "Militia"
 	desc:
 		'''
 		TODO: Desc
 		'''
 	
-	money: 350.000
+	money: 310.000
+	
+	species: human
+	
 	age: [19.000, 25.000, 28.000, 35.000, 45.000, 60.000]
 	genders: male, female
 	gender_ratio: 0.100
-	species: human
-	cost: 0.000
-	flags: none
 	
 	character_flags: military, armed, hunter, soldier, nomad, brawler, outdoor, strong, lower_middle_class, middle_class
 	character_flags_optional: none
 	
-	industry_flags: none
-	industry_flags_optional: none
+	requirements:
+	[
+		{
+			type: resource
+			material: money
+			amount: 449.000
+			group: 0
+		}
+	]
 	
-	service_flags: none
-	service_flags_optional: none
-	
-	crime_flags: none
-	crime_flags_optional: none
+	experience:
+	{
+		handguns: 7
+		rifles: 10
+		explosives: 4
+		mining: 3
+		woodcutting: 3
+		construction: 7
+		masonry: 1
+		carpentry: 3
+		engineering: 3
+		blacksmithing: 1
+		arcanology: 3
+		strength: 8
+		dexterity: 7
+		endurance: 8
+		intellect: 5
+		geology: 1
+		metallurgy: 3
+		medicine: 3
+		commerce: 2
+		charisma: 4
+		leadership: 7
+		blades: 7
+		axes: 5
+		clubs: 4
+		alchemistry: 2
+		farming: 0
+		animals: 4
+		scavenging: 7
+		law: 4
+	}
 	
 	kit_filter_primary:
 	{
 		chance: 0.400
-		
 		categories:
 		{
 			require: weapon, gun
 			include: tools, weapon, dangerous, gun, long_range, short_range
 			exclude: junk, primitive, expensive, fancy
-			weight: 1.000
 		}
 	}
-	
 	kit_filter_secondary:
 	{
 		chance: 1.000
-		
 		categories:
 		{
 			require: weapon
 			include: tools, weapon, dangerous, heavy, explosive, melee, gun, long_range, short_range, civilian, military
 			exclude: primitive, expensive, fancy
-			weight: 1.000
 		}
 	}
-	
 	kit_filter_utility:
 	{
 		chance: 0.302
-		
 		categories:
 		{
-			require: none
 			include: weapon, food, dangerous, explosive, destructive, small, cheap
 			exclude: primitive, expensive, fancy
-			weight: 1.000
 		}
 	}
-	
 	kit_filter_head:
 	{
 		chance: 0.702
-		
 		categories:
 		{
 			require: armor
 			include: armor
 			exclude: junk, primitive, expensive, fancy
-			weight: 1.000
 		}
 	}
-	
 	kit_filter_chest:
 	{
 		chance: 0.502
-		
 		categories:
 		{
 			require: armor
 			include: armor
 			exclude: junk, primitive, expensive, fancy
-			weight: 1.000
 		}
 	}
 	
@@ -182,112 +201,5 @@
 			max: 0.600
 			weight: 30.000
 		}
-		
-		safety:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		pollution:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		destruction:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		inequality:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		unrest:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		corruption:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		prestige:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		elevation:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-	}
-	
-	requirements:
-	[
-		{
-			type: resource
-			material: money
-			amount: 449.000
-			group: 0
-		}
-	]
-	
-	experience:
-	{
-		handguns: 7
-		rifles: 10
-		explosives: 4
-		mining: 3
-		woodcutting: 3
-		construction: 7
-		masonry: 1
-		carpentry: 3
-		engineering: 3
-		blacksmithing: 1
-		arcanology: 3
-		strength: 8
-		dexterity: 7
-		endurance: 8
-		intellect: 5
-		geology: 1
-		metallurgy: 3
-		medicine: 3
-		commerce: 2
-		charisma: 4
-		leadership: 7
-		blades: 7
-		axes: 5
-		clubs: 4
-		alchemistry: 2
-		farming: 0
-		animals: 4
-		scavenging: 7
-		law: 4
 	}
 }

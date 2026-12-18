@@ -1,30 +1,56 @@
 ﻿{
-	$version: "0.1.67.2"
+	$version: "0.1.77.0"
 	name: "Craner"
 	desc:
 		'''
 		TODO: Desc
 		'''
 	
-	money: 1650.000
+	money: 350.000
+	
+	species: giant
+	
 	age: [35.000, 40.000, 45.000, 50.000, 60.000, 80.000, 150.000]
 	genders: male, female
 	gender_ratio: 0.450
-	species: giant
-	cost: 0.000
-	flags: none
 	
 	character_flags: construction, laborer, civillian, technician, outdoor, strong, middle_class
 	character_flags_optional: none
 	
-	industry_flags: none
-	industry_flags_optional: none
+	requirements: []
 	
-	service_flags: none
-	service_flags_optional: none
-	
-	crime_flags: none
-	crime_flags_optional: none
+	experience:
+	{
+		handguns: 0
+		rifles: 5
+		explosives: 5
+		mining: 4
+		woodcutting: 3
+		construction: 7
+		masonry: 5
+		carpentry: 2
+		engineering: 7
+		blacksmithing: 5
+		arcanology: 4
+		strength: 22
+		dexterity: 7
+		endurance: 28
+		intellect: 10
+		geology: 2
+		metallurgy: 7
+		medicine: 3
+		commerce: 4
+		charisma: 5
+		leadership: 5
+		blades: 2
+		axes: 5
+		clubs: 7
+		alchemistry: 2
+		farming: 1
+		animals: 4
+		scavenging: 7
+		law: 6
+	}
 	
 	conditions:
 	{
@@ -117,104 +143,5 @@
 			max: 0.800
 			weight: 5.000
 		}
-		
-		safety:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		pollution:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		destruction:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		inequality:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		unrest:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		corruption:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		prestige:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		elevation:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-	}
-	
-	requirements: []
-	
-	experience:
-	{
-		handguns: 0
-		rifles: 5
-		explosives: 5
-		mining: 4
-		woodcutting: 3
-		construction: 7
-		masonry: 5
-		carpentry: 2
-		engineering: 7
-		blacksmithing: 5
-		arcanology: 4
-		strength: 22
-		dexterity: 7
-		endurance: 28
-		intellect: 10
-		geology: 2
-		metallurgy: 7
-		medicine: 3
-		commerce: 4
-		charisma: 5
-		leadership: 5
-		blades: 2
-		axes: 5
-		clubs: 7
-		alchemistry: 2
-		farming: 1
-		animals: 4
-		scavenging: 7
-		law: 6
 	}
 }

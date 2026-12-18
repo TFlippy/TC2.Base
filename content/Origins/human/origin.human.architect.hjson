@@ -1,80 +1,102 @@
 ﻿{
-	$version: "0.1.67.1"
+	$version: "0.1.77.0"
 	name: "Architect"
 	desc:
 		'''
 		Tired of the stressful life of an architect and constantly having to deal with incompetent workers, you decided to leave your old life behind and start anew.
 		'''
 	
-	money: 1210.000
+	money: 610.000
+	
+	species: human
+	
 	age: [22.000, 24.000, 30.000, 32.000, 35.000, 37.000, 40.000, 50.000, 70.000]
 	genders: male, female
 	gender_ratio: 0.390
-	species: human
-	cost: 0.000
 	flags: selectable
 	
 	character_flags: construction, educated, professional, civillian, engineer, alcoholic, sedentary, upper_middle_class
 	character_flags_optional: none
 	
-	industry_flags: none
-	industry_flags_optional: none
+	requirements:
+	[
+		{
+			type: resource
+			material: money
+			amount: 1649.000
+			group: 0
+		}
+	]
 	
-	service_flags: none
-	service_flags_optional: none
-	
-	crime_flags: none
-	crime_flags_optional: none
+	experience:
+	{
+		handguns: 3
+		rifles: 1
+		explosives: 4
+		mining: 3
+		woodcutting: 1
+		construction: 7
+		masonry: 13
+		carpentry: 5
+		engineering: 11
+		blacksmithing: 1
+		arcanology: 8
+		strength: 3
+		dexterity: 4
+		endurance: 3
+		intellect: 10
+		geology: 7
+		metallurgy: 10
+		medicine: 1
+		commerce: 6
+		charisma: 7
+		leadership: 11
+		blades: 1
+		axes: 0
+		clubs: 1
+		alchemistry: 6
+		farming: 0
+		animals: 0
+		scavenging: 4
+		law: 5
+	}
 	
 	kit_filter_secondary:
 	{
 		chance: 1.000
-		
 		categories:
 		{
 			require: gun, small
 			include: weapon, gun, short_range, small, civilian, fast
 			exclude: primitive
-			weight: 1.000
 		}
 	}
-	
 	kit_filter_tool:
 	{
 		chance: 0.400
-		
 		categories:
 		{
-			require: none
 			include: tools, machine, construction, device, fancy
 			exclude: junk, primitive
 			weight: 0.700
 		}
 	}
-	
 	kit_filter_utility:
 	{
 		chance: 0.902
-		
 		categories:
 		{
-			require: none
 			include: food, small, drug, consumable, construction, device, cheap
 			exclude: junk, primitive
-			weight: 1.000
 		}
 	}
-	
 	kit_filter_resources:
 	{
 		chance: 0.400
-		
 		categories:
 		{
-			require: none
 			include: construction
 			exclude: primitive
-			weight: 1.000
 		}
 	}
 	
@@ -169,112 +191,5 @@
 			max: 0.000
 			weight: -20.000
 		}
-		
-		safety:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		pollution:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		destruction:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		inequality:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		unrest:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		corruption:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		prestige:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		elevation:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-	}
-	
-	requirements:
-	[
-		{
-			type: resource
-			material: money
-			amount: 1649.000
-			group: 0
-		}
-	]
-	
-	experience:
-	{
-		handguns: 3
-		rifles: 1
-		explosives: 4
-		mining: 3
-		woodcutting: 1
-		construction: 7
-		masonry: 13
-		carpentry: 5
-		engineering: 11
-		blacksmithing: 1
-		arcanology: 8
-		strength: 3
-		dexterity: 4
-		endurance: 3
-		intellect: 10
-		geology: 7
-		metallurgy: 10
-		medicine: 1
-		commerce: 6
-		charisma: 7
-		leadership: 11
-		blades: 1
-		axes: 0
-		clubs: 1
-		alchemistry: 6
-		farming: 0
-		animals: 0
-		scavenging: 4
-		law: 5
 	}
 }

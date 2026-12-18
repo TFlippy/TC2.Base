@@ -1,26 +1,56 @@
 ﻿{
-	$version: "0.1.70.1"
+	$version: "0.1.77.0"
 	name: "Bastard"
 	
-	money: 1200.000
+	cost: 1500.000
+	money: 350.000
+	
+	species: giant
+	
 	age: [12.000, 40.000, 45.000, 50.000, 60.000, 80.000, 150.000]
 	genders: male, female
 	gender_ratio: 0.070
-	species: giant
-	cost: 1500.000
 	flags: selectable
 	
 	character_flags: criminal, armed, insane, alcoholic, nomad, brawler, strong, evil, murderer, lower_class
 	character_flags_optional: none
 	
-	industry_flags: none
-	industry_flags_optional: none
-	
-	service_flags: none
-	service_flags_optional: none
-	
 	crime_flags: piracy, murder, slavery, trafficking, vandalism, terrorism, arson, raiding, pillaging, tax_evasion, jaywalking, vagrancy, treason, dissent, misconduct
-	crime_flags_optional: none
+	
+	requirements: []
+	
+	experience:
+	{
+		handguns: 0
+		rifles: 16
+		explosives: 12
+		mining: 5
+		woodcutting: 5
+		construction: 6
+		masonry: 4
+		carpentry: 4
+		engineering: 4
+		blacksmithing: 4
+		arcanology: 6
+		strength: 22
+		dexterity: 3
+		endurance: 25
+		intellect: 7
+		geology: 3
+		metallurgy: 5
+		medicine: 4
+		commerce: 4
+		charisma: 4
+		leadership: 9
+		blades: 2
+		axes: 7
+		clubs: 15
+		alchemistry: 8
+		farming: 3
+		animals: 7
+		scavenging: 8
+		law: 6
+	}
 	
 	conditions:
 	{
@@ -113,104 +143,5 @@
 			max: 0.800
 			weight: 5.000
 		}
-		
-		safety:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		pollution:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		destruction:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		inequality:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		unrest:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		corruption:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		prestige:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		elevation:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-	}
-	
-	requirements: []
-	
-	experience:
-	{
-		handguns: 0
-		rifles: 16
-		explosives: 12
-		mining: 5
-		woodcutting: 5
-		construction: 6
-		masonry: 4
-		carpentry: 4
-		engineering: 4
-		blacksmithing: 4
-		arcanology: 6
-		strength: 22
-		dexterity: 3
-		endurance: 25
-		intellect: 7
-		geology: 3
-		metallurgy: 5
-		medicine: 4
-		commerce: 4
-		charisma: 4
-		leadership: 9
-		blades: 2
-		axes: 7
-		clubs: 15
-		alchemistry: 8
-		farming: 3
-		animals: 7
-		scavenging: 8
-		law: 6
 	}
 }

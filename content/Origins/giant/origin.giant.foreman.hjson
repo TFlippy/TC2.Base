@@ -1,30 +1,56 @@
 ﻿{
-	$version: "0.1.67.2"
+	$version: "0.1.77.0"
 	name: "Foreman"
 	desc:
 		'''
 		TODO: Desc
 		'''
 	
-	money: 2750.000
+	money: 410.000
+	
+	species: giant
+	
 	age: [35.000, 40.000, 45.000, 50.000, 60.000, 80.000, 150.000]
 	genders: male, female
 	gender_ratio: 0.260
-	species: giant
-	cost: 0.000
-	flags: none
 	
 	character_flags: bureaucrat, construction, professional, civillian, armed, social, technician, engineer, outdoor, strong, huge, middle_class, upper_middle_class
 	character_flags_optional: none
 	
-	industry_flags: none
-	industry_flags_optional: none
+	requirements: []
 	
-	service_flags: none
-	service_flags_optional: none
-	
-	crime_flags: none
-	crime_flags_optional: none
+	experience:
+	{
+		handguns: 0
+		rifles: 8
+		explosives: 7
+		mining: 7
+		woodcutting: 4
+		construction: 10
+		masonry: 9
+		carpentry: 3
+		engineering: 8
+		blacksmithing: 6
+		arcanology: 7
+		strength: 20
+		dexterity: 4
+		endurance: 21
+		intellect: 12
+		geology: 7
+		metallurgy: 9
+		medicine: 4
+		commerce: 8
+		charisma: 7
+		leadership: 15
+		blades: 2
+		axes: 7
+		clubs: 10
+		alchemistry: 6
+		farming: 3
+		animals: 7
+		scavenging: 8
+		law: 10
+	}
 	
 	conditions:
 	{
@@ -117,104 +143,5 @@
 			max: 0.800
 			weight: 5.000
 		}
-		
-		safety:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		pollution:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		destruction:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		inequality:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		unrest:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		corruption:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		prestige:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		elevation:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-	}
-	
-	requirements: []
-	
-	experience:
-	{
-		handguns: 0
-		rifles: 8
-		explosives: 7
-		mining: 7
-		woodcutting: 4
-		construction: 10
-		masonry: 9
-		carpentry: 3
-		engineering: 8
-		blacksmithing: 6
-		arcanology: 7
-		strength: 20
-		dexterity: 4
-		endurance: 21
-		intellect: 12
-		geology: 7
-		metallurgy: 9
-		medicine: 4
-		commerce: 8
-		charisma: 7
-		leadership: 15
-		blades: 2
-		axes: 7
-		clubs: 10
-		alchemistry: 6
-		farming: 3
-		animals: 7
-		scavenging: 8
-		law: 10
 	}
 }

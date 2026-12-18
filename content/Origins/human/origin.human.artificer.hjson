@@ -1,93 +1,108 @@
 ﻿{
-	$version: "0.1.67.1"
+	$version: "0.1.77.0"
 	name: "Artificer"
 	desc:
 		'''
 		TODO: Desc
 		'''
 	
-	money: 3240.000
+	money: 740.000
+	
+	species: human
+	
 	age: [24.000, 26.000, 28.000, 30.000, 34.000, 37.000, 40.000, 80.000]
 	genders: male, female
 	gender_ratio: 0.350
-	species: human
-	cost: 0.000
 	flags: selectable
 	
 	character_flags: construction, scientist, educated, professional, civillian, technician, engineer, rich, insane, arcane, sedentary, upper_middle_class, upper_class
 	character_flags_optional: none
 	
-	industry_flags: none
-	industry_flags_optional: none
+	requirements:
+	[
+		{
+			type: resource
+			material: money
+			amount: 6779.000
+			group: 0
+		}
+	]
 	
-	service_flags: none
-	service_flags_optional: none
-	
-	crime_flags: none
-	crime_flags_optional: none
+	experience:
+	{
+		handguns: 2
+		rifles: 1
+		explosives: 5
+		mining: 1
+		woodcutting: 2
+		construction: 8
+		masonry: 1
+		carpentry: 2
+		engineering: 11
+		blacksmithing: 4
+		arcanology: 14
+		strength: 3
+		dexterity: 6
+		endurance: 4
+		intellect: 14
+		geology: 5
+		metallurgy: 9
+		medicine: 3
+		commerce: 2
+		charisma: 4
+		leadership: 3
+		blades: 2
+		axes: 1
+		clubs: 4
+		alchemistry: 5
+		farming: 0
+		animals: 1
+		scavenging: 6
+		law: 4
+	}
 	
 	kit_filter_primary:
 	{
 		chance: 0.600
-		
 		categories:
 		{
 			require: small
 			include: tools, weapon, small, drug, chemical, healing
-			exclude: none
-			weight: 1.000
 		}
 	}
-	
 	kit_filter_secondary:
 	{
 		chance: 1.000
-		
 		categories:
 		{
 			require: gun, small
 			include: weapon, gun, advanced, small, expensive, fancy, civilian, arcane, tech, fast
 			exclude: primitive
-			weight: 1.000
 		}
 	}
-	
 	kit_filter_tool:
 	{
 		chance: 1.000
-		
 		categories:
 		{
-			require: none
 			include: tools, food, advanced, machine, drug, chemical, healing, construction
-			exclude: none
-			weight: 1.000
 		}
 	}
-	
 	kit_filter_utility:
 	{
 		chance: 1.000
-		
 		categories:
 		{
-			require: none
 			include: tools, drug, chemical, consumable
-			exclude: none
-			weight: 1.000
 		}
 	}
-	
 	kit_filter_resources:
 	{
 		chance: 0.800
-		
 		categories:
 		{
 			require: advanced
 			include: materials, advanced, machine
-			exclude: none
-			weight: 1.000
 		}
 	}
 	
@@ -182,112 +197,5 @@
 			max: 0.000
 			weight: -30.000
 		}
-		
-		safety:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		pollution:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		destruction:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		inequality:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		unrest:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		corruption:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		prestige:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		elevation:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-	}
-	
-	requirements:
-	[
-		{
-			type: resource
-			material: money
-			amount: 6779.000
-			group: 0
-		}
-	]
-	
-	experience:
-	{
-		handguns: 2
-		rifles: 1
-		explosives: 5
-		mining: 1
-		woodcutting: 2
-		construction: 8
-		masonry: 1
-		carpentry: 2
-		engineering: 11
-		blacksmithing: 4
-		arcanology: 14
-		strength: 3
-		dexterity: 6
-		endurance: 4
-		intellect: 14
-		geology: 5
-		metallurgy: 9
-		medicine: 3
-		commerce: 2
-		charisma: 4
-		leadership: 3
-		blades: 2
-		axes: 1
-		clubs: 4
-		alchemistry: 5
-		farming: 0
-		animals: 1
-		scavenging: 6
-		law: 4
 	}
 }

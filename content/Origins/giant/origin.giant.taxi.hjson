@@ -1,30 +1,56 @@
 ﻿{
-	$version: "0.1.67.2"
+	$version: "0.1.77.0"
 	name: "Taxi"
 	desc:
 		'''
 		TODO: Desc
 		'''
 	
-	money: 1050.000
+	money: 250.000
+	
+	species: giant
+	
 	age: [35.000, 40.000, 45.000, 50.000, 60.000, 80.000, 150.000]
 	genders: male, female
 	gender_ratio: 0.450
-	species: giant
-	cost: 0.000
-	flags: none
 	
 	character_flags: civillian, social, commerce, nomad, outdoor, strong, lower_middle_class, middle_class
 	character_flags_optional: none
 	
-	industry_flags: none
-	industry_flags_optional: none
+	requirements: []
 	
-	service_flags: none
-	service_flags_optional: none
-	
-	crime_flags: none
-	crime_flags_optional: none
+	experience:
+	{
+		handguns: 0
+		rifles: 9
+		explosives: 5
+		mining: 2
+		woodcutting: 3
+		construction: 3
+		masonry: 3
+		carpentry: 4
+		engineering: 5
+		blacksmithing: 4
+		arcanology: 5
+		strength: 29
+		dexterity: 9
+		endurance: 32
+		intellect: 8
+		geology: 2
+		metallurgy: 4
+		medicine: 3
+		commerce: 7
+		charisma: 9
+		leadership: 7
+		blades: 3
+		axes: 1
+		clubs: 6
+		alchemistry: 2
+		farming: 2
+		animals: 5
+		scavenging: 5
+		law: 8
+	}
 	
 	conditions:
 	{
@@ -117,104 +143,5 @@
 			max: 0.800
 			weight: 5.000
 		}
-		
-		safety:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		pollution:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		destruction:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		inequality:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		unrest:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		corruption:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		prestige:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		elevation:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-	}
-	
-	requirements: []
-	
-	experience:
-	{
-		handguns: 0
-		rifles: 9
-		explosives: 5
-		mining: 2
-		woodcutting: 3
-		construction: 3
-		masonry: 3
-		carpentry: 4
-		engineering: 5
-		blacksmithing: 4
-		arcanology: 5
-		strength: 29
-		dexterity: 9
-		endurance: 32
-		intellect: 8
-		geology: 2
-		metallurgy: 4
-		medicine: 3
-		commerce: 7
-		charisma: 9
-		leadership: 7
-		blades: 3
-		axes: 1
-		clubs: 6
-		alchemistry: 2
-		farming: 2
-		animals: 5
-		scavenging: 5
-		law: 8
 	}
 }

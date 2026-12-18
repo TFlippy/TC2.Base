@@ -1,80 +1,102 @@
 ﻿{
-	$version: "0.1.67.1"
+	$version: "0.1.77.0"
 	name: "Computer"
 	desc:
 		'''
 		TODO: Desc
 		'''
 	
-	money: 1750.000
+	money: 550.000
+	
+	species: human
+	
 	age: [18.000, 20.000, 22.000, 24.000, 30.000, 50.000]
 	genders: male, female
 	gender_ratio: 0.680
-	species: human
-	cost: 0.000
-	flags: none
 	
 	character_flags: bureaucrat, scientist, educated, professional, civillian, insane, sedentary, upper_middle_class
 	character_flags_optional: none
 	
-	industry_flags: none
-	industry_flags_optional: none
+	requirements:
+	[
+		{
+			type: resource
+			material: money
+			amount: 749.000
+			group: 0
+		}
+	]
 	
-	service_flags: none
-	service_flags_optional: none
-	
-	crime_flags: none
-	crime_flags_optional: none
+	experience:
+	{
+		handguns: 5
+		rifles: 4
+		explosives: 5
+		mining: 3
+		woodcutting: 1
+		construction: 6
+		masonry: 1
+		carpentry: 2
+		engineering: 6
+		blacksmithing: 1
+		arcanology: 6
+		strength: 3
+		dexterity: 5
+		endurance: 4
+		intellect: 11
+		geology: 6
+		metallurgy: 6
+		medicine: 5
+		commerce: 12
+		charisma: 6
+		leadership: 7
+		blades: 4
+		axes: 1
+		clubs: 1
+		alchemistry: 6
+		farming: 5
+		animals: 3
+		scavenging: 6
+		law: 5
+	}
 	
 	kit_filter_secondary:
 	{
 		chance: 1.000
-		
 		categories:
 		{
 			require: small
 			include: weapon, gun, short_range, small, civilian, fast
 			exclude: primitive
-			weight: 1.000
 		}
 	}
-	
 	kit_filter_tool:
 	{
 		chance: 0.702
-		
 		categories:
 		{
-			require: none
 			include: tools
 			exclude: junk, primitive
 			weight: 0.700
 		}
 	}
-	
 	kit_filter_utility:
 	{
 		chance: 0.800
-		
 		categories:
 		{
-			require: none
 			include: tools, drug, chemical, consumable
 			exclude: junk, primitive
 			weight: 0.700
 		}
 	}
-	
 	kit_filter_resources:
 	{
 		chance: 0.702
-		
 		categories:
 		{
-			require: none
 			include: materials, small, chemical
 			exclude: junk, primitive
-			weight: 1.000
 		}
 	}
 	
@@ -169,112 +191,5 @@
 			max: 0.000
 			weight: -40.000
 		}
-		
-		safety:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		pollution:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		destruction:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		inequality:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		unrest:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		corruption:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		prestige:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		elevation:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-	}
-	
-	requirements:
-	[
-		{
-			type: resource
-			material: money
-			amount: 749.000
-			group: 0
-		}
-	]
-	
-	experience:
-	{
-		handguns: 5
-		rifles: 4
-		explosives: 5
-		mining: 3
-		woodcutting: 1
-		construction: 6
-		masonry: 1
-		carpentry: 2
-		engineering: 6
-		blacksmithing: 1
-		arcanology: 6
-		strength: 3
-		dexterity: 5
-		endurance: 4
-		intellect: 11
-		geology: 6
-		metallurgy: 6
-		medicine: 5
-		commerce: 12
-		charisma: 6
-		leadership: 7
-		blades: 4
-		axes: 1
-		clubs: 1
-		alchemistry: 6
-		farming: 5
-		animals: 3
-		scavenging: 6
-		law: 5
 	}
 }

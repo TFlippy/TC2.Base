@@ -1,30 +1,56 @@
 ﻿{
-	$version: "0.1.67.2"
+	$version: "0.1.77.0"
 	name: "Forester"
 	desc:
 		'''
 		TODO: Desc
 		'''
 	
-	money: 520.000
+	money: 320.000
+	
+	species: giant
+	
 	age: [35.000, 40.000, 45.000, 50.000, 60.000, 80.000, 150.000]
 	genders: male, female
 	gender_ratio: 0.310
-	species: giant
-	cost: 0.000
-	flags: none
 	
 	character_flags: farmer, civillian, armed, hunter, nomad, outdoor, strong, lower_middle_class
 	character_flags_optional: none
 	
-	industry_flags: none
-	industry_flags_optional: none
+	requirements: []
 	
-	service_flags: none
-	service_flags_optional: none
-	
-	crime_flags: none
-	crime_flags_optional: none
+	experience:
+	{
+		handguns: 0
+		rifles: 10
+		explosives: 3
+		mining: 3
+		woodcutting: 7
+		construction: 8
+		masonry: 3
+		carpentry: 7
+		engineering: 3
+		blacksmithing: 3
+		arcanology: 1
+		strength: 25
+		dexterity: 5
+		endurance: 26
+		intellect: 8
+		geology: 2
+		metallurgy: 3
+		medicine: 3
+		commerce: 2
+		charisma: 4
+		leadership: 6
+		blades: 3
+		axes: 12
+		clubs: 8
+		alchemistry: 3
+		farming: 9
+		animals: 10
+		scavenging: 3
+		law: 4
+	}
 	
 	conditions:
 	{
@@ -117,104 +143,5 @@
 			max: 0.800
 			weight: 5.000
 		}
-		
-		safety:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		pollution:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		destruction:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		inequality:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		unrest:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		corruption:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		prestige:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-		
-		elevation:
-		{
-			min: 0.000
-			mid: 0.000
-			max: 0.000
-			weight: 0.000
-		}
-	}
-	
-	requirements: []
-	
-	experience:
-	{
-		handguns: 0
-		rifles: 10
-		explosives: 3
-		mining: 3
-		woodcutting: 7
-		construction: 8
-		masonry: 3
-		carpentry: 7
-		engineering: 3
-		blacksmithing: 3
-		arcanology: 1
-		strength: 25
-		dexterity: 5
-		endurance: 26
-		intellect: 8
-		geology: 2
-		metallurgy: 3
-		medicine: 3
-		commerce: 2
-		charisma: 4
-		leadership: 6
-		blades: 3
-		axes: 12
-		clubs: 8
-		alchemistry: 3
-		farming: 9
-		animals: 10
-		scavenging: 3
-		law: 4
 	}
 }
