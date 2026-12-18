@@ -1,7 +1,7 @@
-$name: "Locker"
+$name: "Lockers (2x4)"
 $desc:
 	'''
-	TODO: Desc
+	Secure and durable lockers capable of holding all sorts of dangerous goods. 
 	'''
 $tags: []
 
@@ -11,22 +11,30 @@ body:
 
 	@shape.box:
 	{
-		size: [1.375, 2.125]
+		material: metal
+		miss_chance: 0.000
+		flags: none
+		tags: none
 		
-		mass: 250.000
-		radius: 0.400
+		layer: entity, solid, storage, furniture, no_overlapped_placement, ignore_bullet
+		mask: world
+		exclude: none
+		
+		mass: 45.000
+		radius: 0.500
 		friction: 0.900
 		elasticity: 0.400
 		
-		material: metal_sheet
+		cog_offset: [0.000, 0.000]
 		
-		layer: entity, solid, background, furniture
+		size: [1.000, 1.750]
+		offset: [0.250, 0.000]
 	}
 }
 
 health:
 {
-	max: 7500.000
+	max: 47500.000
 }
 
 animated.renderer:
@@ -35,8 +43,23 @@ animated.renderer:
 	{
 		texture: "locker.00"
 	}
-	z: -90.000
-	offset: [-0.375, 0.000]
+	z: -300.000
+}
+
+faction.colorable:
+{
+	intensity_a: 0.600
+	intensity_b: 0.600
+}
+
+faction:
+{
+	
+}
+
+claimable:
+{
+	flags: allow_owner_unclaim
 }
 
 transform:
@@ -44,17 +67,39 @@ transform:
 
 }
 
-// harvestable:
-// {
-// 	resources:
-// 	[
-// 		{
-// 			material: "scrap.mixed"
-// 			quantity: 100.000
-// 		}
-// 		{
-// 			material: "cloth"
-// 			quantity: 30.000
-// 		}
-// 	]
+storage:
+{
+	@inventory8:
+	{
+		type: storage
+		flags: ignore_mass, public, no_auto_pickup, faction, vertical
+		stack_size_multiplier: 6.000
+		
+		filter:
+		{
+			include: soft, malleable, granular, heavy, small, powder, bottled
+			exclude: gas, long, large
+		}
+		
+		offset: [0.000, 0.000]
+	}
+}
+
+interactable:
+{
+	flags: no_tab
+	window_size: [192.000, 192.000]
+	window_size_misc: [48.000, 0.000]
+}
+
+lockable:
+{
+
+}
+
+// shipment:
+// {	
+// 	type: tools
+// 	flags: keep_items, allow_withdraw, allow_deposit, public
+// 	layout: large
 // }

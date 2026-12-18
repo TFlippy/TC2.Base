@@ -1,4 +1,4 @@
-$name: "Lockers (Wide)"
+$name: "Lockers (4x4)"
 $desc:
 	'''
 	Secure and durable lockers capable of holding all sorts of dangerous goods. 
@@ -11,22 +11,25 @@ body:
 
 	@shape.box:
 	{
-		size: [2.750, 1.750]
+		material: metal
+		miss_chance: 0.000
+		flags: none
+		tags: none
 		
-		mass: 220.000
+		layer: entity, solid, storage, furniture, no_overlapped_placement, ignore_bullet
+		mask: world
+		exclude: none
+		
+		mass: 80.000
 		radius: 0.500
 		friction: 0.900
 		elasticity: 0.400
 		
-		material: metal
+		cog_offset: [0.000, 0.000]
 		
-		layer: entity, solid, storage, furniture, ignore_bullet
+		size: [2.250, 1.750]
+		offset: [0.250, 0.000]
 	}
-}
-
-transform:
-{
-
 }
 
 health:
@@ -40,12 +43,13 @@ animated.renderer:
 	{
 		texture: "locker.01"
 	}
-	z: -90.000
+	z: -300.000
 }
 
 faction.colorable:
 {
-
+	intensity_a: 0.600
+	intensity_b: 0.600
 }
 
 faction:
@@ -53,13 +57,23 @@ faction:
 	
 }
 
+claimable:
+{
+	flags: allow_owner_unclaim
+}
+
+transform:
+{
+
+}
+
 storage:
 {
 	@inventory16:
 	{
 		type: storage
-		flags: allow_ducts, ignore_mass, no_auto_pickup, faction
-		stack_size_multiplier: 4.000
+		flags: ignore_mass, public, no_auto_pickup, faction
+		stack_size_multiplier: 6.000
 		
 		filter:
 		{
@@ -75,9 +89,17 @@ interactable:
 {
 	flags: no_tab
 	window_size: [192.000, 192.000]
+	window_size_misc: [48.000, 0.000]
 }
 
 lockable:
 {
 
 }
+
+// shipment:
+// {	
+// 	type: tools
+// 	flags: keep_items, allow_withdraw, allow_deposit, public
+// 	layout: large
+// }
