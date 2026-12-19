@@ -6,9 +6,9 @@
 	name_dumb: "Window"
 	description:
 		'''
-		Standard fragile panels of glass of varying sizes and composition.
+		Standardized fragile glass of varying shapes and composition, including sheets, panes, bottles and lenses.
 
-		Used in construction, optics, laboratory equipment, and for entertainment purposes.
+		Used in construction, optics, laboratory equipment and for entertainment purposes.
 		'''
 	
 	tips: []
@@ -22,7 +22,7 @@
 	
 	// Inventory material type.
 	type: glass
-	flags: hard, fragile, manufactured, plate, solid, primary
+	flags: hard, fragile, manufactured, plate, solid, processed, primary
 	display_flags: sprite_stack_linear, no_random_facing
 	spawn_flags:
 	{
