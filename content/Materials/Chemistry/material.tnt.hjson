@@ -37,7 +37,7 @@
 	mass_per_unit: 0.5173
 	
 	// Maximum quantity (units) per stack.
-	quantity_max: 500.000
+	quantity_max: 200.000
 	// Minimum spawnable quantity.
 	spawn_quantity_threshold: 0.100
 	// Preferred quantity snapping for recipes.
@@ -57,11 +57,11 @@
 	
 	commodity:
 	{
-		flags: none
+		flags: subsidized
 		categories: components, chemicals, explosives, refined, finished_products, dangerous, industrial, military, toys, processed
 		
-		market_price: 76.400
-		market_price_per_kg_auto: 147.6899
+		market_price: 75.000
+		market_price_per_kg_auto: 144.9836
 		market_supply_initial_ratio: 0.613
 		
 		industries_produce: chemical, military, munitions

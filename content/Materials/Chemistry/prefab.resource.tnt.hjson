@@ -49,15 +49,15 @@ norotate:
 
 health:
 {
-	max: 11500.000
+	max: 8500.000
 }
 
 explosive:
 {
-	radius: 18.000
-	power: 5.180
+	radius: 15.000
+	power: 5.400
 	damage_entity: 50000.000
-	damage_terrain: 100000.000
+	damage_terrain: 90000.000
 	health_threshold: 1.150
 	flags: explode_when_primed
 	detonate_chance: 1.000
@@ -65,7 +65,7 @@ explosive:
 	shake_multiplier: 1.450
 	force_multiplier: 1.300
 	stun_multiplier: 1.300
-	terrain_radius_multiplier: 1.150
+	terrain_radius_multiplier: 1.400
 	smoke_amount: 1.250
 	smoke_lifetime_multiplier: 0.800
 	smoke_velocity_multiplier: 1.800
