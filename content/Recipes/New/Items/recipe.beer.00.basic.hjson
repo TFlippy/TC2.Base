@@ -1,35 +1,204 @@
 ﻿{
-	$version: "0.1.65.2"
+	$version: "0.1.77.0"
 	name: "Beer"
-	desc:
-		'''
-		Common man's water substitute.
-		'''
 	tips: []
 	
-	requirements:
+	stages:
 	[
 		{
-			type: resource
-			material: sauce
-			amount: 0.250
-			group: 0
-			flags: prerequisite
+			name: "Formula"
+			
+			type: formula
+			flags: important
+			tags: small, material, ingredient
+			// Damage type used for discarding leftover resources.
+			discard_damage_type: wet
+			
+			options:
+			[
+				{
+					name: "Stale"
+					desc: "Quickly-fermented mushroom juice to emulate the classic taste of a stale beer."
+					
+					type: undefined
+					flags: none
+					
+					prefix: "Stale Fungal "
+					
+					requirements:
+					[
+						{
+							type: resource
+							material: mushroom.juice
+							amount: 0.13459
+							snapping: 0.100
+							loss: 0.961
+							group: 0
+							flags: filler, prerequisite
+						}
+						{
+							type: resource
+							material: water.clean
+							amount: 0.350
+							snapping: 0.100
+							group: 0
+							flags: prerequisite
+						}
+						{
+							type: work
+							work: mixing.liquid
+							amount: 30.000
+							amount_min: 50.000
+							difficulty: 5
+							step_max: 20
+							snapping: 25.000
+							falloff: 0.789
+							group: 0
+							flags: conditional
+						}
+						{
+							type: work
+							work: fermenting
+							amount: -1.000
+							amount_min: 150.000
+							difficulty: 4
+							step_max: 20
+							snapping: 10.000
+							group: 1
+							flags: conditional
+						}
+					]
+					
+					start_delay: 0.000
+					advance_delay: 0.000
+					complete_delay: 0.000
+					
+					filter_tools:
+					{
+						include: ruler, shovel, file, spatula, ladle, utensils
+					}
+					filter_infrastructure:
+					{
+						include: cauldron, dishes, barrel, bucket, liquid_container, blender, form
+					}
+				}
+				{
+					name: "Budget"
+					desc: "Diluted Universal Brown Sauce with some added alcohol to skip the lengthy fermentation process and dysentery."
+					
+					type: undefined
+					flags: none
+					
+					prefix: "Budget "
+					
+					requirements:
+					[
+						{
+							type: resource
+							material: sauce
+							amount: 0.111502
+							snapping: 0.100
+							loss: 0.961
+							group: 0
+							flags: filler, prerequisite
+						}
+						{
+							type: resource
+							material: water
+							amount: 0.340
+							snapping: 0.100
+							group: 0
+							flags: prerequisite
+						}
+						{
+							type: resource
+							material: alcohol
+							amount: 0.035714
+							snapping: 0.100
+							falloff: 0.917
+							group: 0
+							flags: prerequisite
+						}
+						{
+							type: work
+							work: blending
+							amount: 40.000
+							amount_min: 75.000
+							difficulty: 4
+							step_max: 20
+							snapping: 25.000
+							falloff: 0.854
+							group: 0
+							flags: conditional
+						}
+					]
+					
+					start_delay: 0.000
+					advance_delay: 0.000
+					complete_delay: 0.000
+					
+					filter_tools:
+					{
+						include: ruler, shovel, file, spatula, ladle, utensils
+					}
+					filter_infrastructure:
+					{
+						include: cauldron, dishes, barrel, bucket, liquid_container, blender, form
+					}
+				}
+			]
 		}
 		{
-			type: resource
-			material: water
-			amount: 3.000
-			group: 0
-			flags: prerequisite
-		}
-		{
-			type: work
-			work: fermenting
-			amount: 5.000
-			difficulty: 1
-			group: 0
-			flags: conditional
+			name: "Bottle"
+			
+			type: moulding
+			flags: none
+			tags: container
+			// Damage type used for discarding leftover resources.
+			discard_damage_type: wet
+			
+			options:
+			[
+				{
+					name: "Glass"
+					
+					type: undefined
+					flags: none
+					discard_damage_type_override: crush
+					
+					requirements:
+					[
+						{
+							type: resource
+							material: glass
+							amount: 0.214286
+							snapping: 1.000
+							loss: 0.584
+							ratio: 0.404
+							group: 0
+							flags: stepped, prerequisite
+						}
+						{
+							type: work
+							work: filling.liquid
+							amount: 40.000
+							amount_min: 20.000
+							difficulty: 4
+							step_max: 15
+							snapping: 20.000
+							falloff: 0.778
+							loss: 0.671
+							ratio: 0.647
+							group: 0
+							flags: stepped, conditional
+						}
+					]
+					
+					start_delay: 0.000
+					advance_delay: 0.000
+					complete_delay: 0.000
+				}
+			]
 		}
 	]
 	
@@ -40,11 +209,12 @@
 			prefab: beer
 			amount: 1.000
 			group: 0
+			flags: primary, stepped, compact
 		}
 	]
 	
 	type: workshop
-	flags: blueprintable, hidden, wip
+	flags: blueprintable, wip
 	tags: crafting, simple, small, alchemistry, biology, fermenting
 	hints: none
 	connotations: none
