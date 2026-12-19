@@ -1,32 +1,43 @@
-$name: "Skyhook (Base)"
+$name: "Skyhook Bay"
 $desc: "TODO: Desc"
 $tags: []
 
 body:
 {
-	type: kinematic
+	type: static
 	
-	@shape.circle:
+	@shape.polygon:
 	{
+		material: building_reinforced
+		miss_chance: 0.000
+		flags: none
+		tags: none
+		
+		layer: entity, building, conductive, climbable, magnetic, no_overlapped_placement, ignore_melee, ignore_bullet
+		mask: world
+		exclude: none
+		
 		mass: 500.000
-		radius: 1.500
+		radius: 0.500
 		friction: 0.950
 		elasticity: 0.500
-		material: metal
-		layer: entity
-		mask: world
+		
+		cog_offset: [0.000, 0.000]
+		
+		points:
+		[
+			[-2.000, -3.500]
+			[2.000, -3.500]
+			[2.000, 3.375]
+			[-2.000, 3.375]
+		]
 	}
 }
 
-transform:
-{
-
-}
-
-health:
-{
-	max: 900000.000
-}
+// health:
+// {
+// 	max: 900000.000
+// }
 
 animated.renderer:
 {
@@ -34,9 +45,169 @@ animated.renderer:
 	{
 		texture: skyhook.00.atlas
 		frame: [0, 0]
-		size: [48, 16]
+		size: [48, 64]
 	}
 	z: -150.000
+}
+
+faction.colorable:
+{
+	intensity_a: 0.600
+	intensity_b: 0.600
+}
+
+transform:
+{
+
+}
+
+faction:
+{
+
+}
+
+nameable:
+{
+	tags: dangerous, industrial
+	flags: randomize
+	type: location
+	max_length: 16
+}
+
+stockpile:
+{
+	request_types: pack, unpack, move, send, load
+	flags: hide_unowned
+	grid_column_count: 4
+	capacity_items: 4
+	capacity_shipments: 6
+}
+
+claimable:
+{
+	flags: no_menu
+}
+
+minimap.marker:
+{
+	sprite:
+	{
+		texture: "ui_icons_minimap"
+		size: [16, 16]
+		frame: [5, 0]
+	}
+
+	flags: spawner
+}
+
+interactable:
+{
+	flags: no_tab
+	window_size: [600, 440]
+	window_size_misc: [192, 0]
+	priority: 1.000
+}
+
+company:
+{
+	logo_type: sign_3x1
+
+	// @animated.renderer:
+	// {
+	// 	offset: [-1.375, -2.000]
+	// 	z: -295.000
+	// }
+}
+
+office:
+{
+	// flags: enable_invite_company
+}
+
+spawn:
+{
+	flags: public
+	spawn_offset: [0.000, 0.000]
+}
+
+checkpoint:
+{
+	@inventory16:
+	{
+		type: stockpile
+		flags: standalone, ignore_mass, no_auto_pickup, faction
+		stack_size_multiplier: 2.000
+		
+		filter:
+		{
+			exclude: gas
+		}
+		offset: [0.000, 0.000]
+	}
+}
+
+address:
+{
+	flags: auto_generate
+}
+
+entrance.linkable:
+{
+	offset: [0.000, 0.000]
+}
+
+dormitory:
+{
+	flags: no_kit_selection, no_kit_requirements, nerf_money, region_only, no_gui
+	species: human
+	
+	characters_capacity: 4
+	characters_initial_count: 1
+	characters_reserved_count: 0
+	
+	repopulate_max: 4
+	repopulate_num: 1
+	repopulate_num_extra: 2
+	repopulate_interval: 60.000
+	repopulate_interval_extra: 600.000
+	repopulate_character_flags_add: none
+	
+	asset_flags: recycle
+	character_flags_filter:
+	{
+		include: military, artisan, farmer, laborer, civillian, commerce, technician, engineer, miner, alchemist, hunter, soldier, nomad, artist, sedentary, politician, lower_middle_class, middle_class
+		exclude: slave, criminal, lowlife, illiterate, lower_class, upper_class, elite_class
+	}
+	kit_categories_filter:
+	{
+		exclude: illegal, explosive, contraband, outlaw
+	}
+}
+
+personnel:
+{
+	characters_capacity: 4
+	assign_radius: 20.000
+
+	slots:
+	[
+		{
+			type: undefined
+			role: inspector
+			flags: required, faction, can_manage, can_use_inventory
+			tags: security, administrative, civil, paperwork, sedentary
+			color: "0x8f005ec2"
+			multiplier: 1.500
+		}
+		{
+			type: undefined
+			role: guard
+			flags: faction, can_use_inventory
+			tags: security, combat, military
+			color: "0xff719240"
+			multiplier: 1.000
+		}
+	]
 }
 
 // winch:
@@ -94,7 +265,7 @@ animated.renderer:
 {
 	joint.base:
 	{
-		offset_a: [0.000, 0.000]
+		offset_a: [0.000, -3.000]
 		z: 0.000
 		max_force: 500000.000
 		max_torque: 20000.000
@@ -106,14 +277,14 @@ animated.renderer:
 
 	joint.rope:
 	{
-		distance: 32.000
+		distance: 8.000
 	}
 
 	rope.renderer:
 	{
 		texture: skyhook.00.cable
 		thickness: 0.700
-		scale: 6.000
+		scale: 1.000
 		z: -400.000
 	}
 

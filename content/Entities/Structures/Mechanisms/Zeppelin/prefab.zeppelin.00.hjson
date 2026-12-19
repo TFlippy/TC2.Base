@@ -76,7 +76,7 @@ body:
 		flags: none
 		tags: none
 		
-		layer: entity, solid, vehicle, conductive, magnetic, ignore_hover, no_overlapped_placement
+		layer: entity, solid, vehicle, conductive, magnetic, no_overlapped_placement, ignore_hover
 		mask: solid, no_overlapped_placement
 		exclude: world, bounds, attached
 		
@@ -87,8 +87,8 @@ body:
 		
 		cog_offset: [0.000, 0.000]
 		
-		a: [34.250, 22.750]
-		b: [42.625, 21.125]
+		a: [26.625, 19.625]
+		b: [41.750, 19.625]
 		offset: [0.000, 0.000]
 	}
 }
@@ -118,6 +118,7 @@ interactable:
 	flags: none
 	window_size: [608, 496]
 	window_size_misc: [96, 0]
+	priority: 4.000
 }
 
 nameable:
@@ -535,20 +536,20 @@ levitator.state:
 
 }
 
-+seat|instance:
-{
-	$tags: []
+// +seat|instance:
+// {
+// 	$tags: []
 	
-	seat:
-	{
-		offset: [39.000, 19.375]
-		flags: crouch, covered, airtight, insulated, open, enclosed, windowed, armored, waterproof, fireproof, sealed, padded, has_seatbelt
-		max_tilt: 3.000
-		damage_mult: 0.000
-		stun_mult: 0.000
-		coverage: 1.000
-	}
-}
+// 	seat:
+// 	{
+// 		offset: [39.000, 19.375]
+// 		flags: crouch, covered, airtight, insulated, open, enclosed, windowed, armored, waterproof, fireproof, sealed, padded, has_seatbelt
+// 		max_tilt: 3.000
+// 		damage_mult: 0.000
+// 		stun_mult: 0.000
+// 		coverage: 1.000
+// 	}
+// }
 
 // +slot.skyhook|instance:
 // {
