@@ -3,6 +3,18 @@
 	name: "Beer"
 	tips: []
 	
+	related_materials:
+	{
+		mushroom.juice: ingredient, liquid, input, auto_generated
+		water.clean: ingredient, liquid, input, auto_generated
+		sauce: ingredient, liquid, input, auto_generated
+		water: raw, ingredient, liquid, input, auto_generated
+		alcohol: ingredient, liquid, input, auto_generated
+		glass: input, auto_generated
+		water.swamp: raw, ingredient, liquid, input, auto_generated
+		hydrogen_peroxide: ingredient, liquid, input, auto_generated
+	}
+	
 	stages:
 	[
 		{
@@ -10,7 +22,7 @@
 			
 			type: formula
 			flags: important
-			tags: small, material, ingredient
+			tags: material, formula, ingredient
 			// Damage type used for discarding leftover resources.
 			discard_damage_type: wet
 			
@@ -75,11 +87,90 @@
 					
 					filter_tools:
 					{
-						include: ruler, shovel, file, spatula, ladle, utensils
+						include: bucket, shovel, spatula
 					}
 					filter_infrastructure:
 					{
-						include: cauldron, dishes, barrel, bucket, liquid_container, blender, form
+						include: liquid_container
+					}
+					filter_environment:
+					{
+						require: container
+						include: warm, stationary, contaminated, polluted, smelly, ugly, scary
+						exclude: cold, disinfected, sterile, toxic
+					}
+				}
+				{
+					name: "Natural"
+					desc: "100% natural beer made only out of swampwater with a few drops of hydrogen peroxide and a little bit of heat-treatment to cure it of dysentery."
+					
+					type: undefined
+					flags: none
+					
+					prefix: "Natural "
+					
+					requirements:
+					[
+						{
+							type: resource
+							material: water.swamp
+							amount: 0.332542
+							snapping: 0.100
+							group: 0
+							flags: prerequisite
+						}
+						{
+							type: resource
+							material: hydrogen_peroxide
+							amount: 0.143679
+							snapping: 0.100
+							falloff: 0.790
+							loss: 0.961
+							group: 0
+							flags: filler, prerequisite
+						}
+						{
+							type: work
+							work: pouring
+							amount: 25.000
+							amount_min: 20.000
+							difficulty: 4
+							step_max: 20
+							snapping: 10.000
+							falloff: 0.728
+							group: 0
+							flags: conditional
+						}
+						{
+							type: temperature
+							amount: 413.000
+							amount_min: 363.000
+							amount_max: 523.000
+							falloff: 0.819
+							group: 1
+							flags: no_scaling, always_evaluate
+						}
+						{
+							type: work
+							work: boiling
+							amount: 8.000
+							amount_min: 150.000
+							difficulty: 5
+							step_max: 20
+							snapping: 25.000
+							falloff: 0.948
+							group: 1
+							flags: conditional
+						}
+					]
+					
+					start_delay: 0.000
+					advance_delay: 0.000
+					complete_delay: 0.000
+					
+					filter_tools:
+					{
+						include: bucket, spatula, ladle
 					}
 				}
 				{
@@ -151,9 +242,9 @@
 		{
 			name: "Bottle"
 			
-			type: moulding
+			type: container
 			flags: none
-			tags: container
+			tags: shell, container, small, rounded
 			// Damage type used for discarding leftover resources.
 			discard_damage_type: wet
 			
@@ -188,7 +279,7 @@
 							snapping: 20.000
 							falloff: 0.778
 							loss: 0.671
-							ratio: 0.647
+							ratio: 0.557
 							group: 0
 							flags: stepped, conditional
 						}
@@ -197,6 +288,11 @@
 					start_delay: 0.000
 					advance_delay: 0.000
 					complete_delay: 0.000
+					
+					filter_tools:
+					{
+						include: bucket, spatula
+					}
 				}
 			]
 		}
@@ -215,7 +311,7 @@
 	
 	type: workshop
 	flags: blueprintable, wip
-	tags: crafting, simple, small, alchemistry, biology, fermenting
+	tags: crafting, basic, simple, small, cooking, alchemistry, biology, fermenting
 	hints: none
 	connotations: none
 	infrastructure: none
@@ -228,7 +324,8 @@
 	
 	color_frame: "0xffaeb59a"
 	color_button: "0xff9dd80f"
-	rank: 0.000
+	rank: -1.000
+	frame_size: [48.000, 48.000]
 	
 	min: 4
 	max: 40
