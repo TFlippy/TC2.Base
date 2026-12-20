@@ -10,7 +10,7 @@
 	tile_flags: non_empty
 	flags: raw, ore, uncommon, mineral, magnetic, native, metal
 	
-	max_health: 46000.000
+	max_health: 34500.000
 	smoothing: 0.150
 	stability: 6.640
 	strength_tensile: 4.800

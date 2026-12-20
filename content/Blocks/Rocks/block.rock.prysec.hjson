@@ -10,7 +10,7 @@
 	tile_flags: non_empty
 	flags: raw, ore, uncommon, rock, halide
 	
-	max_health: 28800.000
+	max_health: 21600.000
 	smoothing: 0.170
 	stability: 4.840
 	strength_tensile: 6.500

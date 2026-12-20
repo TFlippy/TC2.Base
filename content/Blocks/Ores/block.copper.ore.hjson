@@ -10,7 +10,7 @@
 	tile_flags: non_empty
 	flags: raw, uncommon, native, metal
 	
-	max_health: 41000.000
+	max_health: 30800.000
 	smoothing: 0.150
 	stability: 5.640
 	strength_tensile: 4.800

@@ -15,7 +15,7 @@
 	tile_flags: non_empty
 	flags: raw, ore, common, mineral, rock, igneous
 	
-	max_health: 82000.000
+	max_health: 61500.000
 	smoothing: 0.134
 	stability: 10.160
 	strength_tensile: 8.500

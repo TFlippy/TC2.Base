@@ -10,7 +10,7 @@
 	tile_flags: non_empty
 	flags: raw, ore, uncommon, fuel, flammable, organic, porous, rock, sedimentary
 	
-	max_health: 31800.000
+	max_health: 23800.000
 	smoothing: 0.150
 	stability: 4.640
 	strength_tensile: 4.800

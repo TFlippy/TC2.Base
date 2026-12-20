@@ -12,7 +12,7 @@
 	tile_flags: non_empty
 	flags: raw, ore, uncommon, rock, sedimentary, phosphate
 	
-	max_health: 34000.000
+	max_health: 25500.000
 	smoothing: 0.130
 	stability: 6.640
 	strength_tensile: 4.800

@@ -12,7 +12,7 @@
 	tile_flags: non_empty
 	flags: raw, ore, common, rock, sedimentary, aluminosilicate
 	
-	max_health: 58400.000
+	max_health: 43800.000
 	smoothing: 0.160
 	stability: 9.330
 	strength_tensile: 4.800

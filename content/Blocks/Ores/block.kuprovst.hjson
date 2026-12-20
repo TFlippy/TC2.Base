@@ -10,7 +10,7 @@
 	tile_flags: non_empty
 	flags: raw, ore, uncommon, mineral, metal
 	
-	max_health: 24000.000
+	max_health: 18000.000
 	smoothing: 0.150
 	stability: 4.640
 	

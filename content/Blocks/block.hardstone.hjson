@@ -10,7 +10,7 @@
 	tile_flags: non_empty
 	flags: raw, rock
 	
-	max_health: 70000.000
+	max_health: 52500.000
 	smoothing: 0.120
 	stability: 7.640
 	strength_tensile: 4.800

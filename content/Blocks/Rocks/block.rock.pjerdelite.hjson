@@ -12,7 +12,7 @@
 	tile_flags: non_empty
 	flags: raw, ore, common, magnetic, rock, metamorphic
 	
-	max_health: 108500.000
+	max_health: 81400.000
 	smoothing: 0.160
 	stability: 9.540
 	strength_tensile: 4.800

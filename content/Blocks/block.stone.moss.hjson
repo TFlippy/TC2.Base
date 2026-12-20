@@ -10,7 +10,7 @@
 	tile_flags: non_empty
 	flags: raw, overgrown, rock
 	
-	max_health: 25000.000
+	max_health: 18800.000
 	smoothing: 0.150
 	stability: 6.440
 	strength_tensile: 5.200
