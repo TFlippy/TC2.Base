@@ -46,13 +46,13 @@ melee:
 	
 	primary_damage_multiplier: 0.910
 	secondary_damage_multiplier: 1.230
-	terrain_damage_multiplier: 8.000
+	terrain_damage_multiplier: 12.000
 	pain_multiplier: 1.200
 	stun_multiplier: 0.790
 	
 	cooldown: 0.900
 	max_distance: 1.750
-	aoe: 0.625
+	aoe: 1.000
 	thickness: 0.450
 	knockback: 50.000
 	yield: 1.500

@@ -40,14 +40,14 @@ aimable:
 
 melee:
 {
-	damage_base: 100.000
-	damage_bonus: 150.000
+	damage_base: 150.000
+	damage_bonus: 170.000
 	
-	terrain_damage_multiplier: 2.500
+	terrain_damage_multiplier: 3.500
 	
 	cooldown: 0.900
 	max_distance: 2.000
-	aoe: 0.820
+	aoe: 0.910
 	thickness: 0.500
 	knockback: 140.000
 	yield: 0.900

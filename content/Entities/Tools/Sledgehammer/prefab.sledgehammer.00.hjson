@@ -53,7 +53,7 @@ melee:
 	damage_base: 900.000
 	damage_bonus: 850.000
 	
-	terrain_damage_multiplier: 4.000
+	terrain_damage_multiplier: 8.000
 	pain_multiplier: 0.800
 	stun_multiplier: 1.400
 	
