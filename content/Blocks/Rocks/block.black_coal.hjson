@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.63.8"
+	$version: "0.1.77.0"
 	name: "Bituminous Coal"
 	desc:
 		'''
@@ -12,7 +12,7 @@
 	
 	max_health: 31800.000
 	smoothing: 0.150
-	stability: 4.140
+	stability: 4.640
 	strength_tensile: 4.800
 	strength_compressive: 21.000
 	
@@ -42,6 +42,8 @@
 			material: firedamp
 			quantity: 2.292958
 		}
+		null
+		null
 	]
 	
 	mappings:

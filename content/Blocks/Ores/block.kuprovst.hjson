@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.73.1"
+	$version: "0.1.77.0"
 	name: "Kuprovst"
 	desc:
 		'''
@@ -12,12 +12,9 @@
 	
 	max_health: 24000.000
 	smoothing: 0.150
-	stability: 4.140
-	strength_tensile: 0.000
-	strength_compressive: 0.000
+	stability: 4.640
 	
 	mass: 5.500
-	density: 0.000
 	friction: 0.860
 	elasticity: 0.620
 	fall_damage_mult: 1.150
@@ -43,6 +40,8 @@
 			material: copper.gravel
 			quantity: 0.203478
 		}
+		null
+		null
 	]
 	
 	mappings:

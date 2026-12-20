@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.73.0"
+	$version: "0.1.77.0"
 	name: "Himlkarzenus"
 	desc:
 		'''
@@ -14,12 +14,11 @@
 	
 	max_health: 14800.000
 	smoothing: 0.134
-	stability: 3.660
+	stability: 4.160
 	strength_tensile: 8.500
 	strength_compressive: 2.800
 	
 	mass: 3.330
-	density: 0.000
 	friction: 0.840
 	elasticity: 0.690
 	fall_damage_mult: 1.150
@@ -45,6 +44,8 @@
 			material: arsine
 			quantity: 5.180576
 		}
+		null
+		null
 	]
 	
 	mappings:

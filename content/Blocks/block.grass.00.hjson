@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.73.0"
+	$version: "0.1.77.0"
 	name: "Grass"
 	desc:
 		'''
@@ -12,12 +12,9 @@
 	
 	max_health: 5800.000
 	smoothing: 0.200
-	stability: 0.500
-	strength_tensile: 0.000
-	strength_compressive: 0.000
+	stability: 2.500
 	
 	mass: 2.200
-	density: 0.000
 	friction: 0.900
 	elasticity: 0.310
 	fall_damage_mult: 0.900
@@ -43,6 +40,8 @@
 			material: plants
 			quantity: 1.054348
 		}
+		null
+		null
 	]
 	
 	mappings:

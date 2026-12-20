@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.73.0"
+	$version: "0.1.77.0"
 	name: "Peat"
 	
 	material_type: peat
@@ -8,12 +8,9 @@
 	
 	max_health: 7700.000
 	smoothing: 0.170
-	stability: 0.500
-	strength_tensile: 0.000
-	strength_compressive: 0.000
+	stability: 1.000
 	
 	mass: 2.600
-	density: 0.000
 	friction: 0.200
 	elasticity: 0.150
 	fall_damage_mult: 0.910
@@ -35,6 +32,8 @@
 			material: peat
 			quantity: 6.014878
 		}
+		null
+		null
 		null
 	]
 	

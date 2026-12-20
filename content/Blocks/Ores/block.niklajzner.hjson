@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.73.0"
+	$version: "0.1.77.0"
 	name: "Niklajzner"
 	desc:
 		'''
@@ -12,12 +12,11 @@
 	
 	max_health: 46000.000
 	smoothing: 0.150
-	stability: 6.140
+	stability: 6.640
 	strength_tensile: 4.800
 	strength_compressive: 21.000
 	
 	mass: 5.800
-	density: 0.000
 	friction: 0.640
 	elasticity: 0.630
 	fall_damage_mult: 0.940
@@ -39,6 +38,8 @@
 			material: niklajzner
 			quantity: 3.240506
 		}
+		null
+		null
 		null
 	]
 	

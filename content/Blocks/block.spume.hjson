@@ -12,7 +12,7 @@
 	
 	max_health: 2000.000
 	smoothing: 0.150
-	stability: 0.900
+	stability: 1.400
 	
 	mass: 0.100
 	friction: 0.950

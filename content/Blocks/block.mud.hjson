@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.73.0"
+	$version: "0.1.77.0"
 	name: "Mud"
 	desc:
 		'''
@@ -12,12 +12,9 @@
 	
 	max_health: 6500.000
 	smoothing: 0.230
-	stability: 0.600
-	strength_tensile: 0.000
-	strength_compressive: 0.000
+	stability: 1.100
 	
 	mass: 3.000
-	density: 0.000
 	friction: 0.200
 	elasticity: 0.020
 	fall_damage_mult: 0.310
@@ -39,6 +36,8 @@
 			material: mud
 			quantity: 4.264179
 		}
+		null
+		null
 		null
 	]
 	

@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.63.5"
+	$version: "0.1.77.0"
 	name: "Plaster"
 	desc:
 		'''
@@ -12,13 +12,12 @@
 	
 	max_health: 24000.000
 	smoothing: 0.110
-	stability: 0.500
-	strength_tensile: 0.000
-	strength_compressive: 0.000
+	stability: 1.000
 	
 	mass: 5.000
 	friction: 0.900
 	elasticity: 0.600
+	fall_damage_mult: 1.000
 	collision_layer: none
 	collision_mask: none
 	
@@ -37,6 +36,8 @@
 			material: scrap.rubble
 			quantity: 0.100
 		}
+		null
+		null
 		null
 	]
 	

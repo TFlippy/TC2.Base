@@ -19,11 +19,11 @@
 	
 	max_health: 11500.000
 	smoothing: 0.170
-	stability: 0.500
+	stability: 2.200
 	strength_tensile: 1.100
 	strength_compressive: 7.000
 	
-	mass: 1.412
+	mass: 0.920
 	friction: 0.900
 	elasticity: 0.520
 	fall_damage_mult: 1.000

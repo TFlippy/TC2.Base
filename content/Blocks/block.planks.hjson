@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Planks"
 	desc:
 		'''
@@ -19,9 +19,9 @@
 	
 	max_health: 8000.000
 	smoothing: 0.178
-	stability: 1.160
-	strength_tensile: 11.000
-	strength_compressive: 1.200
+	stability: 0.730
+	strength_tensile: 3.000
+	strength_compressive: 0.600
 	
 	mass: 0.190
 	friction: 0.900

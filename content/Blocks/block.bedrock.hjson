@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.72.1"
+	$version: "0.1.77.0"
 	name: "Bedrock"
 	desc:
 		'''
@@ -12,12 +12,11 @@
 	
 	max_health: 18446740000000000000.000
 	smoothing: 0.250
-	stability: 7.400
+	stability: 25.000
 	strength_tensile: 7.000
 	strength_compressive: 100.000
 	
 	mass: 12.000
-	density: 0.000
 	friction: 0.850
 	elasticity: 0.410
 	fall_damage_mult: 1.350
@@ -35,6 +34,8 @@
 	
 	resources:
 	[
+		null
+		null
 		null
 		null
 	]

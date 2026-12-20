@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.67.2"
+	$version: "0.1.77.0"
 	name: "Gravel"
 	desc:
 		'''
@@ -12,12 +12,11 @@
 	
 	max_health: 5600.000
 	smoothing: 0.188
-	stability: 0.080
+	stability: 1.600
 	strength_tensile: 0.100
 	strength_compressive: 4.000
 	
 	mass: 2.850
-	density: 0.000
 	friction: 0.990
 	elasticity: 0.130
 	fall_damage_mult: 1.140
@@ -43,6 +42,8 @@
 			material: soil
 			quantity: 0.739028
 		}
+		null
+		null
 	]
 	
 	mappings:

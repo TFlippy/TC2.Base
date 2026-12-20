@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.77.0"
 	name: "Sheetmetal"
 	desc:
 		'''
@@ -19,7 +19,7 @@
 	
 	max_health: 7000.000
 	smoothing: 0.170
-	stability: 5.000
+	stability: 5.500
 	strength_tensile: 14.000
 	strength_compressive: 25.200
 	
