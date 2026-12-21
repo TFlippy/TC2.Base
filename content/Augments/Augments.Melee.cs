@@ -19,25 +19,24 @@ namespace TC2.Base
 					return !augments.HasAugment(handle);
 				},
 
-				can_add: static (ref Augment.Context context, in Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				can_add: static (ref context, in data, ref handle, augments) =>
 				{
 					return !augments.HasAugment(handle);
 				},
 
-				apply_0: static (ref Augment.Context context, ref Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
-				{
-					if (data.knockback == 0.00f)
-					{
-						data.knockback += 0.20f;
-					}
-
+				apply_0: static (ref context, ref data, ref handle, augments) =>
+				{			
+					data.knockback += (context.mass_new * 50.00f).Sqrt();
+					
 					switch (data.category)
 					{
 						case Melee.Category.Pointed:
 						{
-							data.knockback *= 1.35f;
+							data.knockback *= 1.45f;
+							data.knockback_speed *= 1.25f;
 							data.damage_base *= 1.10f;
 							data.damage_bonus *= 0.90f;
+							data.stun_multiplier *= 1.50f;
 						}
 						break;
 
@@ -46,6 +45,7 @@ namespace TC2.Base
 							data.knockback *= 1.20f;
 							data.damage_base *= 0.80f;
 							data.damage_bonus *= 0.90f;
+							data.stun_multiplier *= 1.20f;
 						}
 						break;
 
@@ -54,18 +54,20 @@ namespace TC2.Base
 							data.knockback *= 1.75f;
 							data.damage_base *= 1.10f;
 							data.damage_bonus *= 1.40f;
+							data.disarm_chance *= 1.40f;
+							data.stun_multiplier *= 1.25f;
 						}
 						break;
 					}
 
 					ref var body = ref context.GetComponent<Body.Data>();
-					if (!body.IsNull())
+					if (body.IsNotNull())
 					{
 						body.mass_multiplier *= 1.30f;
 					}
 				},
 
-				apply_1: static (ref Augment.Context context, ref Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				apply_1: static (ref context, ref data, ref handle, augments) =>
 				{
 					foreach (ref var requirement in context.requirements_new)
 					{
@@ -86,24 +88,26 @@ namespace TC2.Base
 				identifier: "melee.hooking",
 				category: "Melee",
 				name: "Hooking",
-				description: "Reverses the knockback by adding tiny hooks.",
+				description: "Reverses the knockback by adding tiny hooks, along with increasing disarm chance.",
 
 				can_add_simple: static (ref handle, augments) =>
 				{
 					return !augments.HasAugment(handle);
 				},
 
-				can_add: static (ref Augment.Context context, in Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				can_add: static (ref context, in data, ref handle, augments) =>
 				{
 					return !augments.HasAugment(handle);
 				},
 
-				apply_0: static (ref Augment.Context context, ref Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				apply_0: static (ref context, ref data, ref handle, augments) =>
 				{
 					data.knockback *= -0.75f;
+					data.disarm_chance += 0.02f;
+					data.disarm_chance *= 1.35f;
 				},
 
-				apply_1: static (ref Augment.Context context, ref Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				apply_1: static (ref context, ref data, ref handle, augments) =>
 				{
 					foreach (ref var requirement in context.requirements_new)
 					{
@@ -126,13 +130,14 @@ namespace TC2.Base
 				name: "Spiked",
 				description: "Attaches a large spike to the item, increasing its damage and making it functionally similar to a pickaxe.",
 
-				validate: static (ref Augment.Context context, in Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				validate: static (ref context, in data, ref handle, augments) =>
 				{
 					ref var offset = ref handle.GetData<Vector2>();
 
 					offset.Snap(0.125f, out offset);
-					offset.X = Maths.Clamp(offset.X, -0.50f, 0.50f);
-					offset.Y = Maths.Clamp(offset.Y, -0.50f, 0.50f);
+					offset.ClampRef(-0.50f, 0.50f);
+					// offset.X = Maths.Clamp(offset.X, -0.50f, 0.50f);
+					// offset.Y = Maths.Clamp(offset.Y, -0.50f, 0.50f);
 
 					return true;
 				},
@@ -142,12 +147,12 @@ namespace TC2.Base
 					return !augments.HasAugment(handle);
 				},
 
-				can_add: static (ref Augment.Context context, in Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				can_add: static (ref context, in data, ref handle, augments) =>
 				{
 					return !augments.HasAugment(handle) && data.category == Melee.Category.Blunt;
 				},
 
-				apply_0: static (ref Augment.Context context, ref Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				apply_0: static (ref context, ref data, ref handle, augments) =>
 				{
 					data.damage_type = Damage.Type.Pickaxe;
 					data.damage_base += 75.00f;
@@ -157,7 +162,7 @@ namespace TC2.Base
 				},
 
 #if CLIENT
-				draw_editor: static (ref Augment.Context context, in Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				draw_editor: static (ref context, in data, ref handle, augments) =>
 				{
 					ref var offset = ref handle.GetData<Vector2>();
 
@@ -170,14 +175,14 @@ namespace TC2.Base
 					return dirty;
 				},
 
-				generate_sprite: static (ref Augment.Context context, in Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments, ref DynamicTexture.Context draw) =>
+				generate_sprite: static (ref context, in data, ref handle, augments, ref draw) =>
 				{
 					ref var offset = ref handle.GetData<Vector2>();
 					draw.DrawSprite("augment.spike", Maths.Snap(data.hit_offset + offset, 0.125f), scale: new(1.00f, 1.00f), pivot: new(0.50f, 0.50f));
 				},
 #endif
 
-				apply_1: static (ref Augment.Context context, ref Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				apply_1: static (ref context, ref data, ref handle, augments) =>
 				{
 					context.requirements_new.Merge(Crafting.Requirement.Resource("steel.ingot", 0.25f).WithFlags(Crafting.Requirement.Flags.Prerequisite | Crafting.Requirement.Flags.Compact));
 				}
@@ -192,29 +197,70 @@ namespace TC2.Base
 
 				can_add_simple: static (ref handle, augments) =>
 				{
-					return augments.GetCount(handle) < 2;
+					return augments.GetCount(handle) < 2 && !augments.HasAugment("melee.shorter_handle");
 				},
 
-				can_add: static (ref Augment.Context context, in Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				can_add: static (ref context, in data, ref handle, augments) =>
 				{
 					if (data.flags.HasAny(Melee.Flags.No_Handle)) return false;
-					return augments.GetCount(handle) < 2;
+					return augments.GetCount(handle) < 2 && !augments.HasAugment("melee.shorter_handle");
 				},
 
-				apply_0: static (ref Augment.Context context, ref Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				apply_0: static (ref context, ref data, ref handle, augments) =>
 				{
 					data.max_distance *= 1.20f;
 					data.cooldown *= 1.10f;
 					data.damage_base *= 1.15f;
+					data.sound_pitch *= 0.97f;
+					data.thickness *= 1.02f;
 				},
 
-				apply_1: static (ref Augment.Context context, ref Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				apply_1: static (ref context, ref data, ref handle, augments) =>
 				{
 					foreach (ref var requirement in context.requirements_new)
 					{
 						if (requirement.type == Crafting.Requirement.Type.Resource)
 						{
 							requirement.amount *= 1.10f;
+						}
+					}
+				}
+			));
+
+			definitions.Add(Augment.Definition.New<Melee.Data>
+			(
+				identifier: "melee.shorter_handle",
+				category: "Melee",
+				name: "Shorter Handle",
+				description: "Shortens the handle of the weapon, increasing the swing speed at cost of lower reach and reduced damage.",
+
+				can_add_simple: static (ref handle, augments) =>
+				{
+					return augments.GetCount(handle) < 2 && !augments.HasAugment("melee.longer_handle");
+				},
+
+				can_add: static (ref context, in data, ref handle, augments) =>
+				{
+					if (data.flags.HasAny(Melee.Flags.No_Handle)) return false;
+					return augments.GetCount(handle) < 2 && !augments.HasAugment("melee.longer_handle");
+				},
+
+				apply_0: static (ref context, ref data, ref handle, augments) =>
+				{
+					data.max_distance *= 0.80f;
+					data.cooldown *= 0.90f;
+					data.damage_base *= 0.90f;
+					data.sound_pitch *= 1.08f;
+					data.thickness *= 0.97f;
+				},
+
+				apply_1: static (ref context, ref data, ref handle, augments) =>
+				{
+					foreach (ref var requirement in context.requirements_new)
+					{
+						if (requirement.type == Crafting.Requirement.Type.Resource)
+						{
+							requirement.amount *= 0.95f;
 						}
 					}
 				}
@@ -232,18 +278,18 @@ namespace TC2.Base
 					return augments.GetCount(handle) < 2;
 				},
 
-				can_add: static (ref Augment.Context context, in Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				can_add: static (ref context, in data, ref handle, augments) =>
 				{
 					return augments.GetCount(handle) < 2;
 				},
 
-				apply_0: static (ref Augment.Context context, ref Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				apply_0: static (ref context, ref data, ref handle, augments) =>
 				{
 					data.damage_bonus += data.damage_base * 0.50f;
 					data.damage_base *= 0.80f;
 				},
 
-				apply_1: static (ref Augment.Context context, ref Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				apply_1: static (ref context, ref data, ref handle, augments) =>
 				{
 					foreach (ref var requirement in context.requirements_new)
 					{
@@ -271,19 +317,19 @@ namespace TC2.Base
 					return augments.GetCount(handle) < 2;
 				},
 
-				can_add: static (ref Augment.Context context, in Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				can_add: static (ref context, in data, ref handle, augments) =>
 				{
 					if (data.damage_bonus <= 0.00f) return false;
 					return augments.GetCount(handle) < 2;
 				},
 
-				apply_0: static (ref Augment.Context context, ref Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				apply_0: static (ref context, ref data, ref handle, augments) =>
 				{
 					data.damage_base += data.damage_bonus * 0.50f;
 					data.damage_bonus *= 0.50f;
 				},
 
-				apply_1: static (ref Augment.Context context, ref Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				apply_1: static (ref context, ref data, ref handle, augments) =>
 				{
 					foreach (ref var requirement in context.requirements_new)
 					{
@@ -312,13 +358,13 @@ namespace TC2.Base
 					return augments.GetCount(handle) < 2;
 				},
 
-				can_add: static (ref Augment.Context context, in Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				can_add: static (ref context, in data, ref handle, augments) =>
 				{
 					if (data.category != Melee.Category.Blunt) return false;
 					return augments.GetCount(handle) < 2;
 				},
 
-				apply_0: static (ref Augment.Context context, ref Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				apply_0: static (ref context, ref data, ref handle, augments) =>
 				{
 					data.damage_base *= 0.80f;
 					data.damage_bonus *= 0.90f;
@@ -327,13 +373,13 @@ namespace TC2.Base
 					// TODO: This should reduce the weight as well
 
 					ref var body = ref context.GetComponent<Body.Data>();
-					if (!body.IsNull())
+					if (body.IsNotNull())
 					{
 						body.mass_multiplier *= 0.70f;
 					}
 				},
 
-				apply_1: static (ref Augment.Context context, ref Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				apply_1: static (ref context, ref data, ref handle, augments) =>
 				{
 					foreach (ref var requirement in context.requirements_new)
 					{
@@ -367,19 +413,19 @@ namespace TC2.Base
 					return augments.GetCount(handle) <= 3;
 				},
 
-				can_add: static (ref Augment.Context context, in Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				can_add: static (ref context, in data, ref handle, augments) =>
 				{
 					return augments.GetCount(handle) <= 3 && (data.category == Melee.Category.Bladed || data.category == Melee.Category.Pointed) && (data.yield > 0.00f && data.yield < 1.50f);
 				},
 
-				apply_0: static (ref Augment.Context context, ref Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				apply_0: static (ref context, ref data, ref handle, augments) =>
 				{
 					data.damage_base *= 0.90f;
 					data.damage_bonus *= 0.90f;
 					data.yield = Maths.Clamp(data.yield + 0.10f, 0.00f, 1.50f);
 				},
 
-				apply_1: static (ref Augment.Context context, ref Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				apply_1: static (ref context, ref data, ref handle, augments) =>
 				{
 					foreach (ref var requirement in context.requirements_new)
 					{
@@ -404,12 +450,12 @@ namespace TC2.Base
 					return !augments.HasAugment(handle);
 				},
 
-				can_add: static (ref Augment.Context context, in Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				can_add: static (ref context, in data, ref handle, augments) =>
 				{
 					return data.damage_base > 0.00f || data.damage_bonus > 0.00f;
 				},
 
-				finalize: static (ref Augment.Context context, ref Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				finalize: static (ref context, ref data, ref handle, augments) =>
 				{
 					data.damage_base = 0.00f;
 					data.damage_bonus = 0.00f;
@@ -417,7 +463,7 @@ namespace TC2.Base
 					return true;
 				},
 
-				apply_1: static (ref Augment.Context context, ref Melee.Data data, ref Augment.Handle handle, Span<Augment.Handle> augments) =>
+				apply_1: static (ref context, ref data, ref handle, augments) =>
 				{
 					foreach (ref var requirement in context.requirements_new)
 					{
