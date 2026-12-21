@@ -329,5 +329,14 @@
 			
 			yield: [0.922, 0.078]
 		}
+		construction:
+		{
+			h_material: scrap.copper
+			
+			flags: none
+			flags_product: waste
+			
+			yield: [0.712, 0.158]
+		}
 	}
 }

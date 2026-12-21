@@ -158,6 +158,7 @@ dormitory:
 {
 	flags: no_kit_selection, no_kit_requirements, nerf_money, region_only, no_gui
 	species: human
+	kit_default: default.checkpoint.00
 	
 	characters_capacity: 4
 	characters_initial_count: 1

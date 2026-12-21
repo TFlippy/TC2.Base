@@ -87,7 +87,7 @@ entrance.linkable:
 
 claimable:
 {
-	flags: no_menu
+	flags: allow_owner_unclaim
 }
 
 laboratory:
@@ -437,12 +437,13 @@ burner:
 
 	@sound.emitter:
 	{
+		file: refinery.loop.03
 		flags: start_muted
-		file: refinery.loop.04
-		volume: 1.000
-		pitch: 0.500
-		size: 0.700
-		size_max_modifier: 0.600
+		volume: 1.200
+		pitch: 0.750
+		offset: [0.250, -1.875]
+		size: 1.700
+		size_max_modifier: 0.520
 	}
 
 	@light:

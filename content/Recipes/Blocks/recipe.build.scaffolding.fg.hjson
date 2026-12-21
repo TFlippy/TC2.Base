@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.70.1"
+	$version: "0.1.77.0"
 	name: "Scaffolding"
 	desc:
 		'''
@@ -24,7 +24,7 @@
 		{
 			type: block
 			block: scaffolding
-			tile_flags: solid
+			tile_flags: solid, become_background_on_break
 			group: 0
 		}
 	]

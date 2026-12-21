@@ -148,6 +148,7 @@ dormitory:
 {
 	species: human
 	flags: no_kit_selection, no_kit_requirements, nerf_money, region_only, no_gui
+	kit_default: default.freight_yard.00
 	characters_capacity: 6
 	repopulate_interval: 900.000
 	repopulate_interval_extra: 300.000

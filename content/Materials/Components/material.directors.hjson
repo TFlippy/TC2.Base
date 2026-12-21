@@ -109,7 +109,7 @@
 			flags: none
 			flags_product: waste, residue
 			
-			yield: [0.617, 0.383]
+			yield: [0.627, 0.344]
 		}
 	}
 	
