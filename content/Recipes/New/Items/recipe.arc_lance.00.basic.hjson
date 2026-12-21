@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.71.1"
+	$version: "0.1.77.0"
 	name: "Arc Lance"
 	tips: []
 	
@@ -14,7 +14,7 @@
 			// Damage type used for discarding leftover resources.
 			discard_damage_type: sledgehammer
 			
-			ratio: 0.000
+			ratio: 0.136364
 			mass_base: 1.500
 			
 			options:
@@ -32,10 +32,52 @@
 							material: smirglum.plate
 							amount: 0.334211
 							snapping: 1.000
+							loss: 0.431
 							group: 0
 							flags: prerequisite
 						}
+						{
+							type: work
+							work: filing
+							amount: 250.000
+							amount_min: 80.000
+							difficulty: 14
+							step_max: 10
+							snapping: 5.000
+							falloff: 0.903
+							ratio: 0.769
+							group: 0
+							flags: simultaneous, conditional
+						}
+						{
+							type: work
+							work: metal.forming
+							amount: 420.000
+							amount_min: 180.000
+							difficulty: 15
+							step_max: 10
+							snapping: 5.000
+							falloff: 0.864
+							ratio: 0.769
+							group: 0
+							flags: simultaneous, conditional
+						}
 					]
+					
+					filter_tools:
+					{
+						require: hammer, file
+						include: hammer, cutters, pliers, file, chisel, knife, sandpaper, utensils
+					}
+					filter_infrastructure:
+					{
+						require: surface, hard_surface
+						include: anvil, table, chair, vise, rack, surface, dies, workbench
+					}
+					filter_environment:
+					{
+						include: workshop, stationary, illuminated, dry
+					}
 				}
 			]
 		}
@@ -48,7 +90,7 @@
 			// Damage type used for discarding leftover resources.
 			discard_damage_type: handsaw
 			
-			ratio: 0.000
+			ratio: 0.454545
 			mass_base: 5.000
 			
 			options:
@@ -65,6 +107,8 @@
 							type: resource
 							material: directors
 							amount: 1.000
+							snapping: 0.500
+							loss: 0.318
 							group: 0
 							flags: prerequisite
 						}
@@ -72,6 +116,7 @@
 							type: resource
 							material: pellet.electricity
 							amount: 2.000
+							snapping: 0.500
 							group: 0
 							flags: prerequisite
 						}
@@ -79,10 +124,30 @@
 							type: resource
 							material: machine_parts
 							amount: 1.500
+							snapping: 1.000
+							loss: 0.310
 							group: 0
 							flags: prerequisite
 						}
+						{
+							type: work
+							work: assembling
+							amount: 350.000
+							amount_min: 150.000
+							difficulty: 8
+							snapping: 5.000
+							falloff: 0.890
+							ratio: 0.851
+							group: 0
+							flags: conditional
+						}
 					]
+					
+					filter_tools:
+					{
+						require: screwdriver, wrench
+						include: pencil, ruler, hammer, cutters, saw, hand_drill, screwdriver, wrench, stapler, towel, tongs, pick, crowbar, knife
+					}
 				}
 			]
 		}
@@ -95,7 +160,7 @@
 			// Damage type used for discarding leftover resources.
 			discard_damage_type: axe
 			
-			ratio: 0.000
+			ratio: 0.181818
 			mass_base: 2.000
 			
 			options:
@@ -113,6 +178,7 @@
 							material: timber.maple
 							amount: 0.224235
 							snapping: 0.500
+							loss: 0.282
 							group: 0
 							flags: prerequisite
 						}
@@ -121,10 +187,28 @@
 							material: steel.frames
 							amount: 0.200
 							snapping: 0.100
+							loss: 0.333
 							group: 0
 							flags: prerequisite
 						}
+						{
+							type: work
+							work: woodworking
+							amount: 250.000
+							amount_min: 120.000
+							difficulty: 6
+							snapping: 5.000
+							falloff: 0.812
+							ratio: 0.784
+							group: 0
+							flags: conditional
+						}
 					]
+					
+					filter_tools:
+					{
+						include: hammer, saw, screwdriver, axe, file, chisel, knife, sandpaper
+					}
 				}
 			]
 		}
@@ -136,9 +220,6 @@
 			tags: none
 			// Damage type used for discarding leftover resources.
 			discard_damage_type: sledgehammer
-			
-			ratio: 0.000
-			mass_base: 0.000
 			
 			options:
 			[
@@ -201,11 +282,11 @@
 	]
 	
 	type: workshop
-	flags: blueprintable, debug, item, wip
+	flags: blueprintable, item, wip
 	tags: manual, crafting, basic, simple, medium, essence, weapon, woodworking, assembling, metalworking, military
 	hints: none
 	connotations: weapon, melee, interesting, decent, powerful, authority, painful, loud, funny, arcane, tech, scary
-	infrastructure: surface, workbench
+	infrastructure: vise, surface, hard_surface, workbench
 	infrastructure_exclude: none
 	
 	icon:
