@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.72.1"
+	$version: "0.1.77.0"
 	name: "Prdex"
 	desc:
 		'''
@@ -254,7 +254,7 @@
 						{
 							type: resource
 							material: hydrazine
-							amount: 0.783282
+							amount: 0.983282
 							snapping: 0.500
 							loss: 0.863
 							group: 1
@@ -263,8 +263,8 @@
 						{
 							type: work
 							work: synthesis
-							amount: 300.000
-							amount_min: 180.000
+							amount: 400.000
+							amount_min: 280.000
 							difficulty: 9
 							snapping: 5.000
 							falloff: 0.774
@@ -312,7 +312,7 @@
 							type: work
 							work: evaporation
 							amount: 250.000
-							amount_min: 110.000
+							amount_min: 180.000
 							difficulty: 7
 							snapping: 5.000
 							falloff: 0.709
@@ -326,8 +326,8 @@
 						{
 							type: resource
 							material: prdex
-							amount: 1.072563
-							amount_extra: 0.081372
+							amount: 0.772563
+							amount_extra: 0.381372
 							group: 0
 							ratio: 0.922
 							flags: primary, compact, scale_to_mass
