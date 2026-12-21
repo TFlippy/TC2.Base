@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.70.1"
+	$version: "0.1.77.0"
 	name: "Store"
 	desc:
 		'''
@@ -17,9 +17,6 @@
 			tags: none
 			// Damage type used for discarding leftover resources.
 			discard_damage_type: shovel
-			
-			ratio: 0.000
-			mass_base: 0.000
 			
 			options:
 			[
@@ -201,9 +198,6 @@
 			tags: none
 			// Damage type used for discarding leftover resources.
 			discard_damage_type: axe
-			
-			ratio: 0.000
-			mass_base: 0.000
 			
 			options:
 			[

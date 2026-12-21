@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.72.1"
+	$version: "0.1.77.0"
 	name: "Metalworks"
 	tips: []
 	
@@ -314,7 +314,7 @@
 	color_frame: "0xffff5f11"
 	color_button: "0xff9dd80f"
 	button_name: "Build"
-	rank: -500.000
+	rank: -518.000
 	
 	min: 1
 	max: 1

@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.66.1"
+	$version: "0.1.77.0"
 	name: "Construction Yard"
 	tips: []
 	
@@ -13,9 +13,6 @@
 			tags: none
 			// Damage type used for discarding leftover resources.
 			discard_damage_type: shovel
-			
-			ratio: 0.000
-			mass_base: 0.000
 			
 			options:
 			[
@@ -222,7 +219,7 @@
 	color_frame: "0xffffa200"
 	color_button: "0xff9dd80f"
 	button_name: "Build"
-	rank: -16.000
+	rank: 6.000
 	frame_size: [176.000, 144.000]
 	
 	min: 1

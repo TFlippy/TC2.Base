@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.74.0"
+	$version: "0.1.77.0"
 	name: "Engineering Laboratory"
 	tips: []
 	
@@ -295,7 +295,7 @@
 	]
 	
 	type: buildings
-	flags: no_amount_multiplier, blueprintable, debug, disabled, construction, building, ignore_tools, ignore_equipment, ignore_machinery, ignore_environment, wip, no_cancel, auto_complete
+	flags: no_amount_multiplier, blueprintable, construction, building, ignore_tools, ignore_equipment, ignore_machinery, ignore_environment, wip, no_cancel, auto_complete
 	tags: complex, large, metalworking, engineering, architecture, construction
 	hints: none
 	connotations: none
@@ -311,7 +311,7 @@
 		size: [56, 48]
 	}
 	
-	color_frame: "0xffaeb59a"
+	color_frame: "0xffffa200"
 	color_button: "0xff9dd80f"
 	button_name: "Build"
 	rank: -610.000
