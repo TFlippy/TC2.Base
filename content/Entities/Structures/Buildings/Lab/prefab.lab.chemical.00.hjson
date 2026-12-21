@@ -1,7 +1,7 @@
-$name: "Chemical Laboratory"
+$name: "Alchemistry Laboratory"
 $desc:
 	'''
-	TODO: Desc
+	Building used for performing more advanced alchemistry that requires proper laboratory environment and instruments.
 	'''
 $tags: []
 
@@ -103,38 +103,35 @@ laboratory:
 
 shop:
 {
-	name: "Chemical Laboratory"
-	
 	tags_filter:
 	{
-		require: manual, alchemistry
-		include: explosive, alchemistry, medical, research, science, smelting
-		exclude: large, furniture, organic, agriculture, blacksmithing, cooking, salvaging, social, gathering
+		include: essence, agriculture, cooking, alchemistry, medical, research, science, biology, smelting, fermenting, refining, separation, messy, explosive, dangerous
+		exclude: large, tool, vehicle, furniture, blacksmithing, architecture, smelting
 	}
 	
-	tools: pencil, paper, ruler, hammer, cutters, screwdriver, spanner, pliers, tweezers, magnifying_glass, bucket, paintbrush, syringe, stapler, towel, spatula, tongs, pick, knife
-	machinery: centrifuge, heater, blender, mixer, vacuum_pump
-	infrastructure: spigot, cauldron, oven, lab_glassware, pressure_cooker, dishes, bottle, barrel, table, chair, rack
-	environment: indoor, workshop, stationary, clean, scary
-	recipe_type: workshop
+	tools: pencil, paper, ruler, hammer, cutters, screwdriver, pliers, tweezers, magnifying_glass, bucket, paintbrush, syringe, stapler, towel, spatula, tongs, pick, knife, scissors, ladle, calculator, utensils
+	infrastructure: spigot, cauldron, lab_glassware, pressure_cooker, dishes, bottle, barrel, table, chair, rack, cage, bucket, surface, hard_surface, liquid_container, heater, burner, blender, stove, fermenter, still, smokestack, condenser, essence_emitter, filter, pump, structure, kitchen, building, workbench
+	environment: indoor, workshop, stationary, clean, scary, fireproof, sturdy, cramped, waterproof, kitchen, building
+	connotations: none
 	
 	flags: embed_gui
 	menu_columns: 4
-	blueprints_capacity: 10
-	amount_multiplier: 1.000
-	step_multiplier: 1.000
+	recipe_type: workshop
 	
-	offset_spawn: [0.000, 0.000]
+	offset_spawn: [-0.375, 0.625]
+	
+	name: "Alchemistry Laboratory"
 }
 
 crafter:
 {
+	flags: no_gui
 	tools: pencil, paper, ruler, spanner, pliers, tweezers, magnifying_glass, bucket, paintbrush, syringe, towel, spatula, tongs, knife
 	machinery: heater
 	infrastructure: spigot, cauldron, oven, lab_glassware, pressure_cooker, dishes, bottle, barrel, table, chair, rack
 	environment: workshop, stationary, clean, reinforced
-	temperature_max: 800.000
-	pressure_max: 10.000
+	temperature_max: 1000.000
+	pressure_max: 20.000
 
 	@inventory8:
 	{
@@ -153,7 +150,7 @@ crafter:
 
 workshop:
 {
-	orders_capacity: 4
+	orders_capacity: 3
 	h_sound_order_complete: effect.bell.ring.01
 
 	@inventory8:
@@ -395,6 +392,7 @@ animated.renderer|"intake":
 air.vent|"exhaust":
 {
 	type: exhaust
+	flags: no_gui
 	offset: [0.375, -3.500]
 	rotation: -1.571
 	cross_section: 0.100
@@ -403,6 +401,7 @@ air.vent|"exhaust":
 air.vent|"intake":
 {
 	type: intake
+	flags: no_gui
 	offset: [2.000, -0.875]
 	rotation: 1.571
 	cross_section: 0.150
@@ -415,11 +414,10 @@ air.container:
 
 burner:
 {
-	flags: none
+	flags: show_misc
 	type: liquid
 	area_fuel: 0.800
 	area_aux: 0.007854
-	pressure_max: 8.000
 	temperature_max: 2200.000
 	insulation: 0.450
 
