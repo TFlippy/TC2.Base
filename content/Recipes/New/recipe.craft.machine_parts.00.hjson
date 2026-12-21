@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.72.1"
+	$version: "0.1.77.0"
 	name: "Machine Parts"
 	desc:
 		'''
@@ -50,8 +50,8 @@
 							material: steel.frames
 							amount: 0.500
 							snapping: 0.100
-							falloff: 0.972
-							loss: 1.000
+							falloff: 0.974
+							loss: 0.965
 							ratio: 1.000
 							group: 0
 							flags: prerequisite
@@ -61,7 +61,8 @@
 							material: scrap.machine
 							amount: 1.500
 							snapping: 0.100
-							loss: 1.000
+							falloff: 1.050
+							loss: 0.894
 							ratio: 1.000
 							group: 0
 							flags: prerequisite
@@ -69,14 +70,15 @@
 						{
 							type: work
 							work: search.components
-							amount: 120.000
-							amount_min: 170.000
+							amount: 28.000
+							amount_min: 30.000
 							difficulty: 6
+							step_max: 15
 							snapping: 5.000
-							falloff: 0.741
-							ratio: 0.141
+							falloff: 1.186
+							ratio: 0.302
 							group: 0
-							flags: conditional
+							flags: stepped, conditional
 						}
 						{
 							type: work
@@ -84,11 +86,12 @@
 							amount: 75.000
 							amount_min: 50.000
 							difficulty: 7
+							step_max: 10
 							snapping: 5.000
-							falloff: 0.870
-							ratio: 0.133
+							falloff: 0.878
+							ratio: 0.161
 							group: 1
-							flags: simultaneous, conditional
+							flags: stepped, simultaneous, conditional
 						}
 						{
 							type: work
@@ -96,11 +99,25 @@
 							amount: 80.000
 							amount_min: 40.000
 							difficulty: 6
+							step_max: 20
 							snapping: 5.000
-							falloff: 0.924
-							ratio: 0.122
+							falloff: 0.943
+							ratio: 0.118
 							group: 1
-							flags: simultaneous, conditional
+							flags: stepped, simultaneous, conditional
+						}
+						{
+							type: work
+							work: assembling
+							amount: 50.000
+							amount_min: 20.000
+							difficulty: 7
+							step_max: 25
+							snapping: 5.000
+							falloff: 1.010
+							ratio: 0.345
+							group: 2
+							flags: stepped, simultaneous, conditional
 						}
 					]
 					
@@ -110,27 +127,27 @@
 							type: resource
 							material: machine_parts
 							amount: 1.395
-							amount_extra: 0.574
+							amount_extra: 0.614
 							snapping: 0.100
 							group: 0
-							ratio: 0.808
+							ratio: 0.745
 							flags: primary, compact, scale_to_mass
 						}
 						{
 							type: resource
 							material: scrap.machine
-							amount: 0.445
+							amount: 0.397
 							amount_extra: 0.3084
 							snapping: 0.100
 							group: 0
-							ratio: 0.882
+							ratio: 0.776
 							flags: residue, secondary, scale_to_mass
 						}
 						{
 							type: resource
 							material: scrap.arcane
 							amount: 0.445
-							amount_extra: 0.3084
+							amount_extra: 0.3104
 							snapping: 0.100
 							group: 0
 							chance: 0.745

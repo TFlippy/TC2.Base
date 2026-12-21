@@ -1,6 +1,5 @@
 ﻿{
-	$region_id: 0
-	$version: "0.1.72.1"
+	$version: "0.1.77.0"
 	name: "NS-Nitroglycerine"
 	desc:
 		'''
@@ -48,7 +47,7 @@
 							material: nitrosugar
 							amount: 1.000
 							snapping: 1.000
-							loss: 0.984
+							loss: 1.000
 							ratio: 1.000
 							group: 0
 							flags: argument, primary, prerequisite
@@ -56,10 +55,10 @@
 						{
 							type: resource
 							material: alcohol
-							amount: 1.299405
+							amount: 0.74881
 							snapping: 0.500
-							falloff: 0.958
-							loss: 0.122
+							falloff: 0.796
+							loss: 0.608
 							ratio: 1.000
 							group: 0
 							flags: prerequisite
@@ -105,10 +104,10 @@
 							type: resource
 							material: nitroglycerine
 							amount: 0.408
-							amount_extra: 0.130
+							amount_extra: 0.083
 							snapping: 0.010
 							group: 0
-							ratio: 0.251
+							ratio: 0.337
 							flags: primary, compact, scale_to_mass
 						}
 					]

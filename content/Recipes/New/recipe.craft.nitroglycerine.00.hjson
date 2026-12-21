@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.72.1"
+	$version: "0.1.77.0"
 	name: "Hornet-Nitroglycerine"
 	desc:
 		'''
@@ -62,7 +62,7 @@
 							amount: 0.588691
 							snapping: 0.100
 							falloff: 0.971
-							loss: 0.231
+							loss: 0.612
 							ratio: 1.000
 							group: 0
 							flags: prerequisite
@@ -100,7 +100,7 @@
 							amount_extra: 0.2293
 							snapping: 0.100
 							group: 0
-							ratio: 0.071
+							ratio: 0.086
 							flags: residue, byproduct, scale_to_mass
 						}
 					]
@@ -159,7 +159,7 @@
 							material: sulfuric_acid
 							amount: 1.170732
 							snapping: 0.100
-							loss: 0.824
+							loss: 0.980
 							ratio: 1.000
 							group: 0
 							flags: prerequisite
@@ -205,7 +205,7 @@
 							step_max: 10
 							snapping: 5.000
 							falloff: 0.929
-							ratio: 0.318
+							ratio: 0.345
 							group: 1
 							flags: stepped, simultaneous, primary, conditional
 						}
@@ -230,7 +230,7 @@
 							amount_extra: 0.2293
 							snapping: 0.100
 							group: 0
-							ratio: 0.353
+							ratio: 0.467
 							flags: residue, byproduct, scale_to_mass
 						}
 						{
