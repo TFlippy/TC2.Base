@@ -39,7 +39,7 @@ animated.renderer:
 	{
 		texture: "planter.00"
 	}
-	offset: [0.000, -1.125]
+	offset: [0.000, -1.000]
 	z: -100.000
 }
 

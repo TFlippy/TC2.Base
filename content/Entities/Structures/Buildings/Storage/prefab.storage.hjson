@@ -28,7 +28,7 @@ body:
 
 health:
 {
-	max: 42000.000
+	max: 55000.000
 }
 
 animated.renderer:
