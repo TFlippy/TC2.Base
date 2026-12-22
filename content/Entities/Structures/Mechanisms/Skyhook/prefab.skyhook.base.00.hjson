@@ -265,7 +265,7 @@ personnel:
 {
 	joint.base:
 	{
-		offset_a: [0.000, -3.000]
+		offset_a: [0.250, 1.625]
 		z: 0.000
 		max_force: 500000.000
 		max_torque: 20000.000
