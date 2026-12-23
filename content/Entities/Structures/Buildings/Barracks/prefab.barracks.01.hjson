@@ -217,7 +217,7 @@ squad:
 {
 	max_size: 2
 	flags: no_unit_remove
-	movement_flags: hold, open_doors
+	movement_flags: open_doors
 	combat_flags: attack_visible, attack_when_hit, cover, flee, defend, form_groups, assist_work
 }
 

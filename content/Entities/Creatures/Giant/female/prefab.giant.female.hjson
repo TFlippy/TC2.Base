@@ -212,8 +212,8 @@ ai.movement:
 
 ai.behavior:
 {
-	movement_flags: hold, open_doors
-	combat_flags: attack_visible, attack_when_hit, cover, flee, defend, chase, charge, prefer_ranged
+	movement_flags: open_doors
+	combat_flags: attack_visible, attack_when_hit, cover, flee, chase, charge, prefer_ranged
 }
 
 ai.search:

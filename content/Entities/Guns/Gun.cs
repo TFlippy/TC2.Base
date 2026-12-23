@@ -2135,7 +2135,8 @@ namespace TC2.Base.Components
 
 		[ISystem.Add(ISystem.Mode.Single, ISystem.Scope.Region)]
 		[ISystem.VeryLateUpdate(ISystem.Mode.Single, ISystem.Scope.Region, interval: 0.50f)]
-		public static void UpdateHoldable([Source.Owned] in Gun.Data gun, [Source.Owned] in Gun.State gun_state, [Source.Owned] ref Holdable.Data holdable, [Source.Owned] ref Body.Data body)
+		public static void UpdateHoldable([Source.Owned] in Gun.Data gun, [Source.Owned] in Gun.State gun_state, 
+		[Source.Owned] ref Holdable.Data holdable, [Source.Owned] ref Body.Data body)
 		{
 			holdable.hints.AddFlag(NPC.ItemHints.Weapon | NPC.ItemHints.Gun | NPC.ItemHints.Ranged);
 			holdable.hints.SetFlag(NPC.ItemHints.No_Ammo, gun_state.hints.HasAny(Gun.Hints.No_Ammo));
@@ -2148,7 +2149,8 @@ namespace TC2.Base.Components
 			}
 			else
 			{
-				holdable.hints.RemoveFlag(NPC.ItemHints.Usable | NPC.ItemHints.Weapon | NPC.ItemHints.Ranged | NPC.ItemHints.Long_Range | NPC.ItemHints.Short_Range);
+				holdable.hints.RemoveFlag(NPC.ItemHints.Ranged | NPC.ItemHints.Long_Range | NPC.ItemHints.Short_Range);
+				holdable.hints.SetFlag(NPC.ItemHints.Usable, holdable.hints.HasAny(NPC.ItemHints.Melee)); // guns that have melee are still usable
 				//App.WriteValue(holdable.hints);
 			}
 

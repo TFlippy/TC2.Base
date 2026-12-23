@@ -237,8 +237,8 @@ ai.movement:
 
 ai.behavior:
 {
-	movement_flags: hold, open_doors
-	combat_flags: attack_visible, attack_when_hit, cover, flee, defend, form_groups, prefer_ranged
+	movement_flags: open_doors
+	combat_flags: attack_visible, attack_when_hit, cover, flee, form_groups, prefer_ranged
 }
 
 ai.search:
@@ -250,10 +250,10 @@ ai.gunner:
 {
 	aim_min_dot: 0.992
 	aim_speed_mult: 2.300
-	aim_time_mult: 1.000
+	aim_time_mult: 0.500
 
-	attack_distance: 30.000
-	cover_distance_offset: 4.000
+	attack_distance: 40.000
+	cover_distance_offset: 14.000
 
 	attack_cooldown: 1.000
 	attack_burst_time: 1.700
@@ -267,7 +267,7 @@ ai.gunner.state:
 npc:
 {
 	pain_modifier: 1.000
-	min_consciousness: 0.250
+	min_consciousness: 0.300
 	avoid_distance_base: [1.000, 0.000]
 	idle_distance_base: [1.500, 1.500]
 

@@ -113,7 +113,7 @@ npc:
 	wander_interval_extra: 2.500
 	
 	pain_modifier: 0.500
-	min_consciousness: 0.500
+	min_consciousness: 0.200
 }
 
 animal:
