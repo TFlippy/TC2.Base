@@ -126,7 +126,7 @@ namespace TC2.Base.Components
 						foreach (var arbiter in body.GetArbiters())
 						{
 							var h_faction_arbiter = arbiter.GetFaction();
-							if (h_faction_arbiter.IsFriendlyTo(h_faction))
+							if (h_faction_arbiter.CanAccess(h_faction))
 							{
 								//App.WriteLine("open");
 								door.Open(ent_door, ref body, ref ent_door.GetTrait<Body.Data, Shape.Box>(), ref ent_door.GetTransform(), ref ent_door.GetComponent<Animated.Renderer.Data>());
@@ -213,10 +213,19 @@ namespace TC2.Base.Components
 		[Source.Owned] ref Door.Data door, [Source.Owned] ref Interactable.Data interactable,
 		[Source.Owned] ref Body.Data body, [Source.Owned, Pair.Component<Body.Data>] ref Shape.Box shape, [Source.Owned, Optional] in Faction.Data faction)
 		{
-			var is_same_faction = faction.id == 0 | (ev.faction_id == faction.id);
+			//var is_same_faction = faction.id == 0 | (ev.faction_id == faction.id);
+			var is_same_faction = ev.faction_id.CanAccess(faction.id);
 			//App.WriteValue((is_same_faction, door.flags, ev.faction_id, faction.id, ev.ent_interactor, ev.IsAligned(8)));
 
-			if (is_same_faction && door.flags.HasAny(Door.Flags.Lockable) && ev.control.keyboard.GetKey(Keyboard.Key.LeftShift))
+			if (door.flags.HasAny(Flags.Automatic) && !is_same_faction)
+			{
+				Sound.Play(ref region, door.sound_stuck, transform.position, volume: 0.70f, pitch: random.NextFloatRange(0.95f, 1.05f), priority: 0.40f, dist_multiplier: 0.60f);
+				WorldNotification.Push(ref region, "* Closed *"u8, 0xffff0000, transform.position);
+
+				return;
+			}
+
+			if (ev.control.keyboard.GetKey(Keyboard.Key.LeftShift) && is_same_faction && door.flags.HasAny(Door.Flags.Lockable))
 			{
 				if (door.flags.HasNone(Door.Flags.Open) && is_same_faction)
 				{
@@ -243,6 +252,7 @@ namespace TC2.Base.Components
 				if (door.flags.HasAll(Door.Flags.Lockable | Door.Flags.Locked) && (!is_same_faction || faction.id == 0))
 				{
 					Sound.Play(ref region, door.sound_locked, transform.position, volume: 0.70f, pitch: random.NextFloatRange(0.95f, 1.05f), priority: 0.40f, dist_multiplier: 0.60f);
+					Shake.Emit(ref region, transform.position, 0.40f, 0.40f, 8.00f);
 					WorldNotification.Push(ref region, "* Locked *"u8, 0xffff0000, transform.position);
 				}
 				else
@@ -262,9 +272,9 @@ namespace TC2.Base.Components
 						require: Physics.Layer.Dynamic,
 						exclude: Physics.Layer.World | Physics.Layer.Building | Physics.Layer.Door | Physics.Layer.Gas | Physics.Layer.Essence | Physics.Layer.Fire | Physics.Layer.Water | Physics.Layer.Static))
 						{
-							WorldNotification.Push(ref region, "* DOOR STUCK! *"u8, 0xffff0000, transform.position);
 							Sound.Play(ref region, door.sound_stuck, transform.position, volume: 1.00f, pitch: random.NextFloatRange(0.95f, 1.05f), priority: 0.40f, dist_multiplier: 0.75f);
-							Shake.Emit(ref region, transform.position, 0.30f, 0.30f, 6.00f);
+							Shake.Emit(ref region, transform.position, 0.40f, 0.40f, 8.00f);
+							WorldNotification.Push(ref region, "* DOOR STUCK! *"u8, 0xffff0000, transform.position);
 
 							foreach (ref var result in results)
 							{
@@ -287,8 +297,8 @@ namespace TC2.Base.Components
 					{
 						if (door.flags.HasAny(Door.Flags.Giant_Only) & ev.self_hints.HasNone(NPC.SelfHints.Is_Giant))
 						{
-							WorldNotification.Push(ref region, "* TOO SMALL! *"u8, 0xffff0000, transform.position);
 							Sound.Play(ref region, door.sound_stuck, transform.position, volume: 1.00f, pitch: random.NextFloatExtra(1.25f, 0.35f), priority: 0.32f, dist_multiplier: 0.60f);
+							WorldNotification.Push(ref region, "* TOO SMALL! *"u8, 0xffff0000, transform.position);
 
 							stuck = true;
 						}
@@ -300,50 +310,6 @@ namespace TC2.Base.Components
 
 						if (is_open) door.Close(ent_door: entity, body: ref body, shape: ref shape, transform: in transform, renderer: ref renderer);
 						else door.Open(ent_door: entity, body: ref body, shape: ref shape, transform: in transform, renderer: ref renderer, pos_mouse: ev.control.mouse.position);
-
-						//if (door.flags.HasAny(Door.Flags.Open))
-						//{
-						//	shape.mask.RemoveFlag(Physics.Layer.Solid);
-						//	shape.layer.RemoveFlag(Physics.Layer.Solid);
-
-						//	var delta = (ev.control.mouse.position - transform.position);
-						//	var sign = 1.00f;
-
-						//	if (door.flags.HasAny(Door.Flags.Bidirectional))
-						//	{
-						//		sign = (float)((door.direction == Direction.Horizontal ? delta.X : delta.Y) < Maths.epsilon ? -1.00f : 1.00f);
-						//	}
-
-						//	var scale = door.direction == Direction.Horizontal ? new Vector2(sign, 1.00f) : new Vector2(1.00f, sign);
-
-						//	shape.size = door.size_open;
-						//	shape.offset = door.offset_open * scale;
-
-						//	renderer.scale = scale;
-						//	//renderer.sprite.frame.X = 4;
-						//	renderer.z = -200;
-
-						//	Sound.Play(ref region, door.sound_open, transform.position, volume: 1.00f, pitch: random.NextFloatRange(0.95f, 1.05f), priority: 0.40f);
-						//}
-						//else
-						//{
-						//	shape.mask.AddFlag(Physics.Layer.Solid);
-						//	shape.layer.AddFlag(Physics.Layer.Solid);
-
-						//	shape.size = door.size_closed;
-						//	shape.offset = door.offset_closed;
-
-						//	//renderer.sprite.frame.X = 0;
-						//	renderer.z = 100.00f;
-
-						//	Sound.Play(ref region, door.sound_close, transform.position, volume: 1.00f, pitch: random.NextFloatRange(0.95f, 1.05f), priority: 0.40f);
-						//}
-
-						//body.MarkDirty();
-
-						//door.Sync(entity);
-						//renderer.Sync(entity);
-						//shape.Sync<Shape.Box, Body.Data>(entity);
 					}
 				}
 			}

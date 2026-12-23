@@ -11,7 +11,7 @@ body:
 	flags: none
 	tags: thin, solid, angular, simple, lightweight
 	
-	fall_damage_multiplier: 3.500
+	fall_damage_multiplier: 2.000
 
 	@shape.box:
 	{
@@ -50,7 +50,7 @@ armor:
 	knockback_modifier: 1.300
 	pain_modifier: 0.000
 
-	material_type: metal_frame
+	material_type: metal
 	flags: no_damage_type_conversion
 }
 
@@ -58,7 +58,8 @@ animated.renderer:
 {
 	sprite:
 	{
-		texture: "door.auto.00"
+		texture: door.auto.00
+		mask: door.auto.00.mask
 		count: 4
 		size: [8, 32]
 	}
@@ -78,7 +79,7 @@ faction:
 
 claimable:
 {
-	flags: no_menu, enable_wololo
+	flags: no_menu
 }
 
 interactable:
@@ -95,8 +96,12 @@ transform:
 
 door:
 {
-	sound_open: gun.reload.arcane.03
-	sound_close: gun.reload.arcane.02
+	sound_open: arcane_infuser.off.00
+	sound_close: arcane_infuser.on.00
+	sound_lock: item.click.03
+	sound_unlock: item.click.04
+	sound_locked: metal.place.01
+	sound_stuck: metal.place.01
 	flags: lockable, automatic
 	frame_open: 3
 	size_open: [0.500, 3.000]
@@ -105,5 +110,14 @@ door:
 	offset_closed: [-0.0625, 0.000]
 	fps_close: 3
 	fps_open: 4
-	autoclose_delay: 1.300
+	autoclose_delay: 1.000
+
+	@light:
+	{
+		color: [0.000, 1.000, 0.800, 2.000]
+		offset: [-0.125, -1.250]
+		scale: [4.000, 3.000]
+		intensity: 1.000
+		texture: light.circle.04
+	}
 }
