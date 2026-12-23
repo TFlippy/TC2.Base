@@ -30,6 +30,7 @@
 							amount: 500.000
 							snapping: 1.000
 							group: 0
+							flags: compact, primary, prerequisite
 						}
 						{
 							type: work
@@ -56,6 +57,7 @@
 							amount: 750.000
 							snapping: 1.000
 							group: 0
+							flags: compact, primary, prerequisite
 						}
 						{
 							type: work
@@ -91,6 +93,7 @@
 							amount: 250.000
 							snapping: 1.000
 							group: 0
+							flags: compact, primary, prerequisite
 						}
 						{
 							type: work
@@ -107,6 +110,7 @@
 							amount: 100.000
 							snapping: 1.000
 							group: 1
+							flags: compact, prerequisite
 						}
 						{
 							type: work
@@ -133,6 +137,7 @@
 							amount: 175.000
 							snapping: 1.000
 							group: 0
+							flags: compact, primary, prerequisite
 						}
 						{
 							type: work
@@ -149,6 +154,7 @@
 							amount: 35.000
 							snapping: 1.000
 							group: 1
+							flags: compact, prerequisite
 						}
 						{
 							type: resource
@@ -156,6 +162,7 @@
 							amount: 50.000
 							snapping: 1.000
 							group: 1
+							flags: compact, prerequisite
 						}
 						{
 							type: work

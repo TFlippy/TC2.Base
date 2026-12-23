@@ -39,7 +39,7 @@
 							amount: 380.000
 							loss: 0.039
 							group: 0
-							flags: compact, primary
+							flags: compact, primary, prerequisite
 						}
 						{
 							type: work
@@ -66,7 +66,7 @@
 							amount: 305.000
 							loss: 0.071
 							group: 0
-							flags: compact
+							flags: compact, primary, prerequisite
 						}
 						{
 							type: resource
@@ -74,7 +74,7 @@
 							amount: 40.000
 							loss: 0.071
 							group: 0
-							flags: compact
+							flags: compact, prerequisite
 						}
 						{
 							type: work
@@ -110,7 +110,7 @@
 							amount: 240.000
 							loss: 0.020
 							group: 0
-							flags: compact
+							flags: compact, primary, prerequisite
 						}
 						{
 							type: resource
@@ -118,7 +118,7 @@
 							amount: 80.000
 							loss: 0.059
 							group: 0
-							flags: compact
+							flags: compact, prerequisite
 						}
 						{
 							type: work
@@ -154,7 +154,7 @@
 							amount: 280.000
 							loss: 0.020
 							group: 0
-							flags: compact
+							flags: compact, primary, prerequisite
 						}
 						{
 							type: resource
@@ -162,7 +162,7 @@
 							amount: 95.000
 							loss: 0.059
 							group: 0
-							flags: compact
+							flags: compact, prerequisite
 						}
 						{
 							type: work

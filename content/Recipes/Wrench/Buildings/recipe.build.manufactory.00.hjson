@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.72.1"
+	$version: "0.1.77.0"
 	name: "Manufactory"
 	tips: []
 	
@@ -30,7 +30,7 @@
 							amount: 880.000
 							loss: 0.039
 							group: 0
-							flags: compact, primary
+							flags: compact, primary, prerequisite
 						}
 						{
 							type: work
@@ -57,7 +57,7 @@
 							amount: 735.000
 							loss: 0.071
 							group: 0
-							flags: compact
+							flags: compact, primary, prerequisite
 						}
 						{
 							type: resource
@@ -65,7 +65,7 @@
 							amount: 60.000
 							loss: 0.071
 							group: 0
-							flags: compact
+							flags: compact, prerequisite
 						}
 						{
 							type: work
@@ -101,7 +101,7 @@
 							amount: 540.000
 							loss: 0.020
 							group: 0
-							flags: compact
+							flags: compact, primary, prerequisite
 						}
 						{
 							type: resource
@@ -109,7 +109,7 @@
 							amount: 180.000
 							loss: 0.059
 							group: 0
-							flags: compact
+							flags: compact, prerequisite
 						}
 						{
 							type: work
@@ -145,7 +145,7 @@
 							amount: 670.000
 							loss: 0.020
 							group: 0
-							flags: compact
+							flags: compact, primary, prerequisite
 						}
 						{
 							type: resource
@@ -153,7 +153,7 @@
 							amount: 215.000
 							loss: 0.059
 							group: 0
-							flags: compact
+							flags: compact, prerequisite
 						}
 						{
 							type: work

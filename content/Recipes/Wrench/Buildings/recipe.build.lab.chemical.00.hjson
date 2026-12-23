@@ -29,7 +29,7 @@
 							material: gravel
 							amount: 880.000
 							group: 0
-							flags: compact, primary
+							flags: compact, primary, prerequisite
 						}
 						{
 							type: work
@@ -55,7 +55,7 @@
 							material: soil
 							amount: 735.000
 							group: 0
-							flags: compact
+							flags: compact, primary, prerequisite
 						}
 						{
 							type: resource
@@ -63,7 +63,7 @@
 							amount: 60.000
 							loss: 0.329
 							group: 0
-							flags: compact
+							flags: compact, prerequisite
 						}
 						{
 							type: work
@@ -99,14 +99,14 @@
 							material: scrap.rubble
 							amount: 540.000
 							group: 0
-							flags: compact
+							flags: compact, primary, prerequisite
 						}
 						{
 							type: resource
 							material: soil
 							amount: 180.000
 							group: 0
-							flags: compact
+							flags: compact, prerequisite
 						}
 						{
 							type: work
@@ -141,14 +141,14 @@
 							material: scrap.concrete
 							amount: 670.000
 							group: 0
-							flags: compact
+							flags: compact, primary, prerequisite
 						}
 						{
 							type: resource
 							material: gravel
 							amount: 215.000
 							group: 0
-							flags: compact
+							flags: compact, prerequisite
 						}
 						{
 							type: work
