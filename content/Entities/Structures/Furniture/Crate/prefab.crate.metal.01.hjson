@@ -67,7 +67,7 @@ faction:
 storage:
 {
 	flags: allow_auto_store
-	auto_store_size: [4, 3]
+	auto_store_size: [5, 4]
 
 	@inventory16:
 	{

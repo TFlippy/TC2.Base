@@ -55,7 +55,7 @@ transform:
 storage:
 {
 	flags: allow_auto_store
-	auto_store_size: [4, 3]
+	auto_store_size: [5, 3]
 
 	@inventory8:
 	{
