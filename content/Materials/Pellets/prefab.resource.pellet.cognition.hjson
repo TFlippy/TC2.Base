@@ -59,7 +59,7 @@ essence.container:
 	rate_speed: 0.900
 	stability: 0.980
 	health_threshold: 0.900
-	glow_modifier: 2.500
+	glow_modifier: 3.500
 	heat_modifier: 0.310
 	flags: constant_glow, constant_heat
 	emit_type: ambient
@@ -67,7 +67,7 @@ essence.container:
 	@light:
 	{
 		offset: [0.000, 0.250]
-		scale: [32.000, 28.000]
+		scale: [7.000, 11.000]
 		texture: light.circle.04
 	}
 
@@ -127,4 +127,20 @@ norotate:
 	multiplier: 3.500
 	mass_multiplier: 3.500
 	flags: no_share
+}
+
+sky:
+{
+	handle: essence.cognition.00
+	radius_min: 3.000
+	radius_max: 4.000
+	weight: 100.000
+}
+
+soundscape:
+{
+	handle: essence.cognition.00
+	radius_min: 3.000
+	radius_max: 4.000
+	weight: 15.000
 }

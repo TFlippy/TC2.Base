@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.68.0"
+	$version: "0.1.77.0"
 	name: "Cognition"
 	desc:
 		'''
@@ -10,7 +10,7 @@
 	tags: tertiary, rare, abstract
 	type_tmp: cognition
 	
-	color_emit: [0.137, 0.353, 0.830, 1.000]
+	color_emit: [0.684, 0.360, 0.821, 1.000]
 	
 	stability_mult: 1.380
 	discharge_mult: 1.000

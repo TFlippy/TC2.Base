@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.68.1"
+	$version: "0.1.77.0"
 	color: "0xffb444f2"
 	
 	sounds_looped:
@@ -17,6 +17,8 @@
 				front_right: 0.930
 				center: 0.170
 				lfe: 0.550
+				back_left: 1.000
+				back_right: 1.000
 			}
 		}
 		{
@@ -40,12 +42,12 @@
 	[
 		{
 			time_minmax: [0.100, 0.500]
-			volume_minmax: [0.200, 1.300]
+			volume_minmax: [0.200, 1.600]
 			pitch_minmax: [0.400, 1.550]
 			
 			sounds:
 			[
-				essence.mumble.loop.00
+				kobold.scream.00
 				essence.mumble.loop.01
 				essence.mumble.loop.02
 				amb_badger_00
@@ -94,6 +96,36 @@
 				essence.imply.scream.00
 				essence.blast.00
 				essence.blast.00
+				effect.teleport.00
+				effect.zap.00
+				badger_pounce
+				buy
+				cat.death.00
+				clutch.angry.02
+				cough.00
+				cough.03
+				cough.04
+				drink.00
+				drunk.03
+				drunk.04
+				essence.imply.danger.00
+				essence.imply.hum.00
+				essence.imply.query.00
+				firejob.boom.00
+				giant.laugh.00
+				giant.pain.01
+				glass.gib.lg.01
+				glass.gib.md.00
+				golem_voice_00
+				golem_voice_01
+				kobold.scream.00
+				kobold.scream.01
+				lightning.hit.00
+				scrap.gib.lg.00
+				siren.00
+				snap
+				specializationlearn
+				zapper.zap.02
 			]
 		}
 	]

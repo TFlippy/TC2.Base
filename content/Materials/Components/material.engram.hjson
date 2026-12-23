@@ -1,0 +1,122 @@
+﻿{
+	$version: "0.1.77.0"
+	$note:
+		'''
+		- Magitronic devices utilizing cognition pellets imprinted with thought patterns
+		- Partially sentient, used for complex essence control and automation
+		- Commonly sourced from prisoners sentenced to death or donated for research
+		'''
+	name: "Engramatic Actors"
+	name_short: "Engrams"
+	name_imperial: "Engramaktor"
+	name_dumb: "Smarts"
+	description:
+		'''
+		TODO: Desc 
+		'''
+	
+	tips: []
+	
+	icon:
+	{
+		texture: resource.engram
+		size: [16, 16]
+		frame: [3, 0]
+	}
+	
+	// Inventory material type.
+	type: device
+	flags: hard, magnetic, granular, essence, metal, small, fragile, manufactured, device, solid, processed
+	display_flags: none
+	spawn_flags:
+	{
+		add: no_discard
+	}
+	hints: none
+	
+	// Ratio of the material volume to the total volume it occupies when stacked. A value of 1.0 means no empty space, while a value closer to 0.0 means a lot of empty space.
+	packing_fraction: 0.000
+	// Mass of 1 unit in kg.
+	mass_per_unit: 5.700
+	
+	// Maximum quantity (units) per stack.
+	quantity_max: 50.000
+	// Minimum spawnable quantity.
+	spawn_quantity_threshold: 1.000
+	// Preferred quantity snapping for recipes.
+	snapping: 1.000
+	// Preferred quantity snapping for inventories.
+	snapping_pickup: 5.000
+	
+	prefab: resource.engram
+	
+	color_icon: "0xffffffff"
+	color_item: "0xffffffff"
+	color_dust: "0xffffffff"
+	color_gib: "0xffffffff"
+	
+	centroid_default: [0.000, 0.250]
+	colliders: []
+	
+	commodity:
+	{
+		flags: none
+		categories: machinery, components, refined, finished_products, arcane, technology, consumer, industrial, manufactured, processed, smirglum
+		
+		market_price: 1620.000
+		market_price_per_kg_auto: 284.2105
+		market_supply_initial_ratio: 0.082
+		
+		industries_produce: high_tech, arcane, research, education, propaganda, engineering, experimental, penal
+		industries_consume: financial, telecommunications, high_tech, military, entertainment, arcane, research, media, administrative, literature, propaganda, engineering, experimental, aviation, luxury
+		industries_buy: none
+		industries_sell: none
+		
+		buildings_produce: hospital, prison, laboratory, university, essenceworks
+		buildings_consume: office, airport, artillery, manufactory, laboratory, university, black_market, bank, transmitter
+		buildings_buy: none
+		buildings_sell: none
+		
+		categories_produce: imperial, penal, urban, governmental, magitech, advanced, innovative, modern, authoritarian, regulated, overpopulated
+		categories_consume: military, imperial, commercial, urban, administrative, governmental, financial, magitech, wealthy, advanced, innovative, mercantile, modern, mechanized, authoritarian, airship
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: urban, strange
+		geography_negative: none
+		
+		availability: 0.121
+		transportability: 0.908
+		reusability: 0.913
+		complexity: 0.646
+		rarity: 0.483
+		tech: 0.719
+	}
+	
+	// Residues from crafting/work.
+	residues:
+	{
+		assembling:
+		{
+			h_material: scrap.arcane
+			
+			flags: none
+			flags_product: waste, residue
+			
+			yield: [0.782, 0.201]
+		}
+	}
+	
+	// Info regarding relations of other materials towards this material.
+	related:
+	{
+		scrap.arcane: ruined, mangled, dirty, similar, impure, scrap, mixed
+		directors: component
+		pellet.cognition: component, payload, ingredient, input
+		pellet.life: catalyst, reagent
+		smrad: residue, similar, byproduct
+		recondite.plate: component, container, similar
+		machine_parts: component
+		mushroom.blue: reaction, juice, catalyst, reagent
+	}
+}
