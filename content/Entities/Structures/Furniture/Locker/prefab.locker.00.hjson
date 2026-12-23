@@ -43,7 +43,7 @@ animated.renderer:
 	{
 		texture: "locker.00"
 	}
-	z: -300.000
+	z: -375.000
 }
 
 faction.colorable:
@@ -69,6 +69,9 @@ transform:
 
 storage:
 {
+	flags: allow_auto_store
+	auto_store_size: [6, 5]
+
 	@inventory8:
 	{
 		type: storage

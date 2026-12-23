@@ -61,6 +61,9 @@ transform:
 
 storage:
 {
+	flags: allow_auto_store
+	auto_store_size: [6, 5]
+
 	@inventory8:
 	{		
 		type: storage
@@ -78,9 +81,10 @@ storage:
 interactable:
 {
 	flags: no_tab, centered_inventory
+	window_size: [192, 144]
+	window_size_misc: [48, 0]
 	priority: 0.750
-	window_size: [192.000, 96.000]
-	window_size_misc: [48.000, 0.000]
+	window_offset: [0.000, 0.000]
 }
 
 lockable:

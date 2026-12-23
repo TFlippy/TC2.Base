@@ -64,6 +64,9 @@ transform:
 
 storage:
 {
+	flags: allow_auto_store
+	auto_store_size: [12, 6]
+
 	@inventory32:
 	{
 		type: storage

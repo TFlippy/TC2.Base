@@ -54,6 +54,9 @@ transform:
 
 storage:
 {
+	flags: allow_auto_store
+	auto_store_size: [4, 3]
+
 	@inventory8:
 	{
 		type: storage
@@ -73,8 +76,10 @@ storage:
 
 interactable:
 {
+	flags: none
+	window_size: [192, 96]
+	window_size_misc: [48, 0]
 	priority: 1.100
-	window_size: [192.000, 96.000]
 }
 
 cover:

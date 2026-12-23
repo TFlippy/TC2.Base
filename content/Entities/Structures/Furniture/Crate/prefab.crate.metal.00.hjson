@@ -66,6 +66,9 @@ faction:
 
 storage:
 {
+	flags: allow_auto_store
+	auto_store_size: [3, 3]
+	
 	@inventory8:
 	{
 		type: storage
@@ -88,6 +91,7 @@ interactable:
 	flags: none
 	priority: 1.000
 	window_size: [192.000, 96.000]
+	window_size_misc: [48, 0]
 }
 
 lockable:
