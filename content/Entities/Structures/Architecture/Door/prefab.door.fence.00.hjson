@@ -2,6 +2,7 @@ $name: "Door (Chain-Link)"
 $desc:
 	'''
 	Standard chain-link fence, but it's actually a standard flimsy door.
+	
 	Low-caliber projectiles may pass through, larger ones probably won't.
 	'''
 $tags: []

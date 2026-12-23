@@ -1,7 +1,7 @@
 $name: "Auto-Door"
 $desc:
 	'''
-	Automatic metal door.
+	Automatic metal door powered by magitronic actuators.
 	'''
 $tags: []
 
@@ -26,12 +26,12 @@ body:
 		
 		mass: 35.000
 		radius: 0.125
-		friction: 0.100
-		elasticity: 0.650
+		friction: 0.010
+		elasticity: 0.150
 		
 		cog_offset: [0.000, 0.000]
 		
-		size: [0.250, 3.000]
+		size: [0.500, 3.000]
 		offset: [-0.0625, 0.000]
 	}
 }
@@ -83,9 +83,9 @@ claimable:
 
 interactable:
 {
-	flags: no_window, use_left_click, once
+	flags: no_window, once
 	window_size: [0, 0]
-	priority: 10.000
+	priority: 0.500
 }
 
 transform:
@@ -95,15 +95,15 @@ transform:
 
 door:
 {
-	sound_open: effect.machine.move.00
-	sound_close: essence.actuator.02
+	sound_open: gun.reload.arcane.03
+	sound_close: gun.reload.arcane.02
 	flags: lockable, automatic
 	frame_open: 3
-	size_open: [0.250, 3.000]
-	size_closed: [0.250, 3.000]
+	size_open: [0.500, 3.000]
+	size_closed: [0.500, 3.000]
 	offset_open: [-0.0625, 0.000]
 	offset_closed: [-0.0625, 0.000]
-	fps_close: 4
+	fps_close: 3
 	fps_open: 4
-	autoclose_delay: 3.000
+	autoclose_delay: 1.300
 }

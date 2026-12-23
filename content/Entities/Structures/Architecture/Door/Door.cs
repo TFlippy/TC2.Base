@@ -100,6 +100,8 @@ namespace TC2.Base.Components
 		public static void OnUpdateBody(ISystem.Info info, Entity ent_door,
 		[Source.Owned] ref Door.Data door, [Source.Owned] ref Body.Data body)
 		{
+			if (door.flags.HasAny(Flags.Locked)) return;
+
 			if (door.flags.HasAny(Door.Flags.Open))
 			{
 #if SERVER
@@ -107,7 +109,7 @@ namespace TC2.Base.Components
 				{
 					if ((info.WorldTime - door.last_use_time) >= door.autoclose_delay && door.animation_progress >= 1.00f)
 					{
-						App.WriteLine("close");
+						//App.WriteLine("close");
 						door.Close(ent_door, ref body, ref ent_door.GetTrait<Body.Data, Shape.Box>(), ref ent_door.GetTransform(), ref ent_door.GetComponent<Animated.Renderer.Data>());
 					}
 				}
@@ -126,7 +128,7 @@ namespace TC2.Base.Components
 							var h_faction_arbiter = arbiter.GetFaction();
 							if (h_faction_arbiter.IsFriendlyTo(h_faction))
 							{
-								App.WriteLine("open");
+								//App.WriteLine("open");
 								door.Open(ent_door, ref body, ref ent_door.GetTrait<Body.Data, Shape.Box>(), ref ent_door.GetTransform(), ref ent_door.GetComponent<Animated.Renderer.Data>());
 								door.last_use_time = info.WorldTime;
 
@@ -170,7 +172,7 @@ namespace TC2.Base.Components
 
 				ref var region = ref ent_door.GetRegion();
 				ref var random = ref region.GetRandom();
-				Sound.Play(ref region, door.sound_open, transform.position, volume: 0.70f, pitch: random.NextFloatRange(0.95f, 1.05f), priority: 0.40f, dist_multiplier: 0.60f);
+				Sound.Play(ref region, door.sound_open, transform.position, volume: 0.90f, pitch: random.NextFloatRange(0.95f, 1.05f), priority: 0.40f, dist_multiplier: 0.60f);
 
 				body.MarkDirty();
 				door.Sync(ent_door);
@@ -195,7 +197,7 @@ namespace TC2.Base.Components
 
 				ref var region = ref ent_door.GetRegion();
 				ref var random = ref region.GetRandom();
-				Sound.Play(ref region, door.sound_close, transform.position, volume: 0.70f, pitch: random.NextFloatRange(0.95f, 1.05f), priority: 0.40f, dist_multiplier: 0.60f);
+				Sound.Play(ref region, door.sound_close, transform.position, volume: 0.90f, pitch: random.NextFloatRange(0.95f, 1.05f), priority: 0.40f, dist_multiplier: 0.60f);
 
 				body.MarkDirty();
 				door.Sync(ent_door);
