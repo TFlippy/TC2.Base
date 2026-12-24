@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.74.0"
+	$version: "0.1.77.0"
 	name: "Pivan Brum-Brum"
 	description:
 		'''
@@ -19,97 +19,97 @@
 		{
 			identifier: "consumable.alcohol"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1109393408
 		}
 		{
 			identifier: "consumable.paxilon"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1084227584
 		}
 		{
 			identifier: "consumable.codeine"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1092616192
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 	]

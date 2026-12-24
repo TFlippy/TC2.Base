@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.62.5"
+	$version: "0.1.77.0"
 	name: "Burt-Mini"
 	description:
 		'''
@@ -19,97 +19,97 @@
 		{
 			identifier: "heat.coolant"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 13744986063787524096
 		}
 		{
 			identifier: "gun.extra_barrel"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1
 		}
 		{
 			identifier: "gun.improved_rifling"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1059984507
 		}
 		{
 			identifier: "gun.gas_operation"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "gun.balanced_receiver"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "gun.semi_automatic"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "gun.rapid_fire_mechanism"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "gun.expanded_magazine"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1069211975
 		}
 		{
 			identifier: "body.casing.steel"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 13726971667425525760
 		}
 		{
 			identifier: "body.framework.steel"
 			flags: none
-			modifier: 0.375
+			modifier: 1052770304
 			data: 13690942868259078144
 		}
 		{
 			identifier: "body.framework.steel"
 			flags: none
-			modifier: 0.3125
+			modifier: 1050673152
 			data: 1065353216
 		}
 		{
 			identifier: "gun.arcer"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 13690942868265369600
 		}
 		{
 			identifier: "gun.silencer"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 4467570833547591680
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 	]

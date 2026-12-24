@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.74.0"
+	$version: "0.1.77.0"
 	name: "Paralyx"
 	description:
 		'''
@@ -20,97 +20,97 @@
 		{
 			identifier: "consumable.alcohol"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1128792064
 		}
 		{
 			identifier: "consumable.morphine"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1101004800
 		}
 		{
 			identifier: "consumable.paxilon"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1103626240
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 	]

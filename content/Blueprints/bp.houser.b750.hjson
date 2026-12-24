@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.62.5"
+	$version: "0.1.77.0"
 	name: "Houser B-750"
 	description:
 		'''
@@ -8,7 +8,6 @@
 	
 	flags: hidden
 	
-	h_company: "null"
 	h_prefab: machine_pistol
 	h_recipe: gunsmith.machine_pistol
 	
@@ -19,97 +18,97 @@
 		{
 			identifier: "gun.semi_automatic"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "gun.gas_operation"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "gun.caliber_conversion"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1
 		}
 		{
 			identifier: "gun.expanded_magazine"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1075838976
 		}
 		{
 			identifier: "gun.improved_rifling"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1065353216
 		}
 		{
 			identifier: "gun.faster_cycling_mechanism"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1065353216
 		}
 		{
 			identifier: "body.casing.steel"
 			flags: none
-			modifier: 0.500
+			modifier: 1056964608
 			data: 13726971665265459200
 		}
 		{
 			identifier: "body.framework.steel"
 			flags: none
-			modifier: 0.600
+			modifier: 1058642330
 			data: 13690942869353791488
 		}
 		{
 			identifier: "holdable.wrench"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 13690942868269563904
 		}
 		{
 			identifier: "wrench.build"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "wrench.deconstruct"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "wrench.belts"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "body.framework.steel"
 			flags: none
-			modifier: 0.500
+			modifier: 1056964608
 			data: 4503599628429557760
 		}
 		{
 			identifier: "holdable.grip.friction"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1064682127
 		}
 		{
 			identifier: "gun.tempered_frame"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 13690942869353791488
 		}
 		{
 			identifier: "body.lamp"
 			flags: none
-			modifier: 0.750
+			modifier: 1061158912
 			data: 13744986065939202048
 		}
 	]

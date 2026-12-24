@@ -1,10 +1,10 @@
 ﻿{
-	$version: "0.1.72.1"
+	$version: "0.1.77.0"
 	name: "Mamut C-738"
 	description:
 		'''
 		High-powered, double-barreled anti-materiel rifle for giants.
-		
+
 		Capable of firing explosive ammunition.
 		'''
 	
@@ -21,97 +21,97 @@
 		{
 			identifier: "gun.extra_barrel"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "gun.single_shot"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "gun.caliber_conversion"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 2
 		}
 		{
 			identifier: "gun.improved_rifling"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1065353216
 		}
 		{
 			identifier: "gun.recoil_compensator"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 4467570831400108032
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "holdable.grip.friction"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1069547520
 		}
 		{
 			identifier: "body.casing.steel"
 			flags: mirror_y
-			modifier: 0.100
+			modifier: 1036831949
 			data: 9223372037907546112
 		}
 		{
 			identifier: "body.framework.steel"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 4467570832499015680
 		}
 		{
 			identifier: "body.casing.smirglum"
 			flags: none
-			modifier: 0.750
+			modifier: 1061158912
 			data: 9223372037903351808
 		}
 		{
 			identifier: "body.casing.steel"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 9223372036854775808
 		}
 		{
 			identifier: "gun.tempered_frame"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 4467570833547591680
 		}
 		{
 			identifier: "holdable.scope"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 13744986065939202048
 		}
 		{
 			identifier: "telescope.adjustable_optics"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1065017671
 		}
 	]

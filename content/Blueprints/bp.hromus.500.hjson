@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.62.5"
+	$version: "0.1.77.0"
 	name: "Hromus 500"
 	description:
 		'''
@@ -21,97 +21,97 @@
 		{
 			identifier: "gun.caliber_conversion"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 2
 		}
 		{
 			identifier: "body.casing.steel"
 			flags: none
-			modifier: 0.700
+			modifier: 1060320051
 			data: 13726971665278042112
 		}
 		{
 			identifier: "gun.improved_rifling"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1065353216
 		}
 		{
 			identifier: "body.framework.steel"
 			flags: none
-			modifier: 0.500
+			modifier: 1056964608
 			data: 9223372037911740416
 		}
 		{
 			identifier: "gun.revolver_hand_fitted_parts"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "gun.single_shot"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "gun.revolver_gas_seal"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "body.casing.steel"
 			flags: none
-			modifier: 0.600
+			modifier: 1058642330
 			data: 13726971665265459200
 		}
 		{
 			identifier: "body.casing.steel"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 13726971667421331456
 		}
 		{
 			identifier: "gun.recoil_compensator"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 13659237527054188544
 		}
 		{
 			identifier: "gun.tempered_frame"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 9223372037903351808
 		}
 		{
 			identifier: "holdable.grip.friction"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1069547520
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 	]

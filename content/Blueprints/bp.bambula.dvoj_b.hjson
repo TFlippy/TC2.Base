@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.62.5"
+	$version: "0.1.77.0"
 	name: "Bambula Dvoj-B"
 	description:
 		'''
@@ -19,97 +19,97 @@
 		{
 			identifier: "body.casing.steel"
 			flags: mirror_y
-			modifier: 0.100
+			modifier: 1036831949
 			data: 0
 		}
 		{
 			identifier: "body.framework.steel"
 			flags: none
-			modifier: 0.500
+			modifier: 1056964608
 			data: 4467570831410593792
 		}
 		{
 			identifier: "gun.extra_barrel"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1
 		}
 		{
 			identifier: "body.framework.steel"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 4467570833547591680
 		}
 		{
 			identifier: "body.casing.steel"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 13690942870414950400
 		}
 		{
 			identifier: "gun.balanced_receiver"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "gun.simple_frame"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "gun.tempered_frame"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 	]

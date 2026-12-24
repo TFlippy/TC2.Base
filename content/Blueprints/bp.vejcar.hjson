@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.62.5"
+	$version: "0.1.77.0"
 	name: "Vejcar"
 	description:
 		'''
@@ -8,7 +8,6 @@
 	
 	flags: hidden
 	
-	h_company: "null"
 	h_prefab: slugthrower
 	h_recipe: gunsmith.slugthrower
 	
@@ -19,97 +18,97 @@
 		{
 			identifier: "gun.extra_barrel"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1
 		}
 		{
 			identifier: "gun.extra_barrel"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1
 		}
 		{
 			identifier: "gun.improved_rifling"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1065353216
 		}
 		{
 			identifier: "gun.accelerator"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 13690942868273758208
 		}
 		{
 			identifier: "body.framework.steel"
 			flags: mirror_x, mirror_y
-			modifier: 0.000
+			modifier: 0
 			data: 4467570833539203072
 		}
 		{
 			identifier: "gun.recoil_compensator"
 			flags: none
-			modifier: 0.500
+			modifier: 1056964608
 			data: 4467570831391719424
 		}
 		{
 			identifier: "body.casing.steel"
 			flags: none
-			modifier: 0.3125
+			modifier: 1050673152
 			data: 13726971665288527872
 		}
 		{
 			identifier: "body.framework.steel"
 			flags: mirror_x
-			modifier: 0.250
+			modifier: 1048576000
 			data: 13726971667439157248
 		}
 		{
 			identifier: "body.casing.smirglum"
 			flags: none
-			modifier: 0.875
+			modifier: 1063256064
 			data: 13726971667433914368
 		}
 		{
 			identifier: "gun.shield"
 			flags: none
-			modifier: 0.750
+			modifier: 1061158912
 			data: 13690942868269563904
 		}
 		{
 			identifier: "body.lamp"
 			flags: mirror_y
-			modifier: 0.125
+			modifier: 1040187392
 			data: 4503599628427460608
 		}
 		{
 			identifier: "body.casing.steel"
 			flags: none
-			modifier: 0.4375
+			modifier: 1054867456
 			data: 13726971664225271808
 		}
 		{
 			identifier: "holdable.grip.friction"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1069547520
 		}
 		{
 			identifier: "holdable.attachable"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 13726971667412942848
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 	]

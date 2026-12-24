@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.62.5"
+	$version: "0.1.77.0"
 	name: "Peprus 752-A"
 	description:
 		'''
@@ -19,97 +19,97 @@
 		{
 			identifier: "gun.automatic_reloading"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1040187392
 		}
 		{
 			identifier: "gun.extra_barrel"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1
 		}
 		{
 			identifier: "gun.extra_barrel"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1
 		}
 		{
 			identifier: "gun.improved_ammo_loading"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "gun.rapid_fire_mechanism"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "gun.recoil_compensator"
 			flags: none
-			modifier: 0.333333
+			modifier: 1051372191
 			data: 0
 		}
 		{
 			identifier: "gun.automatic"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "gun.burst"
 			flags: none
-			modifier: 0.115385
+			modifier: 1038896889
 			data: 1
 		}
 		{
 			identifier: "gun.gas_operation"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "body.casing.smirglum"
 			flags: none
-			modifier: 0.533333
+			modifier: 1057523843
 			data: 9223372037913837568
 		}
 		{
 			identifier: "body.casing.smirglum.large"
 			flags: none
-			modifier: 0.600
+			modifier: 1058642330
 			data: 2147483648
 		}
 		{
 			identifier: "holdable.attachable"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1048576000
 		}
 		{
 			identifier: "body.framework.steel"
 			flags: none
-			modifier: 0.533333
+			modifier: 1057523843
 			data: 1067450368
 		}
 		{
 			identifier: "gun.balanced_receiver"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "gun.improved_rifling"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1065353216
 		}
 		{
 			identifier: "gun.expanded_magazine"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1084227584
 		}
 	]

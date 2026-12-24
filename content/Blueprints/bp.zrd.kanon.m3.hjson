@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.62.5"
+	$version: "0.1.77.0"
 	name: "ZRD Kanon M.3"
 	description:
 		'''
@@ -19,97 +19,97 @@
 		{
 			identifier: "gun.automatic_reloading"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 13690942870414950400
 		}
 		{
 			identifier: "gun.faster_cycling_mechanism"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1065353216
 		}
 		{
 			identifier: "gun.stacked_charge"
 			flags: none
-			modifier: 1.000
+			modifier: 1065353216
 			data: 0
 		}
 		{
 			identifier: "gun.balanced_receiver"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "gun.reinforced_frame"
 			flags: none
-			modifier: 0.160
+			modifier: 1042536202
 			data: 0
 		}
 		{
 			identifier: "gun.improved_rifling"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1065353216
 		}
 		{
 			identifier: "gun.recoil_compensator"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 13616002968934940672
 		}
 		{
 			identifier: "gun.faster_cycling_mechanism"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 1065353216
 		}
 		{
 			identifier: "gun.balanced_receiver"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "gun.balanced_receiver"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "heat.radiator"
 			flags: none
-			modifier: 1.000
+			modifier: 1065353216
 			data: 13726971665291673600
 		}
 		{
 			identifier: "heat.coolant"
 			flags: none
-			modifier: 1.000
+			modifier: 1065353216
 			data: 13763000462310637568
 		}
 		{
 			identifier: "body.casing.steel"
 			flags: none
-			modifier: 0.444444
+			modifier: 1055100458
 			data: 13763000464465985536
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.666667
+			modifier: 1059760816
 			data: 13690942868265369600
 		}
 		{
 			identifier: "undefined"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 		{
 			identifier: "gun.balanced_receiver"
 			flags: none
-			modifier: 0.000
+			modifier: 0
 			data: 0
 		}
 	]
