@@ -42,7 +42,11 @@ namespace TC2.Base.Components
 
 				//Hold_Shift = 1 << 0
 
-				No_Center_FX = 1u << 16
+				Faction = 1u << 8,
+
+				No_Center_FX = 1u << 16,
+				No_Editing = 1u << 17,
+				No_GUI = 1u << 18
 			}
 
 			public FixedArray4<Levitator.Node> nodes;
@@ -60,7 +64,7 @@ namespace TC2.Base.Components
 		}
 
 		[IComponent.Data(Net.SendType.Unreliable, IComponent.Scope.Region)]
-		public partial struct State(): IComponent
+		public partial struct State: IComponent
 		{
 			public FixedArray4<float> node_rates;
 
@@ -79,6 +83,15 @@ namespace TC2.Base.Components
 #if SERVER
 			public void Invoke(Net.IRPC.Context rpc, ref Levitator.Data data)
 			{
+				Assert.Check(data.flags.HasNone(Data.Flags.No_Editing));
+
+				if (data.flags.HasAny(Data.Flags.Faction))
+				{
+					var h_faction = rpc.GetFactionHandle();
+					var h_faction_sender = rpc.GetSenderFactionHandle();
+					Assert.Check(h_faction_sender.CanAccess(h_faction));
+				}
+
 				var sync = false;
 
 				//if (this.power.HasValue)
@@ -607,42 +620,50 @@ namespace TC2.Base.Components
 					if (window.show)
 					{
 						ref var region = ref this.ent_levitator.GetRegion();
-
-						for (var i = 0; i < this.levitator.nodes.Length; i++)
+						var can_edit = this.levitator.flags.HasNone(Data.Flags.No_Editing);
+						if (can_edit && this.levitator.flags.HasAny(Data.Flags.Faction))
 						{
-							ref var node = ref this.levitator.nodes[i];
-							if (node.ratio > Maths.epsilon)
+							can_edit &= Client.GetFactionHandle().CanAccess(this.ent_levitator.GetFactionHandle()); 
+						}
+
+						using (GUI.Disabled.Push(!can_edit))
+						{
+							for (var i = 0; i < this.levitator.nodes.Length; i++)
 							{
-								using (GUI.ID<Levitator.EditRPC, Keyboard.Key>.Push(i))
-								using (var group = GUI.Group.New(size: new(GUI.RmX, 48), padding: new(4)))
+								ref var node = ref this.levitator.nodes[i];
+								if (node.ratio > Maths.epsilon)
 								{
-									GUI.DrawBackground(GUI.tex_panel, group.GetOuterRect(), new(4));
-
-									if (GUI.EnumInput("key"u8, ref node.key, GUI.Rm.SubX(32), show_label: false))
+									using (GUI.ID<Levitator.EditRPC, Keyboard.Key>.Push(i))
+									using (var group = GUI.Group.New(size: new(GUI.RmX, 48), padding: new(4)))
 									{
-										var rpc = new Levitator.EditRPC();
-										rpc.node_edit.index = (byte)i;
-										rpc.node_edit.key = node.key;
-										rpc.Send(this.ent_levitator);
+										GUI.DrawBackground(GUI.tex_panel, group.GetOuterRect(), new(4));
+
+										if (GUI.EnumInput("key"u8, ref node.key, GUI.Rm.SubX(32), show_label: false))
+										{
+											var rpc = new Levitator.EditRPC();
+											rpc.node_edit.index = (byte)i;
+											rpc.node_edit.key = node.key;
+											rpc.Send(this.ent_levitator);
+										}
+
+										GUI.SameLine();
+
+										if (GUI.SliderFloat("modifier"u8, ref node.modifier, min: 0.00f, max: 1.00f, size: GUI.Rm, vertical: true))
+										{
+											var rpc = new Levitator.EditRPC();
+											rpc.node_edit.index = (byte)i;
+											rpc.node_edit.modifier = node.modifier;
+											rpc.Send(this.ent_levitator);
+										}
 									}
-
-									GUI.SameLine();
-
-									if (GUI.SliderFloat("modifier"u8, ref node.modifier, min: 0.00f, max: 1.00f, size: GUI.Rm, vertical: true))
+									if (GUI.IsItemHovered())
 									{
-										var rpc = new Levitator.EditRPC();
-										rpc.node_edit.index = (byte)i;
-										rpc.node_edit.modifier = node.modifier;
-										rpc.Send(this.ent_levitator);
-									}
-								}
-								if (GUI.IsItemHovered())
-								{
-									var pos_world = this.transform.LocalToWorld(this.levitator.offset + node.offset);
-									var cpos_world = region.WorldToCanvas(pos_world);
+										var pos_world = this.transform.LocalToWorld(this.levitator.offset + node.offset);
+										var cpos_world = region.WorldToCanvas(pos_world);
 
-									GUI.DrawLine(a: cpos_world, b: region.WorldToCanvas(pos_world + this.transform.LocalToWorldDirection(node.dir * node.ratio * 4)), color: Color32BGRA.Yellow, thickness: 2.00f);
-									GUI.DrawCircleFilled(a: cpos_world, radius: region.GetWorldToCanvasScale() * 0.25f, color: Color32BGRA.Yellow, segments: 4);
+										GUI.DrawLine(a: cpos_world, b: region.WorldToCanvas(pos_world + this.transform.LocalToWorldDirection(node.dir * node.ratio * 4)), color: Color32BGRA.Yellow, thickness: 2.00f);
+										GUI.DrawCircleFilled(a: cpos_world, radius: region.GetWorldToCanvasScale() * 0.25f, color: Color32BGRA.Yellow, segments: 4);
+									}
 								}
 							}
 						}
@@ -655,7 +676,7 @@ namespace TC2.Base.Components
 		public static void OnGUI([Source.Owned] in Interactable.Data interactable, Entity entity,
 		[Source.Owned] in Levitator.Data levitator, [Source.Owned] in Levitator.State levitator_state, [Source.Owned] in Transform.Data transform)
 		{
-			if (interactable.IsActive())
+			if (interactable.IsActive() && levitator.flags.HasNone(Data.Flags.No_GUI))
 			{
 				var gui = new LevitatorGUI
 				{
