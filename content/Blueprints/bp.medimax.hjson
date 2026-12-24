@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.0"
 	name: "Medimax Emergency Kit"
 	description:
 		'''
@@ -12,7 +12,7 @@
 	h_prefab: medkit
 	h_recipe: medkit.00.basic
 	
-	seed: 42762012890
+	seed: 5614223002978826569
 	
 	augments:
 	[

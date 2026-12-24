@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.0"
 	name: "Peprus 752-A"
 	description:
 		'''
@@ -12,7 +12,7 @@
 	h_prefab: auto_shotgun
 	h_recipe: gunsmith.auto_shotgun
 	
-	seed: 597236819634
+	seed: 3829560546477235201
 	
 	augments:
 	[

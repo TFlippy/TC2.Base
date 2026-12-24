@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.0"
 	name: "Pervitin 50mg ER"
 	description:
 		'''
@@ -12,7 +12,7 @@
 	h_prefab: pill
 	h_recipe: pill.00.basic
 	
-	seed: 0
+	seed: 1042163655922864343
 	
 	augments:
 	[

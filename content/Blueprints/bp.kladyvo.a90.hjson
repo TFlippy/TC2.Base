@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.0"
 	name: "Kladyvo A90"
 	description:
 		'''
@@ -12,7 +12,7 @@
 	h_prefab: lmg
 	h_recipe: gunsmith.lmg
 	
-	seed: 427717013522
+	seed: 8745582648511778323
 	
 	augments:
 	[

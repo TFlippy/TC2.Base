@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.0"
 	name: "Houser B-750"
 	description:
 		'''
@@ -11,7 +11,7 @@
 	h_prefab: machine_pistol
 	h_recipe: gunsmith.machine_pistol
 	
-	seed: 0
+	seed: 1088125437258831377
 	
 	augments:
 	[

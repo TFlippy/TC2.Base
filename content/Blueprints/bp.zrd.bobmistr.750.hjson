@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.0"
 	name: "ZRD Bobmistr 750"
 	description:
 		'''
@@ -12,7 +12,7 @@
 	h_prefab: machine_gun
 	h_recipe: gunsmith.machine_gun
 	
-	seed: 0
+	seed: 4793824519553451560
 	
 	augments:
 	[

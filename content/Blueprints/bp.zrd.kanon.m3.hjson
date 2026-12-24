@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.0"
 	name: "ZRD Kanon M.3"
 	description:
 		'''
@@ -12,7 +12,7 @@
 	h_prefab: cannon.short
 	h_recipe: gunsmith.cannon.short
 	
-	seed: 0
+	seed: 7123337237959810352
 	
 	augments:
 	[

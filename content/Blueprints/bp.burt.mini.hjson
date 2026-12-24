@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.0"
 	name: "Burt-Mini"
 	description:
 		'''
@@ -12,7 +12,7 @@
 	h_prefab: machine_pistol
 	h_recipe: gunsmith.machine_pistol
 	
-	seed: 0
+	seed: 9198276162768303077
 	
 	augments:
 	[

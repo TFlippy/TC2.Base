@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.0"
 	name: "Smrtec A-24"
 	description:
 		'''
@@ -12,7 +12,7 @@
 	h_prefab: auto_shotgun
 	h_recipe: gunsmith.auto_shotgun
 	
-	seed: 0
+	seed: 8766376727018800302
 	
 	augments:
 	[

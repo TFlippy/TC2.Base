@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.0"
 	name: "Majzl B-749"
 	description:
 		'''
@@ -11,7 +11,7 @@
 	h_prefab: carbine
 	h_recipe: gunsmith.carbine
 	
-	seed: 0
+	seed: 9136245190035240149
 	
 	augments:
 	[

@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.0"
 	name: "Hromus 500"
 	description:
 		'''
@@ -14,7 +14,7 @@
 	h_prefab: revolver
 	h_recipe: gunsmith.revolver
 	
-	seed: 0
+	seed: 4336700837416103387
 	
 	augments:
 	[

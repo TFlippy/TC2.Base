@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.0"
 	name: "Fajront"
 	description:
 		'''
@@ -11,7 +11,7 @@
 	h_prefab: carbine
 	h_recipe: gunsmith.carbine
 	
-	seed: 293035011897
+	seed: 3835282876967343142
 	
 	augments:
 	[

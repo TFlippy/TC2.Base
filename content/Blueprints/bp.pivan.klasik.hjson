@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.0"
 	name: "Pivan Klasik"
 	description:
 		'''
@@ -12,7 +12,7 @@
 	h_prefab: beer
 	h_recipe: beer.00.basic
 	
-	seed: 0
+	seed: 7702716349829716809
 	
 	augments:
 	[
