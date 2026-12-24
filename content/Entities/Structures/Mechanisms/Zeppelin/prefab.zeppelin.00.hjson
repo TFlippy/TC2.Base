@@ -495,6 +495,8 @@ essence.container:
 
 levitator:
 {
+	flags: faction, no_editing, no_gui
+
 	nodes:
 	[
 		{
@@ -678,7 +680,7 @@ levitator.state:
 		offset_a: [0.000, 15.125]
 		offset_b: [0.000, -3.125]
 		z: 0.000
-		max_force: 500000.000
+		max_force: 800000.000
 		max_torque: 20000.000
 		
 		material_type: metal
@@ -715,7 +717,7 @@ levitator.state:
 		max_force: 400000.000
 		max_torque: 80000.000
 		material_type: metal
-		flags: attachment, allow_dragging, control_write, facing_reset_rot, facing_reset_pos, force_facing, mirror_x, no_stress, instant_attach, delete_on_detach
+		flags: attachment, allow_dragging, control_write, facing_reset_rot, facing_reset_pos, force_facing, mirror_x, no_stress, instant_attach
 	}
 
 	joint.piston:
@@ -752,10 +754,10 @@ levitator.state:
 		offset_bounds: [0.000, -0.250, 0.000, 0.500]
 	}
 
-	+attached|child:
-	{
-		$prefab: "bp.blesk.3"
-	}
+	// +attached|child:
+	// {
+	// 	$prefab: "bp.blesk.3"
+	// }
 }
 
 +slot.bottom.00|instance:
@@ -783,7 +785,7 @@ levitator.state:
 		
 		material_type: metal
 		
-		flags: no_stress, attachment, allow_dragging, control_write, facing_reset_rot, facing_reset_pos, force_facing, instant_attach, delete_on_detach
+		flags: no_stress, attachment, allow_dragging, control_write, facing_reset_rot, facing_reset_pos, force_facing, instant_attach
 	}
 
 	joint.piston:
@@ -820,10 +822,10 @@ levitator.state:
 		offset_bounds: [0.000, -0.250, 0.000, 0.500]
 	}
 
-	+attached|child:
-	{
-		$prefab: "bp.blesk.3"
-	}
+	// +attached|child:
+	// {
+	// 	$prefab: "bp.blesk.3"
+	// }
 }
 
 +slot.bottom.01|instance:
@@ -851,7 +853,7 @@ levitator.state:
 		
 		material_type: metal
 		
-		flags: no_stress, attachment, allow_dragging, control_write, facing_reset_rot, facing_reset_pos, force_facing, instant_attach, delete_on_detach
+		flags: no_stress, attachment, allow_dragging, control_write, facing_reset_rot, facing_reset_pos, force_facing, instant_attach
 	}
 
 	joint.piston:
@@ -888,8 +890,8 @@ levitator.state:
 		offset_bounds: [0.000, -0.250, 0.000, 0.500]
 	}
 
-	+attached|child:
-	{
-		$prefab: "bp.blesk.3"
-	}
+	// +attached|child:
+	// {
+	// 	$prefab: "bp.blesk.3"
+	// }
 }

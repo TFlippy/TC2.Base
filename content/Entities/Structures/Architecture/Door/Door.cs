@@ -98,7 +98,8 @@ namespace TC2.Base.Components
 
 		[ISystem.Update.E(ISystem.Mode.Single, ISystem.Scope.Region)]
 		public static void OnUpdateBody(ISystem.Info info, Entity ent_door,
-		[Source.Owned] ref Door.Data door, [Source.Owned] ref Body.Data body)
+		[Source.Owned] ref Door.Data door, [Source.Owned] ref Body.Data body, [Source.Owned] ref Animated.Renderer.Data renderer,
+		[Source.Owned] in Transform.Data transform, [Source.Owned, Pair.Component<Body.Data>] ref Shape.Box shape)
 		{
 			if (door.flags.HasAny(Flags.Locked)) return;
 
@@ -110,7 +111,11 @@ namespace TC2.Base.Components
 					if ((info.WorldTime - door.last_use_time) >= door.autoclose_delay && door.animation_progress >= 1.00f)
 					{
 						//App.WriteLine("close");
-						door.Close(ent_door, ref body, ref ent_door.GetTrait<Body.Data, Shape.Box>(), ref ent_door.GetTransform(), ref ent_door.GetComponent<Animated.Renderer.Data>());
+						door.Close(ent_door: ent_door,
+							body: ref body,
+							shape: ref shape,
+							transform: in transform,
+							renderer: ref renderer);
 					}
 				}
 #endif
@@ -125,14 +130,21 @@ namespace TC2.Base.Components
 						var h_faction = body.GetFaction();
 						foreach (var arbiter in body.GetArbiters())
 						{
-							var h_faction_arbiter = arbiter.GetFaction();
-							if (h_faction_arbiter.CanAccess(h_faction))
+							if (arbiter.GetLayer().HasAnyExcept(Physics.Layer.Creature | Physics.Layer.Organic, Physics.Layer.Dead | Physics.Layer.Stored | Physics.Layer.Item))
 							{
-								//App.WriteLine("open");
-								door.Open(ent_door, ref body, ref ent_door.GetTrait<Body.Data, Shape.Box>(), ref ent_door.GetTransform(), ref ent_door.GetComponent<Animated.Renderer.Data>());
-								door.last_use_time = info.WorldTime;
+								var h_faction_arbiter = arbiter.GetFaction();
+								if (h_faction_arbiter.CanAccess(h_faction))
+								{
+									//App.WriteLine("open");
+									door.Open(ent_door: ent_door,
+										body: ref body,
+										shape: ref shape,
+										transform: in transform,
+										renderer: ref renderer);
+									door.last_use_time = info.WorldTime;
 
-								break;
+									break;
+								}
 							}
 						}
 					}

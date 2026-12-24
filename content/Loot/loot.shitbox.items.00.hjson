@@ -80,24 +80,6 @@
 			]
 		}
 		{
-			rarity: 3.690
-			weight: 8.500
-			
-			flags: has_prefabs
-			chance: 1.000
-			
-			products:
-			[
-				{
-					type: prefab
-					prefab: phone.00
-					amount: 1.000
-					snapping: 1.000
-					group: 0
-				}
-			]
-		}
-		{
 			rarity: 3.230
 			weight: 8.700
 			

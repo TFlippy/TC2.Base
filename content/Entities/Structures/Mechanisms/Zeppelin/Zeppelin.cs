@@ -92,6 +92,8 @@
 			[Asset.Ignore, Net.Ignore] public float t_airstrike_end;
 		}
 
+		public static readonly Sprite spr_hologram_atlas = new("ui.hologram.atlas.00", 24, 24);
+
 		public struct ActionRPC: Net.IRPC<Zeppelin.Data>
 		{
 			public enum Type: uint

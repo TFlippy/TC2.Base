@@ -72,6 +72,9 @@ spawn:
 
 storage:
 {
+	flags: allow_auto_store
+	auto_store_size: [10, 6]
+
 	@inventory16:
 	{
 		type: storage
@@ -88,7 +91,7 @@ storage:
 
 headquarters:
 {
-	flags: enable_join, enable_leave, manage_members, manage_leader, manage_style, manage_policies, allow_create_faction, show_members
+	flags: enable_join, enable_leave, manage_members, manage_leader, manage_style, manage_policies, manage_company, manage_blueprints, manage_coalition, allow_create_faction, show_members
 }
 
 faction:
@@ -111,7 +114,7 @@ claimer:
 interactable:
 {
 	flags: no_tab
-	window_size: [720, 600]
+	window_size: [766, 576]
 	window_size_misc: [192, 0]
 	priority: 1.500
 }

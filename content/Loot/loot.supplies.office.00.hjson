@@ -1,10 +1,10 @@
 ﻿{
-	$version: "0.1.68.0"
+	$version: "0.1.77.0"
 	nodes:
 	[
 		{
 			rarity: 3.450
-			weight: 10.100
+			weight: 14.200
 			
 			flags: has_resources
 			chance: 1.000
@@ -136,6 +136,25 @@
 			]
 		}
 		{
+			rarity: 3.160
+			weight: 4.600
+			
+			flags: has_resources
+			chance: 1.000
+			
+			products:
+			[
+				{
+					type: resource
+					material: money
+					amount: 100.000
+					amount_extra: 600.000
+					snapping: 1.000
+					group: 0
+				}
+			]
+		}
+		{
 			rarity: 4.150
 			weight: 4.300
 			
@@ -174,7 +193,7 @@
 			]
 		}
 		{
-			rarity: 4.210
+			rarity: 3.300
 			weight: 4.000
 			
 			flags: has_resources
@@ -184,10 +203,10 @@
 			[
 				{
 					type: resource
-					material: pellet.failure
-					amount: 1.000
-					amount_extra: 6.000
-					snapping: 0.500
+					material: tobacco
+					amount: 8.000
+					amount_extra: 30.000
+					snapping: 1.000
 					group: 0
 				}
 			]
@@ -212,8 +231,27 @@
 			]
 		}
 		{
+			rarity: 4.440
+			weight: 3.800
+			
+			flags: has_resources
+			chance: 1.000
+			
+			products:
+			[
+				{
+					type: resource
+					material: actuator
+					amount: 3.707
+					amount_extra: 6.229
+					snapping: 1.000
+					group: 0
+				}
+			]
+		}
+		{
 			rarity: 3.230
-			weight: 3.900
+			weight: 3.740
 			
 			flags: has_resources
 			chance: 1.000
@@ -224,25 +262,6 @@
 					type: resource
 					material: oil
 					amount: 20.000
-					amount_extra: 50.000
-					snapping: 1.000
-					group: 0
-				}
-			]
-		}
-		{
-			rarity: 3.840
-			weight: 3.700
-			
-			flags: has_resources
-			chance: 1.000
-			
-			products:
-			[
-				{
-					type: resource
-					material: rubber
-					amount: 15.000
 					amount_extra: 50.000
 					snapping: 1.000
 					group: 0
@@ -269,6 +288,44 @@
 			]
 		}
 		{
+			rarity: 3.840
+			weight: 3.700
+			
+			flags: has_resources
+			chance: 1.000
+			
+			products:
+			[
+				{
+					type: resource
+					material: rubber
+					amount: 15.000
+					amount_extra: 50.000
+					snapping: 1.000
+					group: 0
+				}
+			]
+		}
+		{
+			rarity: 4.210
+			weight: 3.630
+			
+			flags: has_resources
+			chance: 1.000
+			
+			products:
+			[
+				{
+					type: resource
+					material: pellet.failure
+					amount: 1.000
+					amount_extra: 6.000
+					snapping: 0.500
+					group: 0
+				}
+			]
+		}
+		{
 			rarity: 4.070
 			weight: 3.600
 			
@@ -288,8 +345,8 @@
 			]
 		}
 		{
-			rarity: 4.440
-			weight: 3.500
+			rarity: 4.790
+			weight: 3.400
 			
 			flags: has_resources
 			chance: 1.000
@@ -298,9 +355,9 @@
 			[
 				{
 					type: resource
-					material: actuator
-					amount: 3.707
-					amount_extra: 6.229
+					material: engram
+					amount: 1.000
+					amount_extra: 3.000
 					snapping: 1.000
 					group: 0
 				}

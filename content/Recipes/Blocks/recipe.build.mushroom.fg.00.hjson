@@ -12,7 +12,7 @@
 		{
 			type: resource
 			material: mushroom
-			amount: 0.160
+			amount: 0.2961
 			group: 0
 			flags: prerequisite
 		}
