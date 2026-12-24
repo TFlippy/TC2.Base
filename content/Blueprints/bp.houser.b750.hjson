@@ -8,6 +8,7 @@
 	
 	flags: hidden
 	
+	h_company: zeleznitzer
 	h_prefab: machine_pistol
 	h_recipe: gunsmith.machine_pistol
 	

@@ -9,6 +9,7 @@
 	
 	flags: hidden
 	
+	h_company: iso
 	h_prefab: auto_shotgun
 	h_recipe: gunsmith.auto_shotgun
 	

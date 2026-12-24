@@ -8,6 +8,7 @@
 	
 	flags: hidden
 	
+	h_company: farmus
 	h_prefab: scattergun
 	h_recipe: gunsmith.scattergun
 	

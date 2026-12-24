@@ -6,9 +6,9 @@
 		Break-action shotgun with two barrels, a timeless classic.
 		'''
 	
-	flags: hidden
+	flags: none
 	
-	h_company: zajac
+	h_company: farmus
 	h_prefab: scattergun
 	h_recipe: gunsmith.scattergun
 	

@@ -8,6 +8,7 @@
 	
 	flags: hidden
 	
+	h_company: srn
 	h_prefab: carbine
 	h_recipe: gunsmith.carbine
 	

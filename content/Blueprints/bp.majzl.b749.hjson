@@ -8,6 +8,7 @@
 	
 	flags: hidden
 	
+	h_company: zeleznitzer
 	h_prefab: carbine
 	h_recipe: gunsmith.carbine
 	

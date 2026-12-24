@@ -4,7 +4,7 @@
 	description:
 		'''
 		Third iteration of a rapid-fire magitronic autocannon used on aircraft.
-		However, due to being prone to jamming, it's often used in larger numbers.
+		Still prone to jamming.
 		'''
 	
 	flags: hidden, non_public

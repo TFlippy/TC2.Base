@@ -8,6 +8,7 @@
 	
 	flags: hidden
 	
+	h_company: irs.rev
 	h_prefab: slugthrower
 	h_recipe: gunsmith.slugthrower
 	

@@ -1,9 +1,14 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.0"
 	name: "Bordel-X"
+	description:
+		'''
+		Failed tractor engine prototype rebranded as ahandheld self-propelled artillery.
+		'''
 	
-	flags: hidden
+	flags: none
 	
+	h_company: traktor_petor
 	h_prefab: breechloader.heavy
 	h_recipe: breechloader.heavy.00.basic
 	
