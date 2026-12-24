@@ -39,7 +39,7 @@ namespace TC2.Base.Components
 				None = 0,
 
 				Use_Analog = 1u << 0,
-				Enable_Damage = 1u << 1,
+				//Enable_Damage = 1u << 1,
 
 				//Hold_Shift = 1 << 0
 
@@ -57,8 +57,7 @@ namespace TC2.Base.Components
 			public Levitator.Data.Flags flags_editable;
 
 			public float particle_size = 1.00f;
-			private float unused_00;
-			//public float damage_mult;
+			public float damage_mult;
 
 			[Editor.Picker.Position(true)] public Vec2f offset;
 			public FixedArray4<Levitator.Node> nodes;
@@ -130,7 +129,15 @@ namespace TC2.Base.Components
 #endif
 		}
 
-		[Shitcode]
+		public static readonly BitField<Material.Type> hit_mask_materials = new BitField<Material.Type>
+		(
+			Material.Type.Foliage, Material.Type.Wood, Material.Type.Glass, Material.Type.Flesh, Material.Type.Fur, Material.Type.Gas, Material.Type.Soil,
+			Material.Type.Leather, Material.Type.Powder, Material.Type.Paper, Material.Type.Egg, Material.Type.Ammo, Material.Type.Components, Material.Type.Concrete, Material.Type.Sand,
+			Material.Type.Wood_Powder, Material.Type.Metal_Sheet, Material.Type.Fabric, Material.Type.Bramble, Material.Type.Insect, Material.Type.Tree
+		);
+
+		// TODO: this really needs to be cleaned up & optimized better - e.g. use GridCast to determine LineCast's max distance
+		[Shitcode] // TODO: split this into two systems
 		[ISystem.LateUpdate(ISystem.Mode.Single, ISystem.Scope.Region)]
 		public static void OnUpdate(ref Region.Data region, ref XorRandom random, ISystem.Info info, Entity entity,
 		[Source.Owned] in Transform.Data transform, [Source.Owned] in Control.Data control, [Source.Owned] ref Body.Data body,
@@ -139,9 +146,10 @@ namespace TC2.Base.Components
 			ref readonly var kb = ref control.keyboard;
 			ref var essence_data = ref container.h_essence.GetData();
 
-			var force_total = Vector2.Zero;
-			var offset = Vector2.Zero;
+			var force_total = Vec2f.Zero;
+			var offset = Vec2f.Zero;
 			var rate_total = 0.00f;
+			var emit_total = 0.00f;
 
 			var is_mirrored = float.IsNegative(transform.scale.GetParity());
 			var count = 0;
@@ -185,6 +193,7 @@ namespace TC2.Base.Components
 					node_rate = Maths.LerpFMA(node_rate, ((kb.GetKey(key, false) ? 1.00f : 0.00f) + (random.NextFloat01() * container.noise_current * 0.70f)).Clamp01(), levitator.lerp_rate);
 					rate_total += node_rate * node.ratio * node.modifier;
 
+
 					if (node_rate > 0.01f)
 					{
 						offset += node.offset;
@@ -198,6 +207,7 @@ namespace TC2.Base.Components
 							var node_amount = container.available * node_rate * node.ratio * node.modifier;
 							var force_local = node.dir * (node_amount * essence_data.emit_force) * levitator.efficiency;
 
+							emit_total = node_amount;
 							force_total += force_local;
 							body.AddForceLocal(-force_local, node.offset + levitator.offset);
 
@@ -249,15 +259,21 @@ namespace TC2.Base.Components
 			}
 
 			offset += levitator.offset;
+			//offset = offset.GetNormalized();
+			emit_total *= levitator.efficiency;
+
 			//var force_new_dir = force_new.GetNormalized(out var force_new_len);
 			var force_total_dir = force_total.GetNormalized(out var force_total_len);
 
 			levitator_state.current_direction = Maths.LerpFMA(levitator_state.current_direction, force_total_dir, 0.10f);
-			levitator_state.current_offset = Maths.LerpFMA(levitator_state.current_offset, offset, 0.20f);
+			levitator_state.current_offset = Maths.LerpFMA(levitator_state.current_offset, offset, 0.20f); // TODO: may be better to use SLerp here
 			levitator_state.current_force = Maths.LerpFMA(levitator_state.current_force, force_total_len, levitator.lerp_rate);
 			//levitator.force_multiplier = 0.00f;
 			//container.rate = Maths.MoveTowards(container.rate, rate_total, levitator.lerp_rate);
 			container.rate = rate_total.Clamp01();
+
+			//emit * levitator.efficiency;
+
 			//container.rate_speed = levitator.lerp_rate;
 
 			//container.rate = Maths.NormalizeClamp(levitator_state.current_force, force_total_len);
@@ -282,34 +298,42 @@ namespace TC2.Base.Components
 				if (info.WorldTime >= levitator_state.next_linecast)
 				{
 #if SERVER
-					if (levitator.flags.HasAny(Data.Flags.Enable_Damage))
+					if (levitator.damage_mult > 0.00f)
 #endif
 					{
-						var dir = levitator_state.current_direction; //.GetNormalized(out var len);
-						var force_len = levitator_state.current_force * 0.001f * 0.10f;
+						var dir = levitator_state.current_direction.GetNormalized(); //.GetNormalized(out var len);
+						var force_len = levitator_state.current_force * 0.005f * 0.10f;
 						//App.WriteLine(force_len);
 						if (force_len > 4.00f)
 						{
-							Span<LinecastResult> results = stackalloc LinecastResult[16];
 
 							var max_dist = 8.00f;
 
-							var radius = 4.00f;
-							var pos_a = transform.LocalToWorld(levitator_state.current_offset + (dir * radius));
-							var pos_b = transform.LocalToWorld(levitator_state.current_offset + (dir * (radius + max_dist)));
+							//var radius = force_len.Sqrt();
+							var force_len_sqrt = force_len.Sqrt();
+							var radius = force_len_sqrt;
 
-							var len = force_len; // * 0.10f;
+							var pos_a = transform.LocalToWorld(levitator_state.current_offset + (dir * 1.05f * radius));
+							var pos_b = transform.LocalToWorld(levitator_state.current_offset + (dir * 1.05f * (radius + max_dist)));
 
 #if SERVER
 							if (draw_debug)
 							{
-								region.DrawDebugLine(pos_a, pos_b, Color32BGRA.Green, 4);
+								region.DrawDebugLine(pos_a, pos_b, Color32BGRA.Green, 8);
 							}
 #endif
 
-							if (region.TryLinecastAll(pos_a, pos_b, radius, ref results,
+							//var mask_materials_exclude = new BitField<Material.Type>(
+							//	Material.Type.Asphalt, Material.Type.Brick_Metallic, Material.Type.Building, Material.Type.Building_Reinforced, Material.Type.Concrete, Material.Type.,
+							//	Material.Type.Leather, Material.Type.Powder, Material.Type.Paper, Material.Type.Egg, Material.Type.Ammo, Material.Type.Components,
+							//	Material.Type.Wood_Powder, Material.Type.Metal_Sheet, Material.Type.Fabric, Material.Type.Bramble, Material.Type.Insect, Material.Type.Tree);
+
+
+							Span<LinecastResult> results = stackalloc LinecastResult[32];
+							if (region.TryLinecastAll(world_position_start: pos_a, world_position_end: pos_b, radius: radius, hits: ref results, skip_inside: false,
 							mask: Physics.Layer.Essence | Physics.Layer.Destructible | Physics.Layer.World,
-							exclude: Physics.Layer.Tree | Physics.Layer.Building | Physics.Layer.Ignore_Bullet | Physics.Layer.Ignore_Melee))
+							exclude: Physics.Layer.Tree | Physics.Layer.Building | Physics.Layer.Stored | Physics.Layer.Zone |
+							Physics.Layer.Pipe | Physics.Layer.Belt | Physics.Layer.Conveyor | Physics.Layer.Bounds)) // | Physics.Layer.Ignore_Bullet | Physics.Layer.Ignore_Melee))
 							{
 								results.SortByDistance();
 
@@ -317,29 +341,40 @@ namespace TC2.Base.Components
 								{
 									//var dot = Vector2.Dot(dir, result.world_position - pos_a);
 									//if (dot > 0.00f || result.alpha <= 0.00f) continue;
-									if (result.layer.HasAny(Physics.Layer.Dynamic) && result.alpha <= -0.50f) continue;
+									//App.WriteValue(result.alpha);
+									//if (result.layer.HasAny(Physics.Layer.Dynamic) && result.alpha <= -0.50f) continue;
 
 									var alpha = Maths.Clamp01(1.50f - result.alpha);
 
 #if SERVER
-									if (result.material_type == Material.Type.Foliage || result.material_type == Material.Type.Wood || result.material_type == Material.Type.Glass || result.material_type == Material.Type.Flesh)
+									//App.WriteValue(result.material_type);
+									//if (result.material_type == Material.Type.Foliage || result.material_type == Material.Type.Wood || result.material_type == Material.Type.Glass || result.material_type == Material.Type.Flesh)
+									if (hit_mask_materials.Has(result.material_type))
 									{
-										var damage = force_len * 50.00f * alpha;
+					
+										//var damage_vel = dir * force_len_sqrt * 2.50f;
+										var impulse = (emit_total * essence_data.emit_force).SqrtSigned() * 10.00f;
+										if (!impulse.IsRealNumber()) continue; // TODO: hack
 
+										var damage = force_len * alpha * levitator.damage_mult * 5.00f;
+										var vel_hit = -result.normal * force_len_sqrt * 2.50f;
+
+										//App.WriteValue((impulse, damage, damage_vel));
+
+										if (draw_debug) region.DrawDebugDir(result.world_position, vel_hit, color: Color32BGRA.Magenta, thickness: 4);
+										if (draw_debug) region.DrawDebugCircle(result.world_position, 1.00f, Color32BGRA.Red, 4.00f);
 
 										Damage.Hit(ent_attacker: entity, ent_owner: entity, ent_target: result.entity,
-											position: result.world_position, velocity: dir, normal: -dir,
-											damage_integrity: damage, damage_durability: damage, damage_terrain: damage * 0.20f,
+											position: result.world_position, velocity: vel_hit, normal: result.normal_raw, 
+											damage_integrity: damage, damage_durability: damage * 0.75f, damage_terrain: damage * 0.50f,
 											target_material_type: result.material_type, damage_type: Damage.Type.Shockwave,
-											yield: 0.00f, size: 4.00f, impulse: force_len * 0.25f);
+											yield: 0.80f, size: 4.00f, stun: 2.50f, impulse: impulse, flags: Damage.Flags.No_Sound);
+										
 										//entity.Hit(entity, result.entity, result.world_position, dir2, -dir2, force_len * 50.00f * alpha, result.material_type, Damage.Type.Shockwave, terrain_damage_multiplier: 0.20f, size: 4.00f, knockback: 15.00f, speed: 30.00f);
-
-										App.WriteLine(damage);
-										region.DrawDebugCircle(result.world_position, 1.00f, Color32BGRA.Red, 4.00f);
 									}
 #endif
 
-									if (result.layer.HasAny(Physics.Layer.World | Physics.Layer.Essence))
+									if (result.layer.HasAny(Physics.Layer.World)) // | Physics.Layer.Essence))
 									{
 #if CLIENT
 										for (var i = 0; i < 4; i++)

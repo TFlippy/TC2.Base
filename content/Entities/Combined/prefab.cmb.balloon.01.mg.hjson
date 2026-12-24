@@ -88,31 +88,6 @@ burner.state:
 	{
 		$prefab: "levitator.01"
 
-		levitator:
-		{
-			nodes: 
-			[
-				{
-					dir: [1.000, 0.800]
-					offset: [2.000, 0.000]
-					ratio: 0.300
-					key: moveleft
-				}
-				{
-					dir: [0.000, 1.000]
-					offset: [0.000, 0.750]
-					ratio: 0.400
-					key: moveup, leftshift
-				}
-				{
-					dir: [-1.000, 0.800]
-					offset: [-2.000, 0.000]
-					ratio: 0.300
-					key: moveright
-				}
-			]
-		}
-
 		essence.container:
 		{
 			@inventory1:

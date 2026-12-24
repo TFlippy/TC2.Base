@@ -119,7 +119,7 @@ essence.container:
 	{
 		type: essence
 		flags: standalone, no_auto_pickup
-		stack_size_multiplier: 0.500
+		stack_size_multiplier: 0.400
 		
 		filter:
 		{
@@ -154,42 +154,34 @@ essence.container:
 
 levitator:
 {
+	efficiency: 0.557
+	flags: enable_damage, faction
+	offset: [0.000, 0.500]
 	nodes:
 	[
 		{
 			dir: [1.000, 0.800]
 			offset: [2.000, 0.000]
-			ratio: 0.250
+			ratio: 0.300
 			modifier: 1.000
 			key: moveleft
 		}
 		{
 			dir: [0.000, 1.000]
 			offset: [0.000, 0.750]
-			ratio: 0.500
+			ratio: 0.400
 			modifier: 1.000
-			key: moveup
+			key: moveup, leftshift
 		}
 		{
 			dir: [-1.000, 0.800]
 			offset: [-2.000, 0.000]
-			ratio: 0.250
+			ratio: 0.300
 			modifier: 1.000
 			key: moveright
 		}
+		null
 	]
-
-	flags: none
-	flags_editable: none
-
-	efficiency: 0.557
-	offset: [0.000, 0.500]
-	
-	// @light:
-	// {
-	// 	offset: [0.000, 0.000]
-	// 	texture: "essence.glow"
-	// }
 }
 
 levitator.state:
