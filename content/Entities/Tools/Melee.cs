@@ -766,6 +766,10 @@ namespace TC2.Base.Components
 		in Melee.Data melee, ref Melee.State melee_state,
 		out Vector2 pos_hit, out float modifier, out Melee.HitResults hit_results, out float dist_max, bool draw_gui, bool do_hit, bool disable_hit_filter = false)
 		{
+			// for cases when it doesn't have a holder or body parts, i.e. it attacks on its own - such as hornets
+			// otherwise it wouldn't be able to hit entities that aren't parented to anything, since both of their parents are nil entity
+			if (!ent_parent) ent_parent = ent_melee;
+
 			var penetration = melee.penetration;
 			var index_max = -1;
 			pos_hit = pos_target;
@@ -789,7 +793,7 @@ namespace TC2.Base.Components
 			layers_exclude.AddFlag(melee.hit_ignore);
 
 			Span<LinecastResult> results = FixedArray.CreateSpan16NoInit<LinecastResult>(out var buffer); // LinecastResult[16];
-			if (region.TryLinecastAll(world_position_start: pos, world_position_end: pos_target, 
+			if (region.TryLinecastAll(world_position_start: pos, world_position_end: pos_target, group: ent_melee,
 			radius: melee.thickness, hits: ref results, mask: melee.hit_mask, require: melee.hit_require, exclude: layers_exclude))
 			{
 				results.SortByDistance();
@@ -1253,7 +1257,8 @@ namespace TC2.Base.Components
 			var time = info.WorldTime;
 
 #if SERVER
-			if (control.mouse.GetKey(melee.flags.HasAny(Melee.Flags.Use_RMB) ? Mouse.Key.Right : Mouse.Key.Left) && time >= melee_state.t_next_hit && melee_state.flags.TryAddFlag(Melee.State.Flags.Hitting))
+			if (control.mouse.GetKey(melee.flags.HasAny(Melee.Flags.Use_RMB) ? Mouse.Key.Right : Mouse.Key.Left) 
+			&& time >= melee_state.t_next_hit && melee_state.flags.TryAddFlag(Melee.State.Flags.Hitting))
 			{
 				if (melee.flags.HasAny(Melee.Flags.Use_Aim_Direction))
 				{
