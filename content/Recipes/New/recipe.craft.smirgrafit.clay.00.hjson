@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.72.1"
+	$version: "0.1.78.1"
 	name: "Smirgrafit Clay"
 	desc:
 		'''
@@ -72,6 +72,63 @@
 						}
 					]
 				}
+				{
+					name: "Karban"
+					
+					type: undefined
+					flags: none
+					
+					requirements:
+					[
+						{
+							type: resource
+							material: smirglum.powder
+							amount: 2.500
+							snapping: 0.100
+							loss: 1.000
+							group: 0
+							flags: argument, primary, prerequisite
+						}
+						{
+							type: resource
+							material: karban
+							amount: 1.293548
+							snapping: 1.000
+							falloff: 0.979
+							loss: 0.765
+							group: 0
+							flags: prerequisite
+						}
+						{
+							type: work
+							work: shattering
+							amount: 150.000
+							amount_min: 75.000
+							difficulty: 6
+							step_max: 20
+							snapping: 25.000
+							falloff: 0.793
+							loss: 0.839
+							ratio: 0.706
+							group: 0
+							flags: conditional, prerequisite
+						}
+					]
+					
+					products:
+					[
+						{
+							type: resource
+							material: smirgrafit.clay
+							amount: 0.1164
+							amount_extra: 0.070
+							snapping: 0.010
+							group: 0
+							ratio: 0.969
+							flags: primary, stepped, compact, scale_to_mass
+						}
+					]
+				}
 			]
 		}
 		{
@@ -108,11 +165,12 @@
 						{
 							type: work
 							work: blending
-							amount: 30.000
-							amount_min: 40.000
-							difficulty: 16
+							amount: 22.000
+							amount_min: 100.000
+							difficulty: 14
+							step_max: 20
 							snapping: 25.000
-							falloff: 0.953
+							falloff: 0.901
 							group: 0
 							flags: conditional
 						}
