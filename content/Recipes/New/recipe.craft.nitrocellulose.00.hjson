@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.72.1"
+	$version: "0.1.78.1"
 	name: "Nitro"
 	desc:
 		'''
@@ -53,7 +53,7 @@
 							material: sulfuric_acid
 							amount: 1.626016
 							snapping: 0.100
-							loss: 0.455
+							loss: 0.655
 							ratio: 1.000
 							group: 0
 							flags: prerequisite
@@ -63,7 +63,7 @@
 							material: nitric_acid
 							amount: 0.723589
 							snapping: 0.100
-							loss: 0.835
+							loss: 0.935
 							ratio: 1.000
 							group: 0
 							flags: prerequisite
@@ -135,7 +135,7 @@
 							material: saltpeter
 							amount: 0.818182
 							snapping: 0.100
-							loss: 0.243
+							loss: 0.943
 							ratio: 1.000
 							group: 0
 							flags: prerequisite
@@ -145,7 +145,7 @@
 							material: water
 							amount: 0.864
 							snapping: 0.100
-							loss: 0.302
+							loss: 0.502
 							ratio: 1.000
 							group: 0
 							flags: prerequisite
@@ -254,7 +254,7 @@
 							material: paper
 							amount: 2.277986
 							snapping: 0.100
-							loss: 0.890
+							loss: 0.990
 							ratio: 1.000
 							group: 0
 							flags: argument, primary, prerequisite
@@ -290,7 +290,7 @@
 							amount_extra: 0.137
 							snapping: 0.010
 							group: 0
-							ratio: 0.412
+							ratio: 0.612
 							flags: primary, compact, scale_to_mass
 							spawn_flags: merge, pickup, show_notification
 						}
@@ -363,7 +363,7 @@
 							material: scrap.cloth
 							amount: 2.744195
 							snapping: 0.100
-							loss: 0.839
+							loss: 0.939
 							ratio: 1.000
 							group: 0
 							flags: primary, prerequisite
@@ -401,7 +401,7 @@
 							amount_extra: 0.054
 							snapping: 0.010
 							group: 0
-							ratio: 0.396
+							ratio: 0.526
 							flags: primary, compact, scale_to_mass
 							spawn_flags: merge, pickup, show_notification
 						}
@@ -464,7 +464,7 @@
 							material: sawdust
 							amount: 6.01421
 							snapping: 0.100
-							loss: 0.616
+							loss: 0.916
 							ratio: 1.000
 							group: 0
 							flags: primary, prerequisite
@@ -501,7 +501,7 @@
 							amount_extra: 0.356
 							snapping: 0.010
 							group: 0
-							ratio: 0.239
+							ratio: 0.459
 							flags: primary, compact, scale_to_mass
 							spawn_flags: merge, pickup, show_notification
 						}
