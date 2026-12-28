@@ -249,7 +249,7 @@ faction:
 		offset_a: [0.000, -0.625]
 		max_force: 22000.000
 		max_torque: 2000.000
-		flags: organic, control_write, facing_reset_pos, force_facing, no_sync
+		flags: organic, control_write, facing_reset_pos, force_facing, no_sync, instant_attach
 		max_stress: 2.000
 		stress_threshold: 1.250
 		material_type: flesh

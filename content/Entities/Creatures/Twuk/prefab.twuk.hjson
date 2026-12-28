@@ -273,7 +273,7 @@ faction:
 		max_stress: 3.500
 		stress_threshold: 1.500
 		stress_damp: 0.300
-		flags: organic, no_wrap, control_write, force_facing, facing_reset_pos
+		flags: organic, no_wrap, control_write, force_facing, facing_reset_pos, instant_attach
 		material_type: flesh
 
 		@animated.renderer:
@@ -554,7 +554,7 @@ faction:
 		stress_damp: 0.300
 		z: -10.000
 		material_type: flesh
-		flags: organic, no_wrap, allow_dragging, control_write, facing_reset_pos, force_facing
+		flags: organic, no_wrap, allow_dragging, control_write, facing_reset_pos, force_facing, instant_attach
 
 		@animated.renderer:
 		{
@@ -571,7 +571,7 @@ faction:
 	
 	joint.pivot:
 	{
-	
+		max_bias: 25.000
 	}
 	
 	joint.rotaryspring:

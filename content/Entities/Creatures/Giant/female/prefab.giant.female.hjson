@@ -372,7 +372,7 @@ workshop:
 		max_stress: 2.500
 		stress_threshold: 1.250
 		stress_damp: 0.300
-		flags: organic, control_write, force_facing, facing_reset_pos, no_sync
+		flags: organic, control_write, force_facing, facing_reset_pos, no_sync, instant_attach
 		material_type: flesh
 		
 		max_displacement: 1.000
@@ -396,8 +396,9 @@ workshop:
 	
 	joint.pivot:
 	{
-		max_bias: 8.000
+		// max_bias: 8.000
 		stress_mult: 0.500
+		max_bias: 25.000
 	}
 	
 	joint.rotarylimit:
@@ -588,7 +589,7 @@ workshop:
 		max_stress: 3.500
 		stress_threshold: 1.250
 		stress_damp: 0.300
-		flags: organic, control_write, force_facing, facing_reset_pos
+		flags: organic, control_write, force_facing, facing_reset_pos, instant_attach
 		material_type: flesh
 
 		attaching_distance_max: 4.000
@@ -921,7 +922,7 @@ workshop:
 
 	attachment.slot:
 	{
-		flags: use_center_of_gravity, keyboard_write, mouse_write
+		flags: use_center_of_gravity
 		flags_editable: use_center_of_gravity, locked, disabled, keyboard_read, keyboard_write, mouse_read, mouse_write, manual_aim, loose, offset, rotation
 		tags_filter:
 		{
