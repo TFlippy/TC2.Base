@@ -74,6 +74,12 @@
 			[Editor.Picker.Position(true)] public Vec2f offset_skyhook_crane_b;
 
 			[Save.NewLine]
+			public ISoundMix.Handle h_soundmix_arrive;
+			public ISoundMix.Handle h_soundmix_depart;
+			public ISoundMix.Handle h_soundmix_skyhook;
+			public ISoundMix.Handle h_soundmix_airstrike;
+
+			[Save.NewLine]
 			[Asset.Ignore] public Entity ent_target_dock;
 			[Asset.Ignore] public Entity ent_target_attack;
 			[Asset.Ignore] public Entity ent_target_cargo;

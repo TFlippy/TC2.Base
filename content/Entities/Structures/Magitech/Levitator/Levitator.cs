@@ -381,14 +381,13 @@ namespace TC2.Base.Components
 										{
 											//var dir2 = i == 0 ? Vector2.Reflect(dir, result.normal) : result.normal.GetPerpendicular(random.NextBool(0.50f));
 											var dir2 = result.normal.GetPerpendicular(i == 0);
-
 											Particle.Spawn(ref region, new Particle.Data()
 											{
 												texture = texture_smoke,
 												lifetime = random.NextFloatRange(0.50f, 1.00f) * levitator.particle_size,
 												pos = result.world_position - (dir * 1),
-												vel = dir2.RotateByRad(random.NextFloatRange(-0.10f, 0.10f)) * random.NextFloatRange(0.10f, 1.00f) * Maths.Max(len, 10.00f) * 3.00f,
-												force = new Vector2(0.00f, -0.10f) + dir.RotateByRad(random.NextFloatRange(-1.00f, 1.00f)) * random.NextFloatRange(0.90f, 1.00f) * Maths.Max(len, 1.00f),
+												vel = dir2.RotateByRad(random.NextFloatRange(-0.10f, 0.10f)) * random.NextFloatRange(0.10f, 1.00f) * Maths.Max(force_len, 10.00f) * 3.00f,
+												force = new Vector2(0.00f, -0.10f) + dir.RotateByRad(random.NextFloat(2.00f)) * random.NextFloatRange(0.90f, 1.00f) * Maths.Max(force_len, 1.00f),
 												fps = random.NextByteRange(3, 5),
 												frame_count = 64,
 												frame_count_total = 64,

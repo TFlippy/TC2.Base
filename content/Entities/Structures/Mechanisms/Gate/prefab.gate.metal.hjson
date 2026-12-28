@@ -93,7 +93,7 @@ interactable:
 		max_stress: 5.000
 		stress_threshold: 1.500
 
-		flags: none
+		flags: instant_attach
 		material_type: metal
 	}
 

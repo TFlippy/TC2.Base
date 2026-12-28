@@ -68,58 +68,61 @@ namespace TC2.Conquest
 				size: new(0.00f, 64.00f),
 				flags: GUI.Window.Flags.No_Appear_Focus))
 				{
-					var h_stance_selected = this.stance.h_stance;
-					//var ent_hovered = GUI.ent
-
-					//GUI.DrawTextCentered(ent_hovered.GetName(), position: window.GetWindowPos(), pivot: new(0.50f, 1.00f), font: GUI.Font.Superstar, size: 16, layer: GUI.Layer.Background);
-
-					static void Inner_DrawButton(Entity ent_stance, Utf8String identifier, Utf8String name, ushort h_stance, ushort h_stance_selected, Sprite sprite)
+					if (window.show)
 					{
-						var col_default = GUI.col_button.WithAlpha(128);
-						var col_selected = GUI.col_white;
+						var h_stance_selected = this.stance.h_stance;
+						//var ent_hovered = GUI.ent
 
-						if (GUI.DrawSpriteButton(identifier: identifier, sprite: sprite, size: new(GUI.RmY), scale: 3.00f, color: h_stance_selected == h_stance ? col_selected : col_default, color_pressed: col_selected))
+						//GUI.DrawTextCentered(ent_hovered.GetName(), position: window.GetWindowPos(), pivot: new(0.50f, 1.00f), font: GUI.Font.Superstar, size: 16, layer: GUI.Layer.Background);
+
+						static void Inner_DrawButton(Entity ent_stance, Utf8String identifier, Utf8String name, ushort h_stance, ushort h_stance_selected, Sprite sprite)
 						{
-							var rpc = new EditRPC
+							var col_default = GUI.col_button.WithAlpha(128);
+							var col_selected = GUI.col_white;
+
+							if (GUI.DrawSpriteButton(identifier: identifier, sprite: sprite, size: new(GUI.RmY), scale: 3.00f, color: h_stance_selected == h_stance ? col_selected : col_default, color_pressed: col_selected))
 							{
-								h_stance = h_stance
-							};
-							rpc.Send(ent_stance);
+								var rpc = new EditRPC
+								{
+									h_stance = h_stance
+								};
+								rpc.Send(ent_stance);
+							}
+							GUI.DrawHoverTooltip(name);
 						}
-						GUI.DrawHoverTooltip(name);
+
+						Inner_DrawButton(ent_stance: this.ent_stance, identifier: "bt.passive"u8, name: "Passive"u8,
+							h_stance: 0, h_stance_selected: h_stance_selected, sprite: GUI.spr_icons_widget.WithFrame(1, 6));
+
+						GUI.SameLine();
+						Inner_DrawButton(ent_stance: this.ent_stance, identifier: "bt.worker"u8, name: "Worker"u8,
+							h_stance: 1, h_stance_selected: h_stance_selected, sprite: GUI.spr_icons_widget.WithFrame(8, 6));
+
+						//GUI.SameLine();
+						//Inner_DrawButton(ent_stance: this.ent_stance, identifier: "bt.harvest"u8, name: "Harvest"u8, h_stance: 2, h_stance_selected: h_stance_selected, sprite: GUI.spr_icons_widget.WithFrame(5, 6));
+
+						GUI.SameLine();
+						Inner_DrawButton(ent_stance: this.ent_stance, identifier: "bt.combat"u8, name: "Combat"u8,
+							h_stance: 2, h_stance_selected: h_stance_selected, sprite: GUI.spr_icons_widget.WithFrame(3, 6));
+
+						ref readonly var kb = ref Control.GetKeyboard();
+						if (kb.GetKeyDown(Keyboard.Key.Tab))
+						{
+
+						}
+
+
+						//GUI.DrawWindowBackground();
+						//window.group.DrawBackground(GUI.tex_window);
+
+
+						//GUI.DrawRectFilled(rect_canvas, layer: GUI.Layer.Foreground);
+
+						//using (var group = GUI.Group.New(size: GUI.Av))
+						//{
+						//	group.DrawBackground(GUI.tex_window);
+						//}
 					}
-
-					Inner_DrawButton(ent_stance: this.ent_stance, identifier: "bt.passive"u8, name: "Passive"u8, 
-						h_stance: 0, h_stance_selected: h_stance_selected, sprite: GUI.spr_icons_widget.WithFrame(1, 6));
-					
-					GUI.SameLine();
-					Inner_DrawButton(ent_stance: this.ent_stance, identifier: "bt.worker"u8, name: "Worker"u8, 
-						h_stance: 1, h_stance_selected: h_stance_selected, sprite: GUI.spr_icons_widget.WithFrame(8, 6));
-					
-					//GUI.SameLine();
-					//Inner_DrawButton(ent_stance: this.ent_stance, identifier: "bt.harvest"u8, name: "Harvest"u8, h_stance: 2, h_stance_selected: h_stance_selected, sprite: GUI.spr_icons_widget.WithFrame(5, 6));
-					
-					GUI.SameLine();
-					Inner_DrawButton(ent_stance: this.ent_stance, identifier: "bt.combat"u8, name: "Combat"u8, 
-						h_stance: 2, h_stance_selected: h_stance_selected, sprite: GUI.spr_icons_widget.WithFrame(3, 6));
-
-					ref readonly var kb = ref Control.GetKeyboard();
-					if (kb.GetKeyDown(Keyboard.Key.Tab))
-					{
-						
-					}
-
-
-					//GUI.DrawWindowBackground();
-					//window.group.DrawBackground(GUI.tex_window);
-
-
-					//GUI.DrawRectFilled(rect_canvas, layer: GUI.Layer.Foreground);
-
-					//using (var group = GUI.Group.New(size: GUI.Av))
-					//{
-					//	group.DrawBackground(GUI.tex_window);
-					//}
 				}
 			}
 		}

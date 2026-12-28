@@ -45,7 +45,10 @@ namespace TC2.Conquest
 				size: new(0.00f, 64.00f),
 				flags: GUI.Window.Flags.No_Appear_Focus))
 				{
+					if (window.show)
+					{
 
+					}
 				}
 			}
 		}

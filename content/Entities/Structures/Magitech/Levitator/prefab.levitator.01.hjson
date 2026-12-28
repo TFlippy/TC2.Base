@@ -155,7 +155,7 @@ essence.container:
 levitator:
 {
 	efficiency: 0.557
-	flags: enable_damage, faction
+	flags: faction
 	offset: [0.000, 0.500]
 	nodes:
 	[

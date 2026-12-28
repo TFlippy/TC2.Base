@@ -157,6 +157,8 @@ essence.container:
 
 levitator:
 {
+	flags: faction
+
 	nodes:
 	[
 		{

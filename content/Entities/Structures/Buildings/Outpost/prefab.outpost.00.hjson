@@ -88,6 +88,9 @@ entrance.linkable:
 
 storage:
 {
+	flags: allow_auto_store
+	auto_store_size: [7, 5]
+
 	@inventory16:
 	{
 		type: storage

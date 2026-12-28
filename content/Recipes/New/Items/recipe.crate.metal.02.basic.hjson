@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.64.1"
+	$version: "0.1.78.1"
 	name: "Crate (Metal, Large)"
 	tips: []
 	
@@ -188,23 +188,23 @@
 	
 	type: workshop
 	flags: no_amount_multiplier, blueprintable, item, wip
-	tags: workbench, manual, crafting, complex, large, assembling, metalworking, construction
+	tags: workbench, manual, crafting, simple, large, assembling, metalworking, construction
 	hints: none
 	connotations: none
-	infrastructure: vise, large_surface, workbench
+	infrastructure: vise, workbench
 	infrastructure_exclude: none
 	
 	icon:
 	{
 		texture: crate.metal.02
 	}
-	icon_offset: [0.000, 5.000]
+	icon_offset: [0.000, 2.000]
 	
 	color_frame: "0xffaeb59a"
 	color_button: "0xff9dd80f"
 	button_name: "Craft"
-	rank: 2000.000
-	frame_size: [64.000, 64.000]
+	rank: 2000.100
+	frame_size: [64.000, 48.000]
 	
 	min: 1
 	max: 1

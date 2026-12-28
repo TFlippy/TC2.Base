@@ -145,7 +145,7 @@ rope.renderer:
 		max_torque: 50000.000
 		max_stress: 4.000
 		stress_threshold: 1.500
-		flags: control_read, control_write
+		flags: control_read, control_write, instant_attach
 		material_type: metal
 	}
 

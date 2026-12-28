@@ -20,7 +20,7 @@ body:
 		mask: world, building
 		exclude: none
 		
-		mass: 258.000
+		mass: 190.000
 		radius: 0.250
 		friction: 0.500
 		elasticity: 0.500
@@ -35,7 +35,7 @@ body:
 
 health:
 {
-	max: 16000.000
+	max: 25000.000
 }
 
 animated.renderer:

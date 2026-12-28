@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.70.1"
+	$version: "0.1.78.1"
 	name: "Flagpole (Metal)"
 	desc:
 		'''
@@ -11,12 +11,20 @@
 		"Cannot be placed outside faction-owned territory"
 	]
 	
+	related_materials:
+	{
+		steel.rod: input, auto_generated
+		steel.frames: input, auto_generated
+		brick.concrete: input, auto_generated
+		cloth: input, auto_generated
+	}
+	
 	requirements:
 	[
 		{
 			type: resource
 			material: steel.rod
-			amount: 25.000
+			amount: 15.000
 			group: 0
 			flags: prerequisite
 		}
@@ -30,7 +38,7 @@
 		{
 			type: resource
 			material: brick.concrete
-			amount: 20.000
+			amount: 40.000
 			group: 0
 			flags: prerequisite
 		}

@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.72.1"
+	$version: "0.1.78.1"
 	name: "Crate (Metal, Small)"
 	tips: []
 	
@@ -211,7 +211,7 @@
 	color_frame: "0xffaeb59a"
 	color_button: "0xff9dd80f"
 	button_name: "Craft"
-	rank: 2000.000
+	rank: 2000.300
 	frame_size: [48.000, 48.000]
 	
 	min: 1

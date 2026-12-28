@@ -86,7 +86,7 @@ animated.renderer:
 		mask: "cabin.metal.03.fg.mask"
 		size: [32, 32]
 	}
-	z: 195.000
+	z: 130.000
 	flags: has_damage
 }
 
