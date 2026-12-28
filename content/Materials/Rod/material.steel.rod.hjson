@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.1"
 	name: "Steel Bar"
 	name_short: "St.Bar"
 	name_imperial: "Styltyc"
@@ -117,8 +117,8 @@
 		flags: subsidized
 		categories: metals, components, construction_materials
 		
-		market_price: 54.902
-		market_price_per_kg_auto: 9.396069
+		market_price: 49.000
+		market_price_per_kg_auto: 8.385985
 		market_supply_initial_ratio: 0.879
 		
 		industries_produce: manufacturing, metallurgy

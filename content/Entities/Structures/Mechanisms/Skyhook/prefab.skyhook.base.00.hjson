@@ -74,6 +74,19 @@ nameable:
 	max_length: 16
 }
 
+depot:
+{
+	// flags: use_entrance_stockpile
+	flags: auto_assign_coalition
+
+	stock_baseline_ratio: 0.200
+	stock_initial_ratio: 0.170
+	
+	low_price_threshold: 0.200
+	low_price_multiplier: 0.290
+	low_price_falloff: 2.500
+}
+
 stockpile:
 {
 	request_types: pack, unpack, move, send, load
@@ -102,10 +115,10 @@ minimap.marker:
 
 interactable:
 {
-	flags: no_tab
-	window_size: [600, 440]
+	flags: none
+	window_size: [834, 576]
 	window_size_misc: [192, 0]
-	priority: 1.000
+	priority: 1.200
 }
 
 company:

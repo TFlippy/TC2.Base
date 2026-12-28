@@ -38,7 +38,7 @@ namespace TC2.Base.Components
 		}
 
 		[IEvent.Data]
-		public partial struct HitEvent(): IEvent
+		public partial struct HitEvent: IEvent
 		{
 			public Entity ent_attacker;
 			public Entity ent_target;
@@ -639,6 +639,7 @@ namespace TC2.Base.Components
 						Material.Type.Rubble => false,
 						Material.Type.Scrap => false,
 						Material.Type.Tool => false,
+						Material.Type.Metal_Sheet => true,
 						_ => false
 					};
 				}
@@ -832,7 +833,7 @@ namespace TC2.Base.Components
 					dist_max = len;
 				}
 
-				if (len <= dist_max + melee.thickness)
+				if (len <= dist_max) // + melee.thickness)
 				{
 					for (var i = 0; i < results.Length && penetration >= 0; i++)
 					{
@@ -1094,7 +1095,7 @@ namespace TC2.Base.Components
 				transform = transform,
 				melee = melee,
 				melee_state = melee_state,
-				pos_target = pos_target.ClampRadius(pos, dist_max + melee.thickness),
+				pos_target = pos_target.ClampRadius(pos, dist_max), // + melee.thickness),
 				pos_hit = pos_hit,
 				//valid = hit_any
 			};

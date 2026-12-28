@@ -92,13 +92,15 @@ claimable:
 
 laboratory:
 {
-	augments_capacity: 10
 	filter_tags:
 	{
-		require: manual, alchemistry
-		include: explosive, alchemistry, medical, research, science, smelting
-		exclude: large, furniture, organic, blacksmithing, salvaging, social, agriculture
+		include: agriculture, cooking, alchemistry, medical, research, social, science, forestry, smelting, fermenting, messy, explosive, dangerous
+		exclude: large, furniture, blacksmithing, salvaging, architecture
 	}
+	
+	blueprints_capacity: 4
+	augments_capacity: 10
+	flags: none
 }
 
 shop:
