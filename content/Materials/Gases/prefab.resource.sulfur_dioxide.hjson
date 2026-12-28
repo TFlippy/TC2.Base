@@ -49,14 +49,14 @@ resource:
 
 despawn:
 {
-	sleep_count_max: 33
+	sleep_count_max: 13
 	
 	interval: 7.000
 	interval_extra: 60.000
 
 	threshold_delete: 0.001
-	threshold_despawning: 0.700
+	threshold_despawning: 1.500
 
-	amount_ratio: 0.001
-	amount_ratio_extra: 0.011
+	amount_ratio: 0.006
+	amount_ratio_extra: 0.031
 }
