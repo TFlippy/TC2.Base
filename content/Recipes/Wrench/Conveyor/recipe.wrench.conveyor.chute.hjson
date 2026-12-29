@@ -1,24 +1,7 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.78.1"
 	name: "Conveyor (Chute)"
-	desc:
-		'''
-		Cheap conveyor that can carry all materials, but only downwards.
-
-		Steeper angles are more effective.
-		'''
 	tips: []
-	
-	requirements:
-	[
-		{
-			type: resource
-			material: steel.plate
-			amount: 3.500
-			group: 0
-			flags: prerequisite
-		}
-	]
 	
 	products:
 	[

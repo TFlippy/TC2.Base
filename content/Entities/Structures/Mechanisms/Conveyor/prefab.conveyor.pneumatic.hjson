@@ -25,6 +25,12 @@ conveyor:
 	throughput_min: 1.000
 	throughput_max: 20.000
 
+	filter:
+	{
+		include: solid, hard, bottled
+		exclude: powder, gravel, rock, long, heavy, large, scrap
+	}
+
 	scale_multiplier: 0.1750
 
 	sound: "conveyor.move.01"

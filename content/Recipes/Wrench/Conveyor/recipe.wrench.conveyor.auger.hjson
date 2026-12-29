@@ -1,38 +1,7 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.78.1"
 	name: "Conveyor (Auger)"
-	desc:
-		'''
-		Helical conveyor used for transporting liquids and granular materials at any angle of inclination.
-
-		Requires mechanical power.
-		'''
 	tips: []
-	
-	requirements:
-	[
-		{
-			type: resource
-			material: steel.ingot
-			amount: 1.700
-			group: 0
-			flags: prerequisite
-		}
-		{
-			type: resource
-			material: lubricant
-			amount: 0.200
-			group: 0
-			flags: prerequisite
-		}
-		{
-			type: resource
-			material: machine_parts
-			amount: 4.000
-			group: 0
-			flags: prerequisite
-		}
-	]
 	
 	products:
 	[

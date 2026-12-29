@@ -1,29 +1,7 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.78.1"
 	name: "Conveyor (Magnetic)"
-	desc:
-		'''
-		Chain-based conveyor for fast transport and filtering of magnetic materials.
-		'''
 	tips: []
-	
-	requirements:
-	[
-		{
-			type: resource
-			material: steel.plate
-			amount: 2.200
-			group: 0
-			flags: prerequisite
-		}
-		{
-			type: resource
-			material: machine_parts
-			amount: 1.000
-			group: 0
-			flags: prerequisite
-		}
-	]
 	
 	products:
 	[

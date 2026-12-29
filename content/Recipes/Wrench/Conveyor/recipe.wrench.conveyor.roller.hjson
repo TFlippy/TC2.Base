@@ -2,18 +2,7 @@
 	$version: "0.1.76.0"
 	name: "Conveyor (Roller)"
 	tips: []
-	
-	requirements:
-	[
-		{
-			type: resource
-			material: steel.plate
-			amount: 3.500
-			group: 0
-			flags: prerequisite
-		}
-	]
-	
+
 	products:
 	[
 		{

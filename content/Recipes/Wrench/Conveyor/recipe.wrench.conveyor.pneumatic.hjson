@@ -1,37 +1,8 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.78.1"
 	name: "Conveyor (Pneumatic)"
-	desc:
-		'''
-		Flexible conveyor with adjustable filtering.
-		'''
 	tips: []
-	
-	requirements:
-	[
-		{
-			type: resource
-			material: steel.plate
-			amount: 2.200
-			group: 0
-			flags: prerequisite
-		}
-		{
-			type: resource
-			material: machine_parts
-			amount: 0.400
-			group: 0
-			flags: prerequisite
-		}
-		{
-			type: resource
-			material: pellet.motion
-			amount: 1.000
-			group: 0
-			flags: prerequisite
-		}
-	]
-	
+
 	products:
 	[
 		{

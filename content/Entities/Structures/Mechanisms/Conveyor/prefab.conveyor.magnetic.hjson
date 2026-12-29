@@ -30,7 +30,7 @@ conveyor:
 
 	filter:
 	{
-		require: magnetic, granular
+		require: magnetic
 	}
 
 	scale_multiplier: 0.375
