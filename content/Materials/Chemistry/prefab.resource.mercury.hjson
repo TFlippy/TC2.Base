@@ -16,9 +16,9 @@ body:
 		
 		offset: [0.000, 0.375]
 		radius: 0.480
-		friction: 0.098
+		friction: 0.118
 		elasticity: 0.100
-		rigidity_dynamic: 1.000
+		// rigidity_dynamic: 1.000
 		cog_offset: [0.000, 0.125]
 		
 		material: slime

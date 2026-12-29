@@ -8,9 +8,9 @@ body:
 	{
 		radius: 1.500
 		friction: 0.770
-		elasticity: 0.120
-		rigidity_static: 0.700
-		rigidity_dynamic: 0.200
+		elasticity: 0.200
+		rigidity_static: 0.800
+		rigidity_dynamic: 0.100
 		
 		material: gas
 		miss_chance: 0.660
@@ -21,8 +21,8 @@ body:
 	}
 
 	gravity: 1.510
-	damping: 0.862
-	mass_multiplier: 275.000
+	damping: 0.412
+	mass_multiplier: 25.000
 	fall_damage_multiplier: 0.000
 }
 

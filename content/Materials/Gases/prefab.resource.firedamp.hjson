@@ -9,7 +9,7 @@ body:
 		radius: 1.000
 		friction: 0.880
 		elasticity: 0.280
-		rigidity_static: 0.680
+		rigidity_static: 0.880
 		rigidity_dynamic: 0.450
 		
 		material: gas

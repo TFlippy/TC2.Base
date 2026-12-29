@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.78.1"
 	name: "Soil"
 	name_short: "Soil"
 	name_imperial: "Zeman"
@@ -32,7 +32,7 @@
 	volume_per_stack: 1.063
 	
 	// Maximum quantity (units) per stack.
-	quantity_max: 500.000
+	quantity_max: 1000.000
 	// Minimum spawnable quantity.
 	spawn_quantity_threshold: 1.000
 	// Preferred quantity snapping for recipes.
@@ -58,14 +58,23 @@
 		market_price: 0.200
 		market_price_per_kg_auto: 0.277778
 		
-		industries_produce: agricultural, labor, low_tech, construction, mining
-		industries_consume: agricultural, construction, low_tech, military, colonization, biology, kobolds
+		industries_produce: agricultural, mining, low_tech, construction, labor
+		industries_consume: agricultural, low_tech, military, biology, construction, kobolds, colonization
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: farm, labor_camp, quarry, mine
-		buildings_consume: farm, walls, bunker, minefield, zoo
+		buildings_produce: labor_camp, mine, farm, quarry
+		buildings_consume: bunker, minefield, walls, farm, zoo
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: rural, agricultural, wilderness, overgrown, excavated, frontier
-		categories_consume: agricultural, rural, military, developing, fortified, frontier
+		categories_produce: wilderness, overgrown, frontier, agricultural, rural, excavated
+		categories_consume: military, frontier, agricultural, developing, fortified, rural
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Damage-based conversions.
