@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.78.1"
 	name: "Steel Chunk"
 	name_short: "St.Chunk"
 	name_imperial: "Styl"
@@ -39,7 +39,7 @@
 	volume_per_unit: 0.0016
 	
 	// Maximum quantity (units) per stack.
-	quantity_max: 50.000
+	quantity_max: 100.000
 	// Minimum spawnable quantity.
 	spawn_quantity_threshold: 0.100
 	// Preferred quantity snapping for recipes.
@@ -118,14 +118,23 @@
 		market_price_per_kg_auto: 4.713132
 		market_supply_initial_ratio: 0.330
 		
-		industries_produce: metallurgy, manufacturing, scrap
-		industries_consume: metallurgy, manufacturing, construction, military, engineering, scrap
+		industries_produce: manufacturing, metallurgy, scrap
+		industries_consume: manufacturing, metallurgy, scrap, military, construction, engineering
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: steel_mill, foundry, scrapyard
-		buildings_consume: foundry, steel_mill, metalworks, factory, scrapyard
+		buildings_produce: foundry, scrapyard, steel_mill
+		buildings_consume: factory, foundry, scrapyard, metalworks, steel_mill
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: industrial, mechanized, excavated
-		categories_consume: industrial, military, urban, fortified, mechanized
+		categories_produce: industrial, excavated, mechanized
+		categories_consume: military, industrial, urban, fortified, mechanized
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Damage-based conversions.

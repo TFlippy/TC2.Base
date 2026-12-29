@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.1"
 	name: "Copper Chunk"
 	name_short: "Cop.Chunk"
 	name_imperial: "Kupr"
@@ -38,7 +38,7 @@
 	volume_per_unit: 0.0016
 	
 	// Maximum quantity (units) per stack.
-	quantity_max: 50.000
+	quantity_max: 100.000
 	// Minimum spawnable quantity.
 	spawn_quantity_threshold: 0.010
 	// Preferred quantity snapping for recipes.

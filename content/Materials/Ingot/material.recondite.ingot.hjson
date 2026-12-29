@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.1"
 	$note:
 		'''
 		- Roughly 70.71% Smirglum (24.003 kg), 29.29% Silver (9.943 kg)
@@ -45,7 +45,7 @@
 	volume_per_unit: 0.0016
 	
 	// Maximum quantity (units) per stack.
-	quantity_max: 100.000
+	quantity_max: 250.000
 	// Minimum spawnable quantity.
 	spawn_quantity_threshold: 0.100
 	// Preferred quantity snapping for recipes.

@@ -11,9 +11,9 @@ body:
 		
 		offset: [0.000, 0.375]
 		radius: 0.480
-		friction: 0.300
+		friction: 0.600
 		elasticity: 0.440
-		rigidity_dynamic: 0.700		
+		// rigidity_dynamic: 0.700		
 		
 		material: metal_solid
 		layer: entity, solid, resource, conductive, heatable, bulk

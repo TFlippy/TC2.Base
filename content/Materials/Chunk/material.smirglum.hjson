@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.76.0"
+	$version: "0.1.78.1"
 	name: "Smirglum Chunk"
 	name_short: "Sg.Chunk"
 	name_imperial: "Smirglum"
@@ -39,7 +39,7 @@
 	volume_per_unit: 0.0016
 	
 	// Maximum quantity (units) per stack.
-	quantity_max: 50.000
+	quantity_max: 100.000
 	// Minimum spawnable quantity.
 	spawn_quantity_threshold: 0.100
 	// Preferred quantity snapping for recipes.
@@ -117,14 +117,23 @@
 		market_price: 82.170
 		market_price_per_kg_auto: 1.83767
 		
-		industries_produce: mining, exploration, colonization, arcane
-		industries_consume: metallurgy, arcane, high_tech, military, weapons, research, experimental
+		industries_produce: mining, arcane, colonization, exploration
+		industries_consume: high_tech, metallurgy, military, arcane, research, weapons, experimental
+		industries_buy: none
+		industries_sell: none
 		
-		buildings_produce: mine, borehole, labor_camp
-		buildings_consume: foundry, metalworks, essenceworks, laboratory
+		buildings_produce: labor_camp, mine, borehole
+		buildings_consume: foundry, laboratory, metalworks, essenceworks
+		buildings_buy: none
+		buildings_sell: none
 		
-		categories_produce: frontier, excavated, wilderness, uncharted
-		categories_consume: magitech, advanced, military, industrial, innovative
+		categories_produce: wilderness, frontier, excavated, uncharted
+		categories_consume: military, industrial, magitech, advanced, innovative
+		categories_buy: none
+		categories_sell: none
+		
+		geography_positive: none
+		geography_negative: none
 	}
 	
 	// Residues from crafting/work.
