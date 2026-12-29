@@ -78,11 +78,11 @@ actuator:
 	{
 		file: essence.device.loop.01
 		flags: start_muted
-		volume: 1.250
+		volume: 1.200
 		pitch: 0.850
 		size: 3.000
-		size_max_modifier: 0.550
-		doppler: 1.000
+		size_max_modifier: 0.500
+		doppler: 1.200
 		priority: 0.400
 	}
 
