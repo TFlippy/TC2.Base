@@ -201,7 +201,7 @@ crafter:
 	@inventory8:
 	{
 		type: waste
-		flags: standalone, allow_ducts, ignore_mass, vertical
+		flags: standalone, allow_ducts, ignore_mass, vertical, faction
 		stack_size_multiplier: 4.000
 		
 		offset: [0.000, 0.000]

@@ -69,6 +69,6 @@ interactable:
 shipment:
 {	
 	type: tools
-	flags: keep_items, allow_withdraw, allow_deposit, public
+	flags: keep_items, allow_withdraw, allow_deposit, public, faction
 	layout: large
 }

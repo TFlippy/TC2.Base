@@ -138,7 +138,7 @@ crafter:
 	@inventory8:
 	{
 		type: waste
-		flags: standalone, allow_ducts, ignore_mass, vertical
+		flags: standalone, allow_ducts, ignore_mass, vertical, faction
 		stack_size_multiplier: 2.000
 		
 		offset: [0.000, 0.000]
@@ -416,7 +416,7 @@ air.container:
 
 burner:
 {
-	flags: show_misc
+	flags: show_misc, faction
 	type: liquid
 	area_fuel: 0.800
 	area_aux: 0.007854
@@ -466,7 +466,7 @@ burner.state:
 	{
 		stack_size_multiplier: 0.500
 		type: input
-		flags: allow_ducts, ignore_mass, no_auto_pickup
+		flags: allow_ducts, ignore_mass, no_auto_pickup, faction
 		offset: [-0.250, 1.125]
 		filter:
 		{
