@@ -210,7 +210,7 @@ lamp:
 
 checkpoint:
 {
-
+	flags_editable: lockdown
 }
 
 address:

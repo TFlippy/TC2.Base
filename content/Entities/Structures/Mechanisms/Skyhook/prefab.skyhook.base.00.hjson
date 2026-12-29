@@ -145,6 +145,8 @@ spawn:
 
 checkpoint:
 {
+	flags_editable: lockdown
+
 	@inventory16:
 	{
 		type: stockpile

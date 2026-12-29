@@ -214,7 +214,7 @@ shipment:
 
 checkpoint:
 {
-
+	flags_editable: lockdown
 }
 
 entrance.linkable:
