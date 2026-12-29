@@ -92,7 +92,7 @@ crafter:
 	h_crafter: cauldron.00
 	flags: assignable, manual
 	distance_max: 6.000
-	temperature_max: 939.100
+	temperature_max: 1234.150
 	pressure_max: 1.500
 	
 	offset: [0.000, 0.000]

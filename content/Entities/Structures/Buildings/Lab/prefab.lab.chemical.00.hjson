@@ -37,9 +37,9 @@ animated.renderer:
 interactable:
 {
 	flags: no_tab
+	window_size: [740, 600]
+	window_size_misc: [144, 0]
 	priority: 1.000
-	window_size: [740.000, 600.000]
-	window_size_misc: [192.000, 0.000]
 }
 
 health:
@@ -75,15 +75,15 @@ nameable:
 	max_length: 16
 }
 
-address:
-{
+// address:
+// {
 	
-}
+// }
 
-entrance.linkable:
-{
+// entrance.linkable:
+// {
 
-}
+// }
 
 claimable:
 {
@@ -127,13 +127,16 @@ shop:
 
 crafter:
 {
-	flags: no_gui
+	h_crafter: lab.chemical.00
+	flags: assignable, machine
+	distance_max: 8.000
+	temperature_max: 1500.000
+	pressure_max: 20.000
+	
 	tools: pencil, paper, ruler, spanner, pliers, tweezers, magnifying_glass, bucket, paintbrush, syringe, towel, spatula, tongs, knife
-	machinery: heater
 	infrastructure: spigot, cauldron, oven, lab_glassware, pressure_cooker, dishes, bottle, barrel, table, chair, rack
 	environment: workshop, stationary, clean, reinforced
-	temperature_max: 1000.000
-	pressure_max: 20.000
+	offset: [0.000, 0.000]
 
 	@inventory8:
 	{
@@ -304,14 +307,14 @@ essence.container:
 {
 	stability: 0.950
 	health_threshold: 0.100
-	glow_modifier: 3.500
+	glow_modifier: 1.500
 	flags: show_gui, allow_edit_rate, faction
 
 	@inventory1:
 	{
 		type: essence
 		flags: ignore_mass, no_auto_pickup, faction
-		stack_size_multiplier: 0.050
+		stack_size_multiplier: 0.100
 		
 		filter:
 		{
@@ -343,10 +346,14 @@ essence.container:
 
 heat:
 {
-	temperature_high: 620.000
-	temperature_operating: 1337.000
+	temperature_medium: 600.000
+	temperature_high: 1000.000
+	temperature_ignite: 1615.000
+	temperature_operating: 1537.000
+	temperature_breakdown: 1850.000
 	cool_rate: 11.500
 	heat_capacity_extra: 150.000
+	heat_damage_mult: 0.180
 	flags: exclude_body_mass, no_gui
 	offset: [2.000, -0.250]
 	size: [0.125, 0.125]
@@ -398,6 +405,7 @@ air.vent|"exhaust":
 	offset: [0.375, -3.500]
 	rotation: -1.571
 	cross_section: 0.100
+	leak_ratio: 0.010
 }
 
 air.vent|"intake":
@@ -407,6 +415,7 @@ air.vent|"intake":
 	offset: [2.000, -0.875]
 	rotation: 1.571
 	cross_section: 0.150
+	leak_ratio: 0.010
 }
 
 air.container:
@@ -419,9 +428,9 @@ burner:
 	flags: show_misc, faction
 	type: liquid
 	area_fuel: 0.800
-	area_aux: 0.007854
+	area_aux: 0.010
 	temperature_max: 2200.000
-	insulation: 0.450
+	insulation: 0.750
 
 	// @inventory1:
 	// {

@@ -196,7 +196,7 @@ crafter:
 	machinery: heater, burner, stove
 	infrastructure: oven, anvil, forge, barrel, table, chair, vise, rack, crucible
 	environment: workshop, stationary, dirty, noisy
-	temperature_max: 893.150
+	temperature_max: 1593.150
 
 	@inventory8:
 	{
@@ -244,7 +244,8 @@ essence.container:
 {
 	stability: 0.950
 	health_threshold: 0.100
-	glow_modifier: 1.800
+	glow_modifier: 1.000
+	heat_modifier: 1.500
 	emit_type: stressor
 	flags: show_gui, allow_edit_rate, faction
 
@@ -285,11 +286,13 @@ essence.container:
 
 heat:
 {
-	temperature_medium: 750.000
-	temperature_high: 1400.000
-	temperature_breakdown: 1750.000
+	temperature_medium: 700.000
+	temperature_high: 1250.000
+	temperature_ignite: 1615.000
+	temperature_operating: 1593.150
+	temperature_breakdown: 1850.000
 	cool_rate: 13.000
-	heat_capacity_extra: 2000.000
+	heat_capacity_extra: 1000.000
 	heat_capacity_mult: 6.000
 	heat_damage_mult: 0.100
 	flags: exclude_body_mass, no_gui

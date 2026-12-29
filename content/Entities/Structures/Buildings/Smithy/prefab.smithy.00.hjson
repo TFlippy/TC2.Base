@@ -291,8 +291,8 @@ heat:
 		
 	@sound.emitter:
 	{
-		file: furnace_loop
 		flags: start_muted
+		file: mount.turn.loop.02
 		volume: 1.100
 		pitch: 1.100
 		size_max_modifier: 0.850

@@ -192,7 +192,8 @@ personnel:
 heat:
 {
 	temperature_medium: 750.000
-	temperature_high: 1000.000
+	temperature_high: 1100.000
+	temperature_operating: 1400.000
 	temperature_breakdown: 1750.000
 	cool_rate: 13.000
 	heat_capacity_extra: 80.000
@@ -236,7 +237,7 @@ crafter:
 	machinery: lathe, mill, planer
 	environment: workshop, stationary, dirty, noisy, reinforced, durable, sturdy
 	
-	temperature_max: 893.150
+	temperature_max: 1400.000
 	pressure_max: 0.000
 
 	@inventory8:

@@ -120,7 +120,7 @@ crafter:
 	h_crafter: distillery.00
 	flags: assignable, machine
 	distance_max: 6.000
-	temperature_max: 1037.900
+	temperature_max: 998.3445
 	pressure_max: 500.000
 	
 	tools: none
@@ -246,7 +246,7 @@ heat:
 	temperature_high: 951.993
 	temperature_ignite: 1207.770
 	temperature_operating: 998.3445
-	temperature_melt: 1357.770
+	temperature_melt: 1457.770
 	temperature_breakdown: 1835.000
 	cool_rate: 20.000
 	heat_capacity_extra: 300.000
@@ -272,8 +272,8 @@ heat:
 		
 	@sound.emitter:
 	{
-		file: furnace_loop
 		flags: start_muted
+		file: mount.turn.loop.02
 		volume: 1.100
 		pitch: 1.100
 		size_max_modifier: 0.850
