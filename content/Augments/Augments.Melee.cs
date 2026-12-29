@@ -24,10 +24,10 @@ namespace TC2.Base
 					return !augments.HasAugment(handle);
 				},
 
-				apply_0: static (ref context, ref data, ref handle, augments) =>
-				{			
+				apply_1: static (ref context, ref data, ref handle, augments) =>
+				{
 					data.knockback += (context.mass_new * 50.00f).Sqrt();
-					
+
 					switch (data.category)
 					{
 						case Melee.Category.Pointed:
@@ -65,10 +65,7 @@ namespace TC2.Base
 					{
 						body.mass_multiplier *= 1.30f;
 					}
-				},
 
-				apply_1: static (ref context, ref data, ref handle, augments) =>
-				{
 					foreach (ref var requirement in context.requirements_new)
 					{
 						if (requirement.type == Crafting.Requirement.Type.Resource)
@@ -170,7 +167,7 @@ namespace TC2.Base
 					size.X *= 0.50f;
 
 					var dirty = false;
-					dirty |= GUI.Picker("offset", "Offset", size: size, ref offset, min: new Vector2(-0.50f, -0.50f), max: new Vector2(0.50f, 0.50f));
+					dirty |= GUI.Picker("offset"u8, "Offset"u8, size: size, ref offset, min: new Vector2(-0.50f, -0.50f), max: new Vector2(0.50f, 0.50f));
 
 					return dirty;
 				},
@@ -210,9 +207,9 @@ namespace TC2.Base
 				{
 					data.max_distance *= 1.20f;
 					data.cooldown *= 1.10f;
-					data.damage_base *= 1.15f;
+					data.damage_base *= 1.12f;
 					data.sound_pitch *= 0.97f;
-					data.thickness *= 1.02f;
+					data.thickness *= 1.05f;
 				},
 
 				apply_1: static (ref context, ref data, ref handle, augments) =>
@@ -271,7 +268,7 @@ namespace TC2.Base
 				identifier: "melee.uneven_strike",
 				category: "Melee",
 				name: "Uneven Strike",
-				description: "Reduces base damage, but also increases bonus damage.",
+				description: "Reduces base damage while increasing bonus damage and AoE.",
 
 				can_add_simple: static (ref handle, augments) =>
 				{
@@ -285,12 +282,26 @@ namespace TC2.Base
 
 				apply_0: static (ref context, ref data, ref handle, augments) =>
 				{
-					data.damage_bonus += data.damage_base * 0.50f;
-					data.damage_base *= 0.80f;
+					//data.damage_bonus += Maths.Pow(data.damage_base * 0.80f, 0.80f);
+					data.damage_base *= 0.81f;
+					//data.damage_bonus *= 1.04f;
+					data.primary_damage_multiplier *= 0.92f;
+					data.secondary_damage_multiplier *= 1.11f;
 				},
 
 				apply_1: static (ref context, ref data, ref handle, augments) =>
 				{
+					data.aoe *= 1.10f;
+					data.thickness *= 1.16f;
+					data.damage_bonus += Maths.Pow(data.damage_base * 1.35f, 0.80f);
+					data.damage_bonus *= 1.09f;
+					data.damage_base *= 0.85f;
+
+					if (augments.GetCount(handle) > 1)
+					{
+						data.flags.AddFlag(Melee.Flags.Friendly_Fire);
+					}
+
 					foreach (ref var requirement in context.requirements_new)
 					{
 						if (requirement.type == Crafting.Requirement.Type.Resource)
@@ -310,7 +321,7 @@ namespace TC2.Base
 				identifier: "melee.reliable_strike",
 				category: "Melee",
 				name: "Reliable Strike",
-				description: "Half of the weapon's bonus damage is converted to base damage",
+				description: "Converts part of the weapon's bonus damage into base damage.",
 
 				can_add_simple: static (ref handle, augments) =>
 				{
@@ -325,8 +336,11 @@ namespace TC2.Base
 
 				apply_0: static (ref context, ref data, ref handle, augments) =>
 				{
-					data.damage_base += data.damage_bonus * 0.50f;
-					data.damage_bonus *= 0.50f;
+					data.damage_base += Maths.Pow(data.damage_bonus * 0.85f, 0.85f);
+					data.damage_bonus *= 0.55f;
+					data.armor_pierce += Maths.Pow((data.damage_bonus + 60.00f) * 0.80f, 0.82f); //.SnapCeil(10);
+					data.armor_pierce *= 1.09f;
+					data.aoe *= 0.90f;
 				},
 
 				apply_1: static (ref context, ref data, ref handle, augments) =>
@@ -355,32 +369,41 @@ namespace TC2.Base
 
 				can_add_simple: static (ref handle, augments) =>
 				{
-					return augments.GetCount(handle) < 2;
+					return !augments.HasAugment(handle);
 				},
 
 				can_add: static (ref context, in data, ref handle, augments) =>
 				{
 					if (data.category != Melee.Category.Blunt) return false;
-					return augments.GetCount(handle) < 2;
+					return !augments.HasAugment(handle);
 				},
 
 				apply_0: static (ref context, ref data, ref handle, augments) =>
 				{
-					data.damage_base *= 0.80f;
+					data.damage_base *= 0.84f;
 					data.damage_bonus *= 0.90f;
 					data.knockback *= 0.30f;
 					data.cooldown *= 0.75f;
-					// TODO: This should reduce the weight as well
+					data.primary_damage_multiplier *= 0.77f;
+					data.disarm_chance *= 0.92f;
+				},
 
+				apply_1: static (ref context, ref data, ref handle, augments) =>
+				{
+					//data.damage_base *= 0.84f;
+					//data.damage_bonus *= 0.90f;
+					//data.knockback *= 0.30f;
+					//data.cooldown *= 0.75f;
+					//data.primary_damage_multiplier *= 0.77f;
+					//data.disarm_chance *= 0.92f;
+
+					// TODO: This should reduce the weight as well
 					ref var body = ref context.GetComponent<Body.Data>();
 					if (body.IsNotNull())
 					{
 						body.mass_multiplier *= 0.70f;
 					}
-				},
 
-				apply_1: static (ref context, ref data, ref handle, augments) =>
-				{
 					foreach (ref var requirement in context.requirements_new)
 					{
 						if (requirement.type == Crafting.Requirement.Type.Resource)
@@ -422,19 +445,20 @@ namespace TC2.Base
 				{
 					data.damage_base *= 0.90f;
 					data.damage_bonus *= 0.90f;
+					data.terrain_damage_multiplier *= 1.08f;
 					data.yield = Maths.Clamp(data.yield + 0.10f, 0.00f, 1.50f);
 				},
 
 				apply_1: static (ref context, ref data, ref handle, augments) =>
 				{
-					foreach (ref var requirement in context.requirements_new)
-					{
-						if (requirement.type == Crafting.Requirement.Type.Work)
-						{
-							requirement.amount *= 1.20f;
-							requirement.difficulty += 3;
-						}
-					}
+					//foreach (ref var requirement in context.requirements_new)
+					//{
+					//	if (requirement.type == Crafting.Requirement.Type.Work)
+					//	{
+					//		requirement.amount *= 1.20f;
+					//		requirement.difficulty += 3;
+					//	}
+					//}
 				}
 			));
 
@@ -452,7 +476,7 @@ namespace TC2.Base
 
 				can_add: static (ref context, in data, ref handle, augments) =>
 				{
-					return data.damage_base > 0.00f || data.damage_bonus > 0.00f;
+					return (data.damage_base > 0.00f || data.damage_bonus > 0.00f) && !augments.HasAugment(handle);
 				},
 
 				finalize: static (ref context, ref data, ref handle, augments) =>
