@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.1"
 	name: "Copper Gravel"
 	name_short: "Cop.Gravel"
 	name_imperial: "Kuprsterk"
@@ -35,7 +35,7 @@
 	mass_per_unit: 1.150
 	
 	// Maximum quantity (units) per stack.
-	quantity_max: 500.000
+	quantity_max: 1000.000
 	// Minimum spawnable quantity.
 	spawn_quantity_threshold: 0.200
 	// Preferred quantity snapping for recipes.
