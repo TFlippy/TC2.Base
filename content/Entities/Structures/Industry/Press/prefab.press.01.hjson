@@ -256,7 +256,7 @@ workshop:
 	@inventory4:
 	{
 		type: workshop
-		flags: standalone, allow_ducts, ignore_mass
+		flags: standalone, allow_ducts, ignore_mass, faction
 		stack_size_multiplier: 2.000
 		
 		filter:
@@ -302,7 +302,7 @@ shipment:
 {
 	type: crafting
 	layout: square
-	flags: keep_items, allow_deposit, use_misc, no_empty_deposit, crafting, no_body_mass
+	flags: keep_items, allow_deposit, use_misc, no_empty_deposit, crafting, no_body_mass, faction
 	color: "0xfff0c63e"
 }
 

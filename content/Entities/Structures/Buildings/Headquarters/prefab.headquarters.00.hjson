@@ -106,7 +106,7 @@ claimable:
 
 claimer:
 {
-	radius: 40.000
+	radius: 64.000
 	strength: 20.000
 	falloff: 2.000
 }

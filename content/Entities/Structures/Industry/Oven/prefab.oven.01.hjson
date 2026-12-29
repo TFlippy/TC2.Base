@@ -78,6 +78,16 @@ transform:
 
 }
 
+faction:
+{
+
+}
+
+claimable:
+{
+	flags: no_menu, enable_wololo
+}
+
 interactable:
 {
 	flags: no_tab
@@ -138,7 +148,7 @@ crafter:
 	@inventory1:
 	{
 		type: gas
-		flags: standalone, allow_ducts, ignore_mass
+		flags: standalone, allow_ducts, ignore_mass, faction
 		stack_size_multiplier: 1.000
 		
 		filter:
@@ -152,7 +162,7 @@ crafter:
 	@inventory4:
 	{
 		type: output
-		flags: standalone, allow_ducts, ignore_mass, no_auto_pickup, vertical
+		flags: standalone, allow_ducts, ignore_mass, no_auto_pickup, vertical, faction
 		stack_size_multiplier: 1.000
 		
 		filter:
@@ -181,7 +191,7 @@ workshop:
 	@inventory8:
 	{		
 		type: workshop
-		flags: standalone, allow_ducts, ignore_mass, no_auto_pickup, vertical
+		flags: standalone, allow_ducts, ignore_mass, no_auto_pickup, vertical, faction
 		stack_size_multiplier: 1.000
 		
 		filter:
@@ -254,7 +264,7 @@ air.container:
 
 burner:
 {
-	flags: show_misc
+	flags: show_misc, faction
 	type: liquid
 	area_fuel: 0.300
 	area_aux: 0.006854
@@ -321,6 +331,6 @@ shipment:
 {
 	type: crafting
 	layout: square
-	flags: keep_items, allow_deposit, use_misc, no_empty_deposit, crafting
+	flags: keep_items, allow_deposit, use_misc, no_empty_deposit, crafting, faction
 	color: "0xfff0c63e"
 }

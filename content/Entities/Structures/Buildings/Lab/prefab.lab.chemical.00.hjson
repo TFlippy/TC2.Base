@@ -362,7 +362,7 @@ heat:
 	@sound.emitter:
 	{
 		flags: start_muted
-		file: "overheat_loop"
+		file: mount.turn.loop.02
 		volume: 1.000
 		pitch: 1.000
 	}

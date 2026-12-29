@@ -81,15 +81,15 @@ nameable:
 	max_length: 16
 }
 
-address:
-{
+// address:
+// {
 	
-}
+// }
 
-entrance.linkable:
-{
+// entrance.linkable:
+// {
 
-}
+// }
 
 laboratory:
 {
@@ -132,10 +132,10 @@ workshop:
 	@inventory16:
 	{
 		type: workshop
-		flags: standalone, ignore_mass, public, faction
+		flags: standalone, allow_ducts, ignore_mass, public, faction
 		stack_size_multiplier: 1.000
 		
-		offset: [0.000, 0.000]
+		offset: [1.125, 1.250]
 
 		filter:
 		{
@@ -320,7 +320,7 @@ shipment:
 {
 	type: crafting
 	layout: square
-	flags: keep_items, allow_deposit, use_misc, no_empty_deposit, crafting, no_body_mass
+	flags: keep_items, allow_deposit, use_misc, no_empty_deposit, crafting, no_body_mass, faction
 	color: "0xfff0c63e"
 }
 

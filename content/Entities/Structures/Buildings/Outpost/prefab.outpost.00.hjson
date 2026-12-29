@@ -113,7 +113,7 @@ headquarters:
 
 claimer:
 {
-	radius: 32.000
+	radius: 40.000
 	strength: 5.000
 	falloff: 2.500
 }

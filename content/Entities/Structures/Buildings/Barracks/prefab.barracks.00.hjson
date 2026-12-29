@@ -96,7 +96,10 @@ shipment:
 
 storage:
 {
-	@inventory8:
+	flags: allow_auto_store
+	auto_store_size: [9, 6]
+	
+	@inventory16:
 	{
 		type: storage
 		flags: standalone, ignore_mass, faction

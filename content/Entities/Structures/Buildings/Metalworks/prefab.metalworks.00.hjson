@@ -147,7 +147,7 @@ shipment:
 {
 	type: crafting
 	layout: square
-	flags: keep_items, allow_deposit, use_misc, no_empty_deposit, crafting, no_body_mass
+	flags: keep_items, allow_deposit, use_misc, no_empty_deposit, crafting, no_body_mass, faction
 	color: "0xfff0c63e"
 }
 
@@ -268,10 +268,11 @@ essence.container:
 	{
 		flags: start_muted
 		volume: 0.500
-		pitch: 1.730
-		size: 0.350
-		size_max_modifier: 0.700
-		spread: 80.000
+		pitch: 1.250
+		size: 7.000
+		size_max_modifier: 0.600
+		spread: 90.000
+		offset: [-2.125, 0.250]
 	}
 
 	@light:
@@ -307,7 +308,7 @@ heat:
 	@sound.emitter:
 	{
 		flags: start_muted
-		file: "overheat_loop"
+		file: mount.turn.loop.02
 		volume: 1.000
 		pitch: 1.000
 	}

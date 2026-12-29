@@ -80,15 +80,15 @@ nameable:
 	max_length: 16
 }
 
-address:
-{
+// address:
+// {
 	
-}
+// }
 
-entrance.linkable:
-{
+// entrance.linkable:
+// {
 
-}
+// }
 
 laboratory:
 {
