@@ -55,10 +55,10 @@ despawn:
 	amount_ratio_extra: 0.0040
 
 	threshold_delete: 0.001
-	threshold_despawning: 0.030
+	threshold_despawning: 0.400
 	
-	interval: 20.000
-	interval_extra: 30.000
+	interval: 15.000
+	interval_extra: 25.000
 	
-	sleep_count_max: 87
+	sleep_count_max: 37
 }

@@ -69,4 +69,6 @@ despawn:
 
 	amount_ratio: 0.010
 	amount_ratio_extra: 0.050
+
+	flags: ignore_sleep
 }

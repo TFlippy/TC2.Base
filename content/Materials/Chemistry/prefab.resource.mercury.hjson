@@ -118,7 +118,7 @@ norotate:
 
 despawn:
 {
-	flags: no_despawn
+	flags: no_despawn, ignore_sleep
 
 	sleep_count_max: 74
 	interval: 9.000

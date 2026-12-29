@@ -61,7 +61,7 @@ despawn:
 	amount_ratio_extra: 0.0040
 	
 	threshold_delete: 0.002
-	threshold_despawning: 0.040
+	threshold_despawning: 0.100
 	
 	interval: 15.000
 	interval_extra: 30.000

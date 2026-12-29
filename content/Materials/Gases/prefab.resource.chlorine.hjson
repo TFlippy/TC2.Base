@@ -55,4 +55,6 @@ despawn:
 	threshold_despawning: 1.000
 	amount_ratio: 0.002
 	amount_ratio_extra: 0.006
+
+	flags: ignore_sleep
 }

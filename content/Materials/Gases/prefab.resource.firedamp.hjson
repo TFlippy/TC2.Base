@@ -90,4 +90,6 @@ despawn:
 	interval_extra: 90.000
 	
 	sleep_count_max: 6
+
+	flags: ignore_sleep
 }

@@ -82,4 +82,6 @@ despawn:
 	interval: 18.000
 	threshold_delete: 0.001
 	threshold_despawning: 1.500
+
+	flags: ignore_sleep
 }

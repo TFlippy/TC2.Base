@@ -7,10 +7,10 @@ body:
 	@shape.circle:
 	{
 		radius: 1.500
-		friction: 0.770
+		friction: 0.170
 		elasticity: 0.200
 		rigidity_static: 0.800
-		rigidity_dynamic: 0.100
+		rigidity_dynamic: 0.500
 		
 		material: gas
 		miss_chance: 0.660
@@ -83,4 +83,6 @@ despawn:
 	interval_extra: 16.000
 	threshold_delete: 0.00005
 	threshold_despawning: 1.100
+
+	flags: ignore_sleep
 }

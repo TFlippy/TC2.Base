@@ -51,3 +51,12 @@ norotate:
 	mass_multiplier: 25.000
 	attached_multiplier: 0.500
 }
+
+despawn:
+{
+	sleep_count_max: 27
+	interval: 24.000
+	interval_extra: 42.000
+	threshold_delete: 0.010
+	threshold_despawning: 0.100
+}
