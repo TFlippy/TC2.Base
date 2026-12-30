@@ -1,25 +1,33 @@
 ﻿{
-	$version: "0.1.70.1"
-	name: "Clutch"
-	desc:
-		'''
-		Used for toggling mechanical power transmission on and off.
-		'''
+	$version: "0.1.78.1"
+	name: "Clutch (Basic)"
 	tips: []
 	
 	requirements:
 	[
 		{
 			type: resource
-			material: steel.ingot
-			amount: 7.000
+			material: steel.frames
+			amount: 8.000
+			loss: 0.075
 			group: 0
+			flags: prerequisite
 		}
 		{
 			type: resource
 			material: machine_parts
-			amount: 5.000
+			amount: 12.000
+			loss: 0.024
 			group: 0
+			flags: prerequisite
+		}
+		{
+			type: resource
+			material: steel.ingot
+			amount: 2.000
+			loss: 0.110
+			group: 0
+			flags: prerequisite
 		}
 	]
 	
@@ -34,8 +42,8 @@
 	]
 	
 	type: machinery
-	flags: debug, disabled, wip
-	tags: construction
+	flags: no_amount_multiplier, building
+	tags: complex, medium, metalworking, engineering, construction
 	hints: none
 	connotations: none
 	infrastructure: none
@@ -57,7 +65,7 @@
 	placement:
 	{
 		type: simple
-		flags: allow_placement_over_buildings
+		flags: none
 		
 		size: [1.375, 2.750]
 		
@@ -67,6 +75,11 @@
 		min_claim: 1.000
 		
 		sound: building_place
+		
+		physics_filter:
+		{
+			include: world
+		}
 		
 		mappings_replace:
 		{

@@ -11,22 +11,33 @@ body:
 {
 	type: static
 
-	@shape.box:
+	@shape.line:
 	{
-		size: [1.375, 2.750]
-		offset: [0.000, 0.000]
+		material: metal
+		miss_chance: 0.000
+		flags: none
+		tags: none
+		
+		layer: entity, building, no_overlapped_placement
+		mask: world, building
+		exclude: none
+		
+		mass: 55.000
+		radius: 0.8125
 		friction: 0.500
 		elasticity: 0.500
-		material: machine
-		mass: 45.000
-		layer: entity, building, no_overlapped_placement
-		mask: world
+		
+		cog_offset: [0.000, 0.000]
+		
+		a: [0.000, -0.750]
+		b: [0.000, 0.625]
+		offset: [0.000, 0.000]
 	}
 }
 
 health:
 {
-	max: 20000.000
+	max: 25000.000
 }
 
 animated.renderer:
@@ -102,7 +113,7 @@ transform:
 interactable:
 {
 	flags: no_tab, centered_inventory
-	window_size: [200.000, 192.000]
+	window_size: [196.000, 192.000]
 	window_size_misc: [64.000, 0.000]
 	window_offset: [-112.000, -24.000]
 }
@@ -110,6 +121,7 @@ interactable:
 module.slots:
 {
 	slot_type: motor
+	gui_size: [64, 64]
 	offset: [-0.125, -0.375]
 	z: 100.000
 }
