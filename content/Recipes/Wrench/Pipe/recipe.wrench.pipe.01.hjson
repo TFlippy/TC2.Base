@@ -1,10 +1,6 @@
 ﻿{
-	$version: "0.1.62.5"
+	$version: "0.1.78.1"
 	name: "Pipe"
-	desc:
-		'''
-		TODO: Desc
-		'''
 	tips: []
 	
 	requirements:
@@ -31,7 +27,13 @@
 	type: pipe
 	flags: wip
 	tags: none
+	hints: none
+	connotations: none
 	infrastructure: none
+	infrastructure_exclude: none
+	
+	dismantle_work: 15.000
+	dismantle_yield: 0.900
 	
 	icon:
 	{
@@ -41,9 +43,6 @@
 	color_frame: "0xffaeb59a"
 	color_button: "0xff9dd80f"
 	rank: 0.000
-	
-	dismantle_work: 15.000
-	dismantle_yield: 0.900
 	
 	placement:
 	{

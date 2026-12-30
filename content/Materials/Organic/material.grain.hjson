@@ -1,9 +1,9 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.1"
 	name: "Grain"
 	name_short: "Grain"
 	name_imperial: "Cizrni"
-	name_dumb: "Gold"
+	name_dumb: "Gold Seeds"
 	description:
 		'''
 		Raw cereal grain, likely obtained from cmazjl.

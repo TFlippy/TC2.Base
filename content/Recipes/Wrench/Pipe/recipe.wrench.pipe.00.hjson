@@ -1,10 +1,6 @@
 ﻿{
 	$version: "0.1.62.5"
-	name: "Pipe"
-	desc:
-		'''
-		TODO: Desc
-		'''
+	name: "Pipe (Large)"
 	tips: []
 	
 	requirements:

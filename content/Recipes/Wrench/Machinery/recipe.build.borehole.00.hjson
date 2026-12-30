@@ -1,0 +1,103 @@
+﻿{
+	$version: "0.1.78.1"
+	name: "Borehole"
+	tips: []
+	
+	requirements:
+	[
+		{
+			type: resource
+			material: steel.rod
+			amount: 10.000
+			group: 0
+			flags: prerequisite
+		}
+		{
+			type: prefab
+			prefab: water
+			amount: 1.000
+			group: 0
+			flags: no_consume, prerequisite
+		}
+	]
+	
+	products:
+	[
+		{
+			type: prefab
+			prefab: borehole.00
+			amount: 1.000
+			group: 0
+			flags: primary
+		}
+	]
+	
+	type: industry
+	flags: no_amount_multiplier, blueprintable, debug, disabled, wip, no_cancel
+	tags: complex, large, device, machinery, assembling, industrial, metalworking, engineering, construction
+	hints: tools, heavy, advanced, machine, destructive, mining, construction, gathering, device, industrial, tech, clumsy, large
+	connotations: heavy, interesting, machine, destructive, mining, construction, loud, industrial, scary, boring
+	infrastructure: none
+	infrastructure_exclude: none
+	
+	dismantle_work: 7.000
+	dismantle_yield: 0.800
+	
+	icon:
+	{
+		texture: borehole.00
+		size: [40, 64]
+	}
+	
+	color_frame: "0xffffe507"
+	color_button: "0xff9dd80f"
+	rank: -117.000
+	frame_size: [64.000, 64.000]
+	
+	placement:
+	{
+		type: simple
+		flags: allow_mirror_x, require_snapped
+		
+		size: [4.000, 6.000]
+		radius: 0.500
+		
+		rect_foundation: [-1.250, 0.000, 1.250, 4.000]
+		tileflags_foundation: ground
+		
+		rect_clearance: [-1.000, -3.500, 1.000, 0.000]
+		tileflags_clearance: solid
+		
+		cooldown: 1.000
+		min_support: 0.400
+		min_clearance: 0.965
+		min_claim: 1.000
+		max_range: 8.000
+		
+		rotation_max: 0.1473
+		rotation_step: 0.0491
+		rotation_offset: 3.1416
+		
+		sound: building_place
+		
+		physics_filter:
+		{
+			include: world, no_overlapped_placement
+		}
+		
+		snapping_filter:
+		{
+			include: world, water
+			exclude: construction, dynamic
+		}
+		snapping_flags: snap_to_surface, align_to_surface, add_size_to_snap_radius, use_raw_collider
+		snapping_radius: 0.500
+		
+		mappings_replace:
+		{
+		
+		}
+	}
+	
+	version: 1
+}

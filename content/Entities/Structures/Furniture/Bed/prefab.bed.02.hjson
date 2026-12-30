@@ -85,26 +85,26 @@ harvestable:
 	[
 		{
 			material: steel.ingot
-			quantity: 30.000
+			quantity: 50.000
 		}
 		{
 			material: steel.rod
-			quantity: 65.000
+			quantity: 75.000
+		}
+		{
+			material: steel.frames
+			quantity: 90.000
 		}
 		{
 			material: cloth
 			quantity: 160.000
 		}
-		{
-			material: steel.slab
-			quantity: 0.500
-		}
 	]
 	
-	thresholds: [0.676, 1.000, 1.000, 0.000]
+	thresholds: [0.676, 1.000, 1.000, 1.000]
 	
 	pct_damage_mult: [0.710, 0.999, 0.995, 1.000]
-	pct_quantity_min: [0.070, 0.053, 0.036, 1.000]
+	pct_quantity_min: [0.070, 0.053, 0.031, 0.036]
 	
-	chance_base: [0.224, 0.275, 0.218, 1.000]
+	chance_base: [0.224, 0.275, 0.298, 0.400]
 }

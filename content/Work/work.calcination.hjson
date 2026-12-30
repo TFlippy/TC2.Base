@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.64.0"
+	$version: "0.1.78.1"
 	name: "Calcination"
 	name_short: "Calcination"
 	desc:
@@ -17,9 +17,9 @@
 	flags: passive, wip
 	tags: simple, chemical, industrial, toxic
 	
-	amount_base: 1.500
+	amount_base: 2.500
 	cooldown: 3.000
-	multiplier: 4.000
+	multiplier: 5.000
 	
 	amount_jitter: 0.299
 	cooldown_jitter: 0.180

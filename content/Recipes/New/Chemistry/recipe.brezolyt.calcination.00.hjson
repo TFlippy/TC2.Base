@@ -85,8 +85,8 @@
 						{
 							type: work
 							work: calcination
-							amount: 150.000
-							amount_min: 900.000
+							amount: 100.000
+							amount_min: 500.000
 							difficulty: 5
 							snapping: 10.000
 							falloff: 0.701

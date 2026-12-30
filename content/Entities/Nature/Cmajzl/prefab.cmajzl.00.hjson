@@ -20,7 +20,7 @@ body:
 		mask: world, solid, building
 		exclude: none
 		
-		mass: 73.000
+		mass: 63.000
 		radius: 0.625
 		friction: 0.950
 		elasticity: 0.100
@@ -64,20 +64,23 @@ harvestable:
 	[
 		{
 			material: cmajzl
-			quantity: 47.000
+			quantity: 85.000
 		}
 		{
 			material: plants
-			quantity: 12.000
+			quantity: 62.000
 		}
-		null
+		{
+			material: grain
+			quantity: 29.000
+		}
 		null
 	]
 	
-	thresholds: [1.000, 1.000, 0.000, 0.000]
+	thresholds: [1.000, 1.000, 0.700, 0.000]
 	
-	pct_damage_mult: [0.892, 1.000, 0.000, 0.000]
-	pct_quantity_min: [0.075, 0.276, 0.000, 0.000]
+	pct_damage_mult: [0.892, 1.000, 1.000, 0.000]
+	pct_quantity_min: [0.075, 0.276, 0.110, 0.000]
 	
-	chance_base: [0.986, 0.522, 0.000, 0.000]
+	chance_base: [0.986, 0.522, 0.700, 0.000]
 }
