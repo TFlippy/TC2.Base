@@ -1,0 +1,66 @@
+$tags: []
+
+body:
+{
+	type: dynamic
+
+	@shape.circle:
+	{
+		radius: 2.250
+		friction: 0.980
+		elasticity: 0.980
+		rigidity_static: 0.250
+		rigidity_dynamic: 0.050
+		
+		material: gas
+		miss_chance: 1.000
+		
+		layer: entity, solid, resource, gas, ignore_melee, ignore_bullet, ignore_hover
+		mask: world, gas
+		exclude: decoration, background, barbed
+	}
+
+	gravity: -0.075
+	damping: 0.910
+	mass_multiplier: 100.000
+	fall_damage_multiplier: 0.000
+}
+
+transform:
+{
+
+}
+
+gas:
+{
+	radius: 6.500
+	size: 2.000
+	lifetime: 3.000
+	speed: 1.500
+	interval: 0.200
+	color_a: "0x22e0fff8"
+	color_b: "0x00938f9a"
+}
+
+resource:
+{
+	material: "helium"
+}
+
+health:
+{
+	max: 2000.000
+}
+
+despawn:
+{
+	sleep_count_max: 4
+	interval: 6.000
+	interval_extra: 16.000
+	threshold_delete: 0.001
+	threshold_despawning: 1.000
+	amount_ratio: 0.002
+	amount_ratio_extra: 0.011
+
+	flags: ignore_sleep
+}
