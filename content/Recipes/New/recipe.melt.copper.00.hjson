@@ -30,7 +30,7 @@
 			options:
 			[
 				{
-					name: "Chunk"
+					name: "Chunks"
 					desc: "chunks of copper "
 					
 					type: undefined
@@ -78,7 +78,7 @@
 					[
 						{
 							type: resource
-							material: scrap.copper
+							material: copper.gravel
 							amount: 0.0824
 							amount_extra: 0.0876
 							snapping: 0.010
@@ -89,7 +89,7 @@
 					]
 				}
 				{
-					name: "Brick"
+					name: "Bricks"
 					desc: "copper bricks "
 					
 					type: undefined
@@ -105,7 +105,7 @@
 							material: copper.ingot
 							amount: 1.000
 							snapping: 0.010
-							loss: 0.976
+							loss: 0.996
 							ratio: 1.000
 							group: 0
 							flags: argument, primary, prerequisite
@@ -142,7 +142,192 @@
 							amount_extra: 0.0876
 							snapping: 0.010
 							group: 0
-							ratio: 0.086
+							ratio: 0.063
+							flags: waste, use_temperature, scale_to_mass
+						}
+					]
+				}
+				{
+					name: "Sheets"
+					desc: "trashed copper sheets "
+					
+					type: undefined
+					flags: none
+					
+					suffix: " Sheets"
+					priority: 1.000
+					
+					requirements:
+					[
+						{
+							type: resource
+							material: copper.plate
+							amount: 1.000
+							snapping: 0.010
+							loss: 0.992
+							ratio: 1.000
+							group: 0
+							flags: argument, primary, prerequisite
+						}
+						{
+							type: work
+							work: trashing.metal
+							amount: 45.000
+							amount_min: 50.000
+							difficulty: 5
+							snapping: 10.000
+							falloff: 0.839
+							ratio: 0.102
+							group: 0
+							flags: conditional
+						}
+						{
+							type: temperature
+							amount: 1600.570
+							amount_min: 1357.770
+							amount_max: 2835.000
+							falloff: 0.500
+							group: 1
+							flags: no_scaling, always_evaluate
+						}
+						{
+							type: work
+							work: melting
+							amount: 80.000
+							amount_min: 150.000
+							difficulty: 7
+							step_max: 20
+							snapping: 10.000
+							falloff: 0.800
+							group: 1
+							flags: conditional
+						}
+					]
+					
+					products:
+					[
+						{
+							type: resource
+							material: scrap.copper
+							amount: 0.0824
+							amount_extra: 0.0876
+							snapping: 0.010
+							group: 0
+							ratio: 0.063
+							flags: waste, use_temperature, scale_to_mass
+						}
+					]
+				}
+				{
+					name: "Powder"
+					desc: "heaps of copper powder "
+					
+					type: undefined
+					flags: none
+					
+					suffix: " Powder"
+					priority: 1.000
+					
+					requirements:
+					[
+						{
+							type: resource
+							material: copper.powder
+							amount: 20.000
+							snapping: 0.010
+							loss: 0.996
+							ratio: 1.000
+							group: 0
+							flags: argument, primary, prerequisite
+						}
+						{
+							type: temperature
+							amount: 1600.570
+							amount_min: 1357.770
+							amount_max: 2375.000
+							falloff: 0.500
+							group: 1
+							flags: no_scaling, always_evaluate
+						}
+						{
+							type: work
+							work: melting
+							amount: 135.000
+							amount_min: 120.000
+							difficulty: 6
+							step_max: 20
+							snapping: 10.000
+							falloff: 0.766
+							group: 1
+							flags: conditional
+						}
+					]
+				}
+				{
+					name: "Scrap"
+					desc: "pieces of copper scrap "
+					
+					type: undefined
+					flags: none
+					
+					suffix: " Scrap"
+					priority: 1.000
+					
+					requirements:
+					[
+						{
+							type: resource
+							material: scrap.copper
+							amount: 5.000
+							snapping: 0.010
+							loss: 0.969
+							ratio: 1.000
+							group: 0
+							flags: argument, primary, prerequisite
+						}
+						{
+							type: temperature
+							amount: 1678.970
+							amount_min: 1357.770
+							amount_max: 2835.000
+							falloff: 0.500
+							group: 1
+							flags: no_scaling, always_evaluate
+						}
+						{
+							type: work
+							work: melting
+							amount: 165.000
+							amount_min: 220.000
+							difficulty: 8
+							step_max: 20
+							snapping: 10.000
+							falloff: 0.771
+							group: 1
+							flags: conditional
+						}
+					]
+					
+					products:
+					[
+						{
+							type: resource
+							material: copper
+							amount: 0.0534
+							amount_extra: 0.0876
+							snapping: 0.010
+							group: 0
+							ratio: 0.035
+							flags: waste, use_temperature, scale_to_mass
+						}
+						{
+							type: resource
+							material: copper.gravel
+							amount: 0.0614
+							amount_extra: 0.0886
+							snapping: 0.010
+							group: 0
+							ratio: 0.051
 							flags: waste, use_temperature, scale_to_mass
 						}
 					]
@@ -235,7 +420,7 @@
 							amount: 0.138417
 							amount_extra: 0.123618
 							group: 0
-							ratio: 0.914
+							ratio: 1.000
 							flags: residue, compact, use_temperature, scale_to_mass
 						}
 					]
@@ -254,77 +439,6 @@
 					filter_environment:
 					{
 						include: workshop, stationary, illuminated, dry
-					}
-				}
-				{
-					name: "Drilled"
-					desc: "ravaged with a hand drill, leaving behind some powderswarf and mangled metal."
-					
-					type: undefined
-					flags: merge_residue, merge_waste
-					discard_damage_type_override: sledgehammer
-					
-					prefix: "Drilled "
-					priority: 1.000
-					
-					requirements:
-					[
-						{
-							type: temperature
-							amount: 193.400
-							amount_max: 325.000
-							falloff: 2.000
-							group: 0
-							flags: no_scaling, optional
-						}
-						{
-							type: work
-							work: drilling
-							amount: 117.000
-							amount_min: 210.000
-							difficulty: 13
-							snapping: 5.000
-							falloff: 0.935
-							loss: 0.561
-							ratio: 0.220
-							group: 0
-							flags: conditional
-						}
-					]
-					
-					products:
-					[
-						{
-							type: resource
-							material: copper.powder
-							amount: 0.7284
-							amount_extra: 0.1711
-							snapping: 0.010
-							group: 0
-							ratio: 0.522
-							flags: residue, primary, compact, scale_to_mass
-						}
-						{
-							type: resource
-							material: scrap.copper
-							amount: 0.129257
-							amount_extra: 0.166483
-							group: 0
-							ratio: 0.973
-							flags: waste, scale_to_mass
-						}
-					]
-					
-					start_delay: 0.000
-					
-					filter_tools:
-					{
-						require: hand_drill
-						include: hand_drill, screwdriver, chisel, pick, knife
-					}
-					filter_infrastructure:
-					{
-						include: vise, rack, workbench
 					}
 				}
 			]
