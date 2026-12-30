@@ -1,0 +1,256 @@
+$name: "Barracks (Kobold)"
+$desc:
+	'''
+	Lots of kobolds can be crammed inside this building.
+	'''
+$tags: []
+
+body:
+{
+	type: static
+	
+	@shape.box:
+	{
+		size: [5.250, 2.750]
+		offset: [0.000, -0.125]
+		
+		mass: 700.000
+		radius: 0.500
+		friction: 0.750
+		elasticity: 0.250
+		
+		material: building_reinforced
+		
+		layer: entity, building, support, ignore_melee, ignore_bullet, storage
+		mask: world, building
+	}
+}
+
+animated.renderer:
+{
+	sprite:
+	{
+		texture: "barracks.02"
+		mask: "barracks.02.mask"
+	}
+	z: -300.000
+}
+
+interactable:
+{
+	flags: no_tab
+	window_size: [720, 528]
+	window_size_misc: [192, 0]
+	priority: 1.500
+}
+
+health:
+{
+	max: 38500.000
+}
+
+faction.colorable:
+{
+	intensity_a: 0.600
+}
+
+faction:
+{
+
+}
+
+claimable:
+{
+	flags: allow_owner_unclaim
+}
+
+transform:
+{
+
+}
+
+building:
+{
+
+}
+
+nameable:
+{
+	tags: lame, homely, food, male
+	type: consumable
+	flags: randomize
+	max_length: 16
+}
+
+address:
+{
+	
+}
+
+entrance.linkable:
+{
+
+}
+
+shipment:
+{
+	flags: keep_items, allow_withdraw, allow_deposit, no_gui, faction
+	type: armory
+	layout: large
+}
+
+storage:
+{
+	flags: allow_auto_store
+	auto_store_size: [9, 5]
+	
+	@inventory16:
+	{
+		type: storage
+		flags: standalone, ignore_mass, faction
+		stack_size_multiplier: 2.000
+		
+		filter:
+		{
+			require: none
+			include: soft, hard, granular, large, small, bottled
+			exclude: gas
+		}
+		
+		offset: [0.500, 0.750]
+	}
+}
+
+personnel:
+{
+	characters_capacity: 3
+	assign_radius: 24.000
+	
+	slots:
+	[
+		{
+			role: warden
+			flags: faction, can_use_inventory
+			
+			tags: security, management, combat, administrative, military, paperwork, overseer
+			color: "0xff719240"
+			multiplier: 1.000
+		}
+		{
+			role: guard
+			flags: faction, can_use_inventory
+			
+			tags: security, combat, military, dangerous
+			color: "0xff719240"
+			multiplier: 1.000
+		}
+		{
+			role: janitor
+			
+			tags: civil, dangerous, manual_labor, maintenance, unskilled
+			color: "0xffe3cb93"
+			multiplier: 1.500
+		}
+	]
+}
+
+shop:
+{
+	tags_filter:
+	{
+		require: manual
+		include: manual, dumb, crude, agriculture, cooking, salvaging, social, forestry, messy
+		exclude: complex, advanced, medium, large, huge, vehicle, blacksmithing, architecture, smelting, drying, fermenting, heating, moulding
+	}
+	
+	tools: hammer, screwdriver, pliers, cleaver, bucket, paintbrush, shovel, towel, spatula, knife, sandpaper
+	infrastructure: bottle, barrel, table, chair, rack, bed, bucket, surface, hard_surface, structure, kitchen, building, workbench
+	environment: stationary, dirty, contaminated, polluted, smelly, ugly, noisy, sturdy, flammable, crappy, enclosed, cramped, kitchen, building
+	connotations: junk, inaccurate, construction, painful, loud, funny, cheap, dumb, civilian, crappy, ugly, sus, smelly, disgusting
+	
+	flags: embed_gui
+	menu_columns: 4
+	recipe_type: workshop
+	
+	name: "Barracks"
+}
+
+workshop:
+{
+	orders_capacity: 2
+	h_sound_order_complete: kobold.bleh.00
+	max_order_mass: 80.000
+}
+
+minimap.marker:
+{
+	sprite:
+	{
+		texture: "ui_icons_minimap"
+		size: [16, 16]
+		frame: [1, 0]
+	}
+	flags: faction, spawner
+}
+
+armory:
+{
+	@inventory4:
+	{
+		type: ammo
+		flags: ignore_mass, no_auto_pickup, faction, vertical
+		stack_size_multiplier: 2.000
+		
+		filter:
+		{
+			require: ammo, solid
+			include: granular, small, bottled
+			exclude: gas, large
+		}
+
+		offset: [0.000, -1.250]
+	}
+}
+
+spawn:
+{
+	flags: faction
+}
+
+dormitory:
+{
+	flags: no_kit_selection, no_kit_requirements, nerf_money, repopulate_needs_faction, recruit_into_squad, region_only
+	species: kobold
+	
+	characters_capacity: 8
+	characters_initial_count: 0
+	characters_reserved_count: 0
+	
+	repopulate_max: 8
+	repopulate_num: 2
+	repopulate_num_extra: 1
+	repopulate_interval: 120.000
+	repopulate_interval_extra: 300.000
+	repopulate_character_flags_add: recruitable
+	
+	kit_categories_filter:
+	{
+		require: none
+		exclude: rare, explosive, gun, advanced, powerful, expensive, military, arcane
+	}
+
+	asset_flags: recycle
+	character_flags_filter:
+	{
+		include: construction, artisan, farmer, laborer, civillian, culinary, nomad, entertainer, artist, lower_class, lower_middle_class, middle_class
+		exclude: upper_middle_class, upper_class, elite_class
+	}
+}
+
+squad:
+{
+	max_size: 6
+	flags: no_unit_remove
+	movement_flags: open_doors, return_home
+	combat_flags: attack_visible, attack_when_hit, cover, flee, defend, chase, charge, form_groups, assist_work
+}

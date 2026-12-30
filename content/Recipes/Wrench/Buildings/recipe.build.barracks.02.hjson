@@ -1,0 +1,339 @@
+﻿{
+	$version: "0.1.78.1"
+	name: "Barracks (Kobold)"
+	
+	stages:
+	[
+		{
+			name: "Foundation"
+			
+			type: foundation
+			flags: wip
+			tags: none
+			// Damage type used for discarding leftover resources.
+			discard_damage_type: shovel
+			
+			options:
+			[
+				{
+					name: "Gravel"
+					
+					type: undefined
+					flags: none
+					
+					requirements:
+					[
+						{
+							type: resource
+							material: gravel
+							amount: 880.000
+							loss: 0.039
+							group: 0
+							flags: compact, primary, prerequisite
+						}
+						{
+							type: work
+							work: filling.gravel
+							amount: 1000.000
+							amount_min: 20.000
+							difficulty: 6
+							group: 0
+							flags: conditional
+						}
+					]
+				}
+				{
+					name: "Paved"
+					
+					type: undefined
+					flags: none
+					
+					requirements:
+					[
+						{
+							type: resource
+							material: soil
+							amount: 1455.000
+							loss: 0.071
+							group: 0
+							flags: compact, prerequisite
+						}
+						{
+							type: resource
+							material: brick.concrete
+							amount: 60.000
+							loss: 0.071
+							group: 0
+							flags: compact, prerequisite
+						}
+						{
+							type: work
+							work: filling.soil
+							amount: 550.000
+							amount_min: 40.000
+							difficulty: 4
+							group: 0
+							flags: simultaneous, conditional
+						}
+						{
+							type: work
+							work: masonry
+							amount: 280.000
+							amount_min: 20.000
+							difficulty: 7
+							group: 0
+							flags: simultaneous, conditional
+						}
+					]
+				}
+				{
+					name: "Rubble"
+					
+					type: undefined
+					flags: none
+					
+					requirements:
+					[
+						{
+							type: resource
+							material: scrap.rubble
+							amount: 1040.000
+							loss: 0.020
+							group: 0
+							flags: compact, prerequisite
+						}
+						{
+							type: resource
+							material: soil
+							amount: 340.000
+							loss: 0.059
+							group: 0
+							flags: compact, prerequisite
+						}
+						{
+							type: work
+							work: filling.rubble
+							amount: 550.000
+							amount_min: 20.000
+							difficulty: 10
+							group: 0
+							flags: simultaneous, conditional
+						}
+						{
+							type: work
+							work: filling.soil
+							amount: 180.000
+							amount_min: 20.000
+							difficulty: 8
+							group: 0
+							flags: simultaneous, conditional
+						}
+					]
+				}
+				{
+					name: "Concrete Mix"
+					
+					type: undefined
+					flags: none
+					
+					requirements:
+					[
+						{
+							type: resource
+							material: scrap.concrete
+							amount: 1330.000
+							loss: 0.020
+							group: 0
+							flags: compact, prerequisite
+						}
+						{
+							type: resource
+							material: gravel
+							amount: 215.000
+							loss: 0.059
+							group: 0
+							flags: compact, prerequisite
+						}
+						{
+							type: work
+							work: filling.rubble
+							amount: 400.000
+							amount_min: 30.000
+							difficulty: 11
+							group: 0
+							flags: simultaneous, conditional
+						}
+						{
+							type: work
+							work: shattering
+							amount: 450.000
+							amount_min: 25.000
+							difficulty: 9
+							group: 0
+							flags: simultaneous, conditional
+						}
+					]
+				}
+			]
+		}
+		{
+			name: "Furniture"
+			
+			type: infrastructure
+			flags: wip
+			tags: none
+			// Damage type used for discarding leftover resources.
+			discard_damage_type: axe
+			
+			options:
+			[
+				{
+					name: "Standard"
+					
+					type: undefined
+					flags: wip
+					
+					requirements:
+					[
+						{
+							type: resource
+							material: steel.frames
+							amount: 8.000
+							snapping: 0.500
+							loss: 0.075
+							group: 0
+						}
+						{
+							type: resource
+							material: steel.plate
+							amount: 25.000
+							snapping: 0.500
+							loss: 0.122
+							group: 0
+						}
+						{
+							type: resource
+							material: wood
+							amount: 20.000
+							snapping: 5.000
+							loss: 0.075
+							group: 0
+						}
+						{
+							type: work
+							work: carpentry
+							amount: 400.000
+							difficulty: 6
+							snapping: 5.000
+							group: 0
+							flags: conditional
+						}
+					]
+				}
+			]
+		}
+	]
+	
+	products:
+	[
+		{
+			type: prefab
+			prefab: barracks.02
+			amount: 1.000
+			group: 0
+			flags: primary, hidden
+		}
+	]
+	
+	type: buildings
+	flags: no_amount_multiplier, blueprintable, construction, building, ignore_tools, ignore_equipment, ignore_machinery, ignore_environment, wip, no_cancel, auto_complete
+	tags: simple, large, woodworking, architecture, construction
+	hints: none
+	connotations: none
+	infrastructure: none
+	infrastructure_exclude: none
+	
+	dismantle_work: 25.000
+	dismantle_yield: 0.800
+	
+	icon:
+	{
+		texture: barracks.02
+		size: [56, 40]
+	}
+	
+	color_frame: "0xff86a627"
+	color_button: "0xff9dd80f"
+	button_name: "Build"
+	rank: -659.000
+	
+	min: 1
+	max: 1
+	step: 1
+	
+	placement:
+	{
+		type: simple
+		flags: allow_mirror_x, require_claimed, require_terrain, terrain_is_support
+		
+		size: [7.000, 5.000]
+		offset: [0.000, -1.500]
+		
+		rect_foundation: [-3.500, 0.000, 3.500, 1.000]
+		tileflags_foundation: solid
+		
+		rect_clearance: [-3.125, -3.500, 3.125, 0.000]
+		tileflags_clearance: solid
+		
+		cooldown: 1.000
+		min_support: 0.750
+		min_clearance: 0.950
+		min_claim: 1.000
+		
+		rotation_max: 0.100
+		
+		sound: building_place
+		
+		snapping_filter:
+		{
+			include: world
+			exclude: construction, dynamic
+		}
+		snapping_flags: snap_to_surface, use_raw_collider, no_end_snap
+		snapping_radius: 0.500
+		
+		mappings_replace:
+		{
+		
+		}
+	}
+	
+	construction:
+	{
+		prefab: construction.7x5
+		
+		requirements:
+		[
+			{
+				type: resource
+				material: wood
+				amount: 21.000
+				loss: 0.110
+				group: 0
+				flags: compact, no_scaling, prerequisite
+			}
+			{
+				type: resource
+				material: brick.concrete
+				amount: 60.000
+				loss: 0.031
+				group: 0
+				flags: compact, no_scaling, prerequisite
+			}
+		]
+	}
+	
+	h_sound_finalize: building_construct
+	
+	version: 1
+}
