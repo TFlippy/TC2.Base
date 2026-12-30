@@ -10,7 +10,6 @@
 	related_materials:
 	{
 		gunpowder: powdered, product, result, output
-		coal.powder: residue, powdered, result
 		saltpeter: raw, powdered, ingredient, input, auto_generated
 		charcoal: residue, raw, ingredient, byproduct, input, output, auto_generated
 		sulfur: raw, powdered, ingredient, input, auto_generated

@@ -11,7 +11,7 @@
 	{
 		steel.ingot: result, output, auto_generated
 		niklajzner.ingot: input, feedstock, auto_generated
-		black_coal: raw, ore, ingredient, input, auto_generated
+		charcoal: raw, ingredient, input, auto_generated
 		karban: raw, ore, ingredient, input, auto_generated
 		scrap.charred: waste, scrap, output, auto_generated
 		mercury.vapor: residue, raw, gas, vapor, output, auto_generated
@@ -78,7 +78,7 @@
 			options:
 			[
 				{
-					name: "Black Coal"
+					name: "Charcoal"
 					
 					type: undefined
 					flags: none
@@ -90,7 +90,7 @@
 					[
 						{
 							type: resource
-							material: black_coal
+							material: charcoal
 							amount: 3.119047
 							snapping: 0.100
 							falloff: 0.900
@@ -111,8 +111,8 @@
 						{
 							type: work
 							work: carburization
-							amount: 500.000
-							amount_min: 820.000
+							amount: 100.000
+							amount_min: 120.000
 							difficulty: 8
 							snapping: 25.000
 							falloff: 0.624

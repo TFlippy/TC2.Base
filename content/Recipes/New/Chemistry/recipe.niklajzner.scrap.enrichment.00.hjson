@@ -12,7 +12,7 @@
 		scrap.niklajzner: scrap, input, feedstock, auto_generated
 		scrap.ferrous: product, result, scrap, output, auto_generated
 		ferronickel.powder: residue, powdered, product, byproduct, output, auto_generated
-		black_coal: raw, ore, ingredient, input, auto_generated
+		charcoal: raw, ingredient, input, auto_generated
 		ash: raw, waste, powdered, output, auto_generated
 		karban: raw, ore, ingredient, input, auto_generated
 		scrap.charred: waste, scrap, output, auto_generated
@@ -92,7 +92,7 @@
 			options:
 			[
 				{
-					name: "Black Coal"
+					name: "Charcoal"
 					
 					type: undefined
 					flags: none
@@ -102,7 +102,7 @@
 					[
 						{
 							type: resource
-							material: black_coal
+							material: charcoal
 							amount: 1.276191
 							snapping: 0.100
 							falloff: 0.633
@@ -123,8 +123,8 @@
 						{
 							type: work
 							work: heating
-							amount: 200.000
-							amount_min: 350.000
+							amount: 60.000
+							amount_min: 120.000
 							difficulty: 5
 							snapping: 25.000
 							falloff: 0.564

@@ -12,7 +12,7 @@
 		niklajzner.plate: input, feedstock, auto_generated
 		steel.plate: flattened, product, result, output, auto_generated
 		steel.frames: flattened, product, result, output, auto_generated
-		black_coal: raw, ore, ingredient, input, auto_generated
+		charcoal: raw, ingredient, input, auto_generated
 		karban: raw, ore, ingredient, input, auto_generated
 		mercury.vapor: residue, raw, waste, gas, vapor, output, auto_generated
 		scrap.charred: waste, scrap, output, auto_generated
@@ -142,7 +142,7 @@
 			options:
 			[
 				{
-					name: "Black Coal"
+					name: "Charcoal"
 					
 					type: undefined
 					flags: none
@@ -154,7 +154,7 @@
 					[
 						{
 							type: resource
-							material: black_coal
+							material: charcoal
 							amount: 1.7048
 							snapping: 0.100
 							falloff: 0.540
@@ -175,8 +175,8 @@
 						{
 							type: work
 							work: carburization
-							amount: 100.000
-							amount_min: 400.000
+							amount: 80.000
+							amount_min: 200.000
 							difficulty: 6
 							snapping: 25.000
 							falloff: 0.730

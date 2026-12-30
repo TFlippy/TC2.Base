@@ -118,7 +118,7 @@
 		
 		// Percentage of volatiles.
 		volatiles_ratio: 0.02883
-		volatiles: ["coal_gas"]
+		volatiles: ["carbon_monoxide"]
 	}
 	
 	// Damage-based conversions.
@@ -150,20 +150,6 @@
 			merge_radius_mult: 1.000
 			velocity_mult: 1.000
 			damage_mult: 1.000
-		}
-	}
-	
-	// Residues from crafting/work.
-	residues:
-	{
-		crushing:
-		{
-			h_material: coal.powder
-			
-			flags: none
-			flags_product: residue
-			
-			yield: [0.478, 0.505]
 		}
 	}
 }
