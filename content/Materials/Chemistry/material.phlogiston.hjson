@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.1"
 	$note:
 		'''
 		- Obtained through the ancient phlogiston pipelines
@@ -11,7 +11,7 @@
 	name_dumb: "Fire"
 	description:
 		'''
-		Extremely corrosive and volatile exotic liquid fuel obtained from ancient phlogiston pipelines.
+		Extremely flammable exotic liquid fuel obtained from ancient phlogiston pipelines.
 
 		Stored in a specialized spring-loaded container made of reinforced glass, with a nozzle at the bottom.
 		'''
@@ -27,13 +27,13 @@
 	
 	// Inventory material type.
 	type: liquid
-	flags: liquid, explosive, toxic, chemical, bottled, corrosive, fragile, manufactured, fuel, flammable, volatile, processed, acidic, primary
+	flags: liquid, explosive, toxic, chemical, bottled, fragile, manufactured, fuel, flammable, volatile, processed, primary
 	display_flags: none
 	spawn_flags:
 	{
 		add: allow_encumbered, show_notification, no_discard
 	}
-	hints: materials, dangerous, explosive, advanced, powerful, destructive, chemical, industrial, arcane, imperial, fast, propulsion, unstable
+	hints: materials, dangerous, explosive, advanced, powerful, destructive, chemical, construction, expensive, industrial, arcane, imperial, fast, propulsion, unstable
 	
 	// Ratio of the material volume to the total volume it occupies when stacked. A value of 1.0 means no empty space, while a value closer to 0.0 means a lot of empty space.
 	packing_fraction: 0.000
@@ -59,7 +59,9 @@
 	color_item: "0xffffffff"
 	color_dust: "0xffffffff"
 	color_gib: "0xffffffff"
+	color_flame: [1.916, 0.733, 0.767, 2.162]
 	color_liquid: [1.510, 0.730, 0.370, 1.920]
+	color_smoke: [0.931, 0.941, 0.970, 0.338]
 	
 	colliders: []
 	
@@ -105,18 +107,18 @@
 		type: liquid
 		
 		// Combustion energy in kJ/kg, see https://en.wikipedia.org/wiki/Heat_of_combustion
-		energy_combustion: 21000.000
+		energy_combustion: 42800.000
 		// Ratio of produced exhaust gas and leftover ashes.
-		purity: 0.998
+		purity: 0.999
 		// Rate at which 1 unit of the material ignites, see https://en.wikipedia.org/wiki/Combustibility_and_flammability
-		flammability: 8.900
+		flammability: 3.400
 		// Rate at which combustion decays, see https://en.wikipedia.org/wiki/Smouldering
 		decay_rate: 1.800
 		
 		// Adiabatic flame temperature (Kelvin) in pure oxygen, see https://en.wikipedia.org/wiki/Adiabatic_flame_temperature
-		flame_temperature_o2: 4300.000
+		flame_temperature_o2: 5300.000
 		// Adiabatic flame temperature (Kelvin) in air. If not known, just subtract 1000 from 'flame_temperature_o2'.
-		flame_temperature_air: 1600.000
+		flame_temperature_air: 2400.000
 		// Auto-ignition temperature (Kelvin), see https://en.wikipedia.org/wiki/Autoignition_temperature.
 		autoignition_temperature: 210.000
 		// Minimum temperature (Kelvin) for ignition, see https://en.wikipedia.org/wiki/Flash_point
@@ -125,31 +127,31 @@
 		specific_heat: 1.000
 		
 		// kW/(m*K)
-		thermal_conductivity: 0.000074
+		thermal_conductivity: 0.0004
 		// TODO: Desc
-		porosity: 0.000
+		porosity: 0.200
 		// TODO: Desc
-		volatility: 4.880
+		volatility: 4.080
 		// TODO: Desc
 		viscosity: 0.510
 		// TODO: Desc
-		surface_area_mult: 0.000
+		surface_area_mult: 0.010
 		
 		// Percentage of carbon.
-		carbon_ratio: 0.1015
+		carbon_ratio: 0.900
 		// Percentage of hydrogen.
-		hydrogen_ratio: 0.120
+		hydrogen_ratio: 0.000
 		// Percentage of nitrogen.
-		nitrogen_ratio: 0.000
+		nitrogen_ratio: 0.010
 		// Percentage of oxygen.
-		oxygen_ratio: 0.778
+		oxygen_ratio: 0.000
 		// Percentage of sulfur.
 		sulfur_ratio: 0.000
 		// Percentage of water.
-		water_ratio: 0.000
+		water_ratio: 0.050
 		
 		// Percentage of volatiles.
-		volatiles_ratio: 0.000
+		volatiles_ratio: 0.100
 		volatiles: []
 	}
 	
