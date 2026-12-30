@@ -141,7 +141,61 @@
 	// Damage-based conversions.
 	conversions:
 	{
-	
+		fracture:
+		{
+			h_material: copper.gravel
+			spawn_flags: none
+			product_flags: waste
+			ratio: 0.690
+			ratio_extra: 0.210
+			
+			h_material_waste: copper.powder
+			spawn_flags_waste: none
+			product_flags_waste: residue
+			ratio_waste: 0.240
+			ratio_waste_extra: 0.100
+			
+			yield: 0.850
+			yield_extra: 0.150
+			
+			h_sound: missing
+			sound_volume: 0.500
+			sound_pitch: 1.000
+			
+			chance: 1.000
+			type: undefined
+			flags: none
+			merge_radius_mult: 1.000
+			velocity_mult: 1.000
+			damage_mult: 1.000
+		}
+		heat:
+		{
+			h_material: copper.powder
+			spawn_flags: none
+			product_flags: residue
+			ratio: 0.180
+			ratio_extra: 0.370
+			
+			spawn_flags_waste: none
+			product_flags_waste: none
+			ratio_waste: 0.000
+			ratio_waste_extra: 0.000
+			
+			yield: 1.000
+			yield_extra: 0.000
+			
+			h_sound: missing
+			sound_volume: 0.500
+			sound_pitch: 1.000
+			
+			chance: 1.000
+			type: undefined
+			flags: none
+			merge_radius_mult: 1.000
+			velocity_mult: 1.000
+			damage_mult: 1.000
+		}
 	}
 	
 	// Residues from crafting/work.

@@ -1,0 +1,373 @@
+﻿{
+	$region_id: 0
+	$version: "0.1.78.1"
+	name: "Re-Melted Copper"
+	desc:
+		'''
+		Melt 
+		'''
+	tips: []
+	
+	related_materials:
+	{
+		copper.powder: residue, powdered, product, result, output
+		copper.ingot: source, input
+		copper: raw, input, auto_generated
+		scrap.copper: waste, scrap, output, auto_generated
+	}
+	
+	stages:
+	[
+		{
+			name: "Feedstock"
+			
+			type: feedstock
+			flags: important
+			tags: metal, material, raw, ingredient
+			// Damage type used for discarding leftover resources.
+			discard_damage_type: heat
+			
+			options:
+			[
+				{
+					name: "Chunk"
+					desc: "chunks of copper "
+					
+					type: undefined
+					flags: none
+					
+					suffix: " Chunks"
+					priority: 1.000
+					
+					requirements:
+					[
+						{
+							type: resource
+							material: copper
+							amount: 1.000
+							snapping: 0.010
+							loss: 0.976
+							ratio: 1.000
+							group: 0
+							flags: argument, primary, prerequisite
+						}
+						{
+							type: temperature
+							amount: 1600.570
+							amount_min: 1357.770
+							amount_max: 2835.000
+							falloff: 0.500
+							group: 1
+							flags: no_scaling, always_evaluate
+						}
+						{
+							type: work
+							work: melting
+							amount: 160.000
+							amount_min: 300.000
+							difficulty: 8
+							step_max: 20
+							snapping: 10.000
+							falloff: 0.800
+							group: 1
+							flags: conditional
+						}
+					]
+					
+					products:
+					[
+						{
+							type: resource
+							material: scrap.copper
+							amount: 0.0824
+							amount_extra: 0.0876
+							snapping: 0.010
+							group: 0
+							ratio: 0.086
+							flags: waste, use_temperature, scale_to_mass
+						}
+					]
+				}
+				{
+					name: "Brick"
+					desc: "copper bricks "
+					
+					type: undefined
+					flags: none
+					
+					suffix: " Bricks"
+					priority: 1.000
+					
+					requirements:
+					[
+						{
+							type: resource
+							material: copper.ingot
+							amount: 1.000
+							snapping: 0.010
+							loss: 0.976
+							ratio: 1.000
+							group: 0
+							flags: argument, primary, prerequisite
+						}
+						{
+							type: temperature
+							amount: 1600.570
+							amount_min: 1357.770
+							amount_max: 2835.000
+							falloff: 0.500
+							group: 1
+							flags: no_scaling, always_evaluate
+						}
+						{
+							type: work
+							work: melting
+							amount: 160.000
+							amount_min: 300.000
+							difficulty: 8
+							step_max: 20
+							snapping: 10.000
+							falloff: 0.800
+							group: 1
+							flags: conditional
+						}
+					]
+					
+					products:
+					[
+						{
+							type: resource
+							material: scrap.copper
+							amount: 0.0824
+							amount_extra: 0.0876
+							snapping: 0.010
+							group: 0
+							ratio: 0.086
+							flags: waste, use_temperature, scale_to_mass
+						}
+					]
+				}
+			]
+		}
+		{
+			name: "Shape"
+			
+			type: shape
+			flags: important
+			tags: formula
+			// Damage type used for discarding leftover resources.
+			discard_damage_type: fracture
+			
+			options:
+			[
+				{
+					name: "Brick"
+					desc: "and cast them into brick-shaped bricks."
+					
+					type: undefined
+					flags: merge_residue, merge_waste
+					
+					prefix: "Blocky "
+					priority: 1.000
+					
+					requirements:
+					[
+						{
+							type: work
+							work: casting
+							amount: 100.000
+							amount_min: 100.000
+							difficulty: 7
+							step_max: 10
+							snapping: 10.000
+							falloff: 0.750
+							group: 0
+							flags: conditional
+						}
+						{
+							type: temperature
+							amount: 300.000
+							amount_min: 273.200
+							amount_max: 400.000
+							snapping: 10.000
+							falloff: 0.612
+							ratio: 1.000
+							group: 1
+							flags: no_scaling, always_evaluate, conditional
+						}
+						{
+							type: work
+							work: cooling
+							amount: 250.000
+							amount_min: 380.000
+							difficulty: 6
+							snapping: 10.000
+							falloff: 0.612
+							group: 1
+							flags: conditional
+						}
+					]
+					
+					products:
+					[
+						{
+							type: resource
+							material: copper.ingot
+							amount: 0.978
+							amount_extra: 0.107
+							snapping: 0.100
+							group: 0
+							ratio: 0.976
+							flags: primary, compact, use_temperature, scale_to_mass
+						}
+						{
+							type: resource
+							material: scrap.copper
+							amount: 0.138417
+							amount_extra: 0.123618
+							group: 0
+							ratio: 0.165
+							flags: waste, use_temperature, scale_to_mass
+						}
+						{
+							type: resource
+							material: copper.powder
+							amount: 0.138417
+							amount_extra: 0.123618
+							group: 0
+							ratio: 0.914
+							flags: residue, compact, use_temperature, scale_to_mass
+						}
+					]
+					
+					start_delay: 0.000
+					
+					filter_tools:
+					{
+						require: file
+						include: chisel, knife, sandpaper, utensils
+					}
+					filter_infrastructure:
+					{
+						include: surface
+					}
+					filter_environment:
+					{
+						include: workshop, stationary, illuminated, dry
+					}
+				}
+				{
+					name: "Drilled"
+					desc: "ravaged with a hand drill, leaving behind some powderswarf and mangled metal."
+					
+					type: undefined
+					flags: merge_residue, merge_waste
+					discard_damage_type_override: sledgehammer
+					
+					prefix: "Drilled "
+					priority: 1.000
+					
+					requirements:
+					[
+						{
+							type: temperature
+							amount: 193.400
+							amount_max: 325.000
+							falloff: 2.000
+							group: 0
+							flags: no_scaling, optional
+						}
+						{
+							type: work
+							work: drilling
+							amount: 117.000
+							amount_min: 210.000
+							difficulty: 13
+							snapping: 5.000
+							falloff: 0.935
+							loss: 0.561
+							ratio: 0.220
+							group: 0
+							flags: conditional
+						}
+					]
+					
+					products:
+					[
+						{
+							type: resource
+							material: copper.powder
+							amount: 0.7284
+							amount_extra: 0.1711
+							snapping: 0.010
+							group: 0
+							ratio: 0.522
+							flags: residue, primary, compact, scale_to_mass
+						}
+						{
+							type: resource
+							material: scrap.copper
+							amount: 0.129257
+							amount_extra: 0.166483
+							group: 0
+							ratio: 0.973
+							flags: waste, scale_to_mass
+						}
+					]
+					
+					start_delay: 0.000
+					
+					filter_tools:
+					{
+						require: hand_drill
+						include: hand_drill, screwdriver, chisel, pick, knife
+					}
+					filter_infrastructure:
+					{
+						include: vise, rack, workbench
+					}
+				}
+			]
+		}
+	]
+	
+	type: workshop
+	flags: production
+	tags: basic, simple, metalworking, metallurgy, smelting, heating, processing
+	hints: none
+	connotations: none
+	infrastructure: crucible, casting_mould, hard_surface, heater
+	infrastructure_exclude: personal
+	
+	icon:
+	{
+		texture: ui_icons_crafting.mini
+		size: [16, 16]
+		frame: [2, 2]
+	}
+	icon_offset: [0.000, -4.000]
+	
+	icon_extra:
+	{
+		size: [16, 16]
+	}
+	
+	icon_c:
+	{
+		texture: resource.copper.ingot
+		size: [16, 16]
+		frame: [3, 0]
+	}
+	icon_c_offset: [-4.000, -6.000]
+	
+	color_frame: "0xfffb6424"
+	color_button: "0xff9dd80f"
+	rank: -100.000
+	frame_size: [48.000, 48.000]
+	
+	min: 1
+	max: 50
+	step: 1
+	
+	version: 1
+}
