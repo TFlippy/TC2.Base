@@ -220,9 +220,9 @@
 						{
 							type: work
 							work: casting
-							amount: 100.000
+							amount: 130.000
 							amount_min: 100.000
-							difficulty: 7
+							difficulty: 6
 							step_max: 10
 							snapping: 10.000
 							falloff: 0.750
@@ -243,8 +243,8 @@
 						{
 							type: work
 							work: cooling
-							amount: 250.000
-							amount_min: 380.000
+							amount: 140.000
+							amount_min: 270.000
 							difficulty: 6
 							snapping: 10.000
 							falloff: 0.612
@@ -325,9 +325,9 @@
 	}
 	icon_c_offset: [-4.000, -6.000]
 	
-	color_frame: "0xffd3f3e7"
+	color_frame: "0xfffb6424"
 	color_button: "0xff9dd80f"
-	rank: -100.000
+	rank: -64.000
 	frame_size: [48.000, 48.000]
 	
 	min: 1

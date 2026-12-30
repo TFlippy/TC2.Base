@@ -561,7 +561,7 @@
 	
 	color_frame: "0xfffb6424"
 	color_button: "0xff9dd80f"
-	rank: -100.000
+	rank: -65.000
 	frame_size: [48.000, 48.000]
 	
 	min: 1
