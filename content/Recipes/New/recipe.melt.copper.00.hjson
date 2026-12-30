@@ -16,6 +16,7 @@
 		scrap.copper: waste, scrap, input, output, feedstock, auto_generated
 		copper.gravel: raw, waste, output, auto_generated
 		copper.plate: input, feedstock, auto_generated
+		copper.rod: input, feedstock, auto_generated
 	}
 	
 	stages:
@@ -357,11 +358,13 @@
 					
 					filter_tools:
 					{
-						include: hammer, wrench, cleaver, bucket, axe, shovel, spatula, crowbar, knife, scissors
+						require: saw
+						include: file
 					}
-					filter_environment:
+					filter_infrastructure:
 					{
-						include: dirty, smelly, ugly, scary, noisy, reinforced, durable, sturdy
+						require: surface
+						include: vise, workbench
 					}
 				}
 				{
