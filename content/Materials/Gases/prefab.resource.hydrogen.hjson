@@ -20,8 +20,8 @@ body:
 		exclude: decoration, background, barbed
 	}
 
-	gravity: -0.090
-	damping: 0.910
+	gravity: -0.250
+	damping: 0.970
 	mass_multiplier: 100.000
 	fall_damage_multiplier: 0.000
 }

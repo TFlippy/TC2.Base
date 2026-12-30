@@ -6,22 +6,21 @@ body:
 
 	@shape.circle:
 	{
-		radius: 2.250
-		friction: 0.980
-		elasticity: 0.980
+		radius: 1.500
+		friction: 0.480
+		elasticity: 0.500
 		rigidity_static: 0.250
 		rigidity_dynamic: 0.050
 		
 		material: gas
-		miss_chance: 1.000
 		
 		layer: entity, solid, resource, gas, ignore_melee, ignore_bullet, ignore_hover
 		mask: world, gas
 		exclude: decoration, background, barbed
 	}
 
-	gravity: -0.075
-	damping: 0.910
+	gravity: -0.180
+	damping: 0.960
 	mass_multiplier: 100.000
 	fall_damage_multiplier: 0.000
 }
@@ -33,10 +32,10 @@ transform:
 
 gas:
 {
-	radius: 6.500
+	radius: 4.500
 	size: 2.000
 	lifetime: 3.000
-	speed: 1.500
+	speed: 1.800
 	interval: 0.200
 	color_a: "0x22e0fff8"
 	color_b: "0x00938f9a"
