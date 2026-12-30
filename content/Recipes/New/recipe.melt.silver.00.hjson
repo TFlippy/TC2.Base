@@ -1,7 +1,7 @@
 ﻿{
 	$region_id: 0
 	$version: "0.1.78.1"
-	name: "Re-Melted Copper"
+	name: "Re-Melted Silver"
 	desc:
 		'''
 		Melt 
@@ -10,13 +10,10 @@
 	
 	related_materials:
 	{
-		copper.powder: residue, powdered, product, result, input, output, feedstock
-		copper.ingot: source, result, input, output, feedstock
-		copper: raw, waste, input, output, feedstock, auto_generated
-		scrap.copper: waste, scrap, input, output, feedstock, auto_generated
-		copper.gravel: raw, waste, output, auto_generated
-		copper.plate: input, feedstock, auto_generated
-		copper.rod: input, feedstock, auto_generated
+		silver.powder: residue, powdered, product, result, input, output, feedstock
+		silver.ingot: source, result, input, output, feedstock
+		silver: raw, input, feedstock, auto_generated
+		silver.gravel: raw, waste, output, auto_generated
 	}
 	
 	stages:
@@ -34,7 +31,7 @@
 			[
 				{
 					name: "Chunks"
-					desc: "chunks of copper "
+					desc: "chunks of silver "
 					
 					type: undefined
 					flags: none
@@ -46,7 +43,7 @@
 					[
 						{
 							type: resource
-							material: copper
+							material: silver
 							amount: 1.000
 							snapping: 0.010
 							loss: 0.976
@@ -56,9 +53,9 @@
 						}
 						{
 							type: temperature
-							amount: 1600.570
-							amount_min: 1357.770
-							amount_max: 2835.000
+							amount: 1477.730
+							amount_min: 1234.930
+							amount_max: 2435.000
 							falloff: 0.500
 							group: 1
 							flags: no_scaling, always_evaluate
@@ -66,8 +63,8 @@
 						{
 							type: work
 							work: melting
-							amount: 160.000
-							amount_min: 300.000
+							amount: 95.000
+							amount_min: 200.000
 							difficulty: 8
 							step_max: 20
 							snapping: 10.000
@@ -81,7 +78,7 @@
 					[
 						{
 							type: resource
-							material: copper.gravel
+							material: silver.gravel
 							amount: 0.0824
 							amount_extra: 0.0876
 							snapping: 0.010
@@ -92,77 +89,8 @@
 					]
 				}
 				{
-					name: "Scrap"
-					desc: "pieces of copper scrap "
-					
-					type: undefined
-					flags: none
-					
-					suffix: " Scrap"
-					priority: 1.000
-					
-					requirements:
-					[
-						{
-							type: resource
-							material: scrap.copper
-							amount: 5.000
-							snapping: 0.010
-							loss: 0.969
-							ratio: 1.000
-							group: 0
-							flags: argument, primary, prerequisite
-						}
-						{
-							type: temperature
-							amount: 1678.970
-							amount_min: 1357.770
-							amount_max: 2835.000
-							falloff: 0.500
-							group: 1
-							flags: no_scaling, always_evaluate
-						}
-						{
-							type: work
-							work: melting
-							amount: 165.000
-							amount_min: 220.000
-							difficulty: 6
-							step_max: 20
-							snapping: 10.000
-							falloff: 0.771
-							group: 1
-							flags: conditional
-						}
-					]
-					
-					products:
-					[
-						{
-							type: resource
-							material: copper
-							amount: 0.0534
-							amount_extra: 0.0876
-							snapping: 0.010
-							group: 0
-							ratio: 0.035
-							flags: waste, use_temperature, scale_to_mass
-						}
-						{
-							type: resource
-							material: copper.gravel
-							amount: 0.0614
-							amount_extra: 0.0886
-							snapping: 0.010
-							group: 0
-							ratio: 0.051
-							flags: waste, use_temperature, scale_to_mass
-						}
-					]
-				}
-				{
 					name: "Powder"
-					desc: "heaps of copper powder "
+					desc: "heaps of silver powder "
 					
 					type: undefined
 					flags: none
@@ -174,8 +102,8 @@
 					[
 						{
 							type: resource
-							material: copper.powder
-							amount: 20.000
+							material: silver.powder
+							amount: 18.000
 							snapping: 0.010
 							loss: 0.996
 							ratio: 1.000
@@ -184,9 +112,9 @@
 						}
 						{
 							type: temperature
-							amount: 1600.570
-							amount_min: 1357.770
-							amount_max: 2375.000
+							amount: 1477.730
+							amount_min: 1234.930
+							amount_max: 2252.160
 							falloff: 0.500
 							group: 1
 							flags: no_scaling, always_evaluate
@@ -194,8 +122,8 @@
 						{
 							type: work
 							work: melting
-							amount: 135.000
-							amount_min: 120.000
+							amount: 75.000
+							amount_min: 75.000
 							difficulty: 5
 							step_max: 20
 							snapping: 10.000
@@ -206,170 +134,8 @@
 					]
 				}
 				{
-					name: "Sheets"
-					desc: "trashed copper sheets "
-					
-					type: undefined
-					flags: none
-					
-					suffix: " Sheets"
-					priority: 1.000
-					
-					requirements:
-					[
-						{
-							type: resource
-							material: copper.plate
-							amount: 1.000
-							snapping: 0.010
-							loss: 0.992
-							ratio: 1.000
-							group: 0
-							flags: argument, primary, prerequisite
-						}
-						{
-							type: work
-							work: trashing.metal
-							amount: 45.000
-							amount_min: 50.000
-							difficulty: 5
-							snapping: 10.000
-							falloff: 0.839
-							ratio: 0.102
-							group: 0
-							flags: conditional
-						}
-						{
-							type: temperature
-							amount: 1600.570
-							amount_min: 1357.770
-							amount_max: 2835.000
-							falloff: 0.500
-							group: 1
-							flags: no_scaling, always_evaluate
-						}
-						{
-							type: work
-							work: melting
-							amount: 80.000
-							amount_min: 150.000
-							difficulty: 6
-							step_max: 20
-							snapping: 10.000
-							falloff: 0.800
-							group: 1
-							flags: conditional
-						}
-					]
-					
-					products:
-					[
-						{
-							type: resource
-							material: scrap.copper
-							amount: 0.0824
-							amount_extra: 0.0876
-							snapping: 0.010
-							group: 0
-							ratio: 0.063
-							flags: waste, use_temperature, scale_to_mass
-						}
-					]
-					
-					filter_tools:
-					{
-						include: hammer, wrench, cleaver, bucket, axe, shovel, spatula, crowbar, knife, scissors
-					}
-					filter_environment:
-					{
-						include: dirty, smelly, ugly, scary, noisy, reinforced, durable, sturdy
-					}
-				}
-				{
-					name: "Bars"
-					desc: "broken copper bars "
-					
-					type: undefined
-					flags: none
-					
-					suffix: " Bars"
-					priority: 1.000
-					
-					requirements:
-					[
-						{
-							type: resource
-							material: copper.rod
-							amount: 1.000
-							snapping: 1.000
-							loss: 0.992
-							group: 0
-							flags: argument, primary, prerequisite
-						}
-						{
-							type: work
-							work: sawing.metal
-							amount: 90.000
-							amount_min: 50.000
-							difficulty: 9
-							step_max: 10
-							snapping: 10.000
-							falloff: 0.821
-							ratio: 0.086
-							group: 0
-							flags: conditional
-						}
-						{
-							type: temperature
-							amount: 1573.570
-							amount_min: 1357.770
-							amount_max: 2555.000
-							falloff: 0.500
-							group: 1
-							flags: no_scaling, always_evaluate
-						}
-						{
-							type: work
-							work: melting
-							amount: 70.000
-							amount_min: 165.000
-							difficulty: 6
-							step_max: 20
-							snapping: 10.000
-							falloff: 0.800
-							group: 1
-							flags: conditional
-						}
-					]
-					
-					products:
-					[
-						{
-							type: resource
-							material: scrap.copper
-							amount: 0.0824
-							amount_extra: 0.0876
-							snapping: 0.010
-							group: 0
-							ratio: 0.094
-							flags: waste, use_temperature, scale_to_mass
-						}
-					]
-					
-					filter_tools:
-					{
-						require: saw
-						include: file
-					}
-					filter_infrastructure:
-					{
-						require: surface
-						include: vise, workbench
-					}
-				}
-				{
 					name: "Bricks"
-					desc: "copper bricks "
+					desc: "silver bricks "
 					
 					type: undefined
 					flags: none
@@ -381,7 +147,7 @@
 					[
 						{
 							type: resource
-							material: copper.ingot
+							material: silver.ingot
 							amount: 1.000
 							snapping: 0.010
 							loss: 0.996
@@ -391,9 +157,9 @@
 						}
 						{
 							type: temperature
-							amount: 1600.570
-							amount_min: 1357.770
-							amount_max: 2835.000
+							amount: 1477.730
+							amount_min: 1234.930
+							amount_max: 2435.000
 							falloff: 0.500
 							group: 1
 							flags: no_scaling, always_evaluate
@@ -401,8 +167,8 @@
 						{
 							type: work
 							work: melting
-							amount: 160.000
-							amount_min: 300.000
+							amount: 90.000
+							amount_min: 190.000
 							difficulty: 8
 							step_max: 20
 							snapping: 10.000
@@ -416,7 +182,7 @@
 					[
 						{
 							type: resource
-							material: scrap.copper
+							material: silver.gravel
 							amount: 0.0824
 							amount_extra: 0.0876
 							snapping: 0.010
@@ -491,7 +257,7 @@
 					[
 						{
 							type: resource
-							material: copper.ingot
+							material: silver.ingot
 							amount: 0.978
 							amount_extra: 0.107
 							snapping: 0.100
@@ -501,7 +267,7 @@
 						}
 						{
 							type: resource
-							material: scrap.copper
+							material: silver.gravel
 							amount: 0.138417
 							amount_extra: 0.123618
 							group: 0
@@ -510,7 +276,7 @@
 						}
 						{
 							type: resource
-							material: copper.powder
+							material: silver.powder
 							amount: 0.138417
 							amount_extra: 0.123618
 							group: 0
@@ -553,13 +319,13 @@
 	
 	icon_c:
 	{
-		texture: resource.copper.ingot
+		texture: resource.silver.ingot
 		size: [16, 16]
 		frame: [3, 0]
 	}
 	icon_c_offset: [-4.000, -6.000]
 	
-	color_frame: "0xfffb6424"
+	color_frame: "0xffd3f3e7"
 	color_button: "0xff9dd80f"
 	rank: -100.000
 	frame_size: [48.000, 48.000]
