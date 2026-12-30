@@ -80,15 +80,15 @@ nameable:
 	max_length: 16
 }
 
-address:
-{
+// address:
+// {
 	
-}
+// }
 
-entrance.linkable:
-{
+// entrance.linkable:
+// {
 
-}
+// }
 
 laboratory:
 {
@@ -155,7 +155,7 @@ personnel:
 {
 	characters_capacity: 4
 	flags: none
-	assign_radius: 20.000
+	assign_radius: 32.000
 
 	slots:
 	[
@@ -311,7 +311,8 @@ heat:
 	@sound.emitter:
 	{
 		flags: start_muted
-		file: mount.turn.loop.02
+		file: burner.burn.solid.loop.00t!tp
+
 		volume: 1.000
 		pitch: 1.000
 	}

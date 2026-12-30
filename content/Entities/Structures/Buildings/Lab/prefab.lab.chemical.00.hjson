@@ -38,7 +38,7 @@ interactable:
 {
 	flags: no_tab
 	window_size: [740, 600]
-	window_size_misc: [144, 0]
+	window_size_misc: [192, 0]
 	priority: 1.000
 }
 
@@ -141,7 +141,7 @@ crafter:
 	@inventory8:
 	{
 		type: waste
-		flags: standalone, allow_ducts, ignore_mass, vertical, faction
+		flags: standalone, allow_ducts, ignore_mass, faction
 		stack_size_multiplier: 2.000
 		
 		offset: [0.000, 0.000]
@@ -158,10 +158,10 @@ workshop:
 	orders_capacity: 3
 	h_sound_order_complete: effect.bell.ring.01
 
-	@inventory8:
+	@inventory16:
 	{
 		type: workshop
-		flags: standalone, allow_ducts, ignore_mass, faction, vertical
+		flags: standalone, allow_ducts, ignore_mass, faction
 		stack_size_multiplier: 2.000
 		
 		offset: [0.000, 0.000]
@@ -176,7 +176,7 @@ workshop:
 personnel:
 {
 	flags: none
-	assign_radius: 20.000
+	assign_radius: 24.000
 	slots:
 	[
 		{
@@ -305,10 +305,15 @@ personnel:
 
 essence.container:
 {
-	stability: 0.950
-	health_threshold: 0.100
-	glow_modifier: 1.500
 	flags: show_gui, allow_edit_rate, faction
+	
+	type: pellet_magazine
+	emit_type: stressor
+	
+	stability: 0.950
+	
+	glow_modifier: 1.500
+	health_threshold: 0.100
 
 	@inventory1:
 	{
@@ -329,11 +334,11 @@ essence.container:
 	@sound.emitter:
 	{
 		flags: start_muted
-		volume: 0.500
-		pitch: 1.730
-		size: 0.350
-		size_max_modifier: 0.700
-		spread: 80.000
+		volume: 0.400
+		pitch: 1.700
+		size: 0.450
+		size_max_modifier: 0.600
+		spread: 90.000
 	}
 
 	@light:

@@ -282,7 +282,7 @@ office:
 
 personnel:
 {
-	assign_radius: 20.000
+	assign_radius: 32.000
 
 	slots:
 	[

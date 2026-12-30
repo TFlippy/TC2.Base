@@ -147,7 +147,7 @@ personnel:
 {
 	characters_capacity: 2
 	flags: draw_heads
-	assign_radius: 20.000
+	assign_radius: 24.000
 	
 	slots:
 	[

@@ -79,15 +79,15 @@ nameable:
 	max_length: 16
 }
 
-address:
-{
+// address:
+// {
 	
-}
+// }
 
-entrance.linkable:
-{
+// entrance.linkable:
+// {
 
-}
+// }
 
 laboratory:
 {
@@ -144,7 +144,7 @@ personnel:
 {
 	characters_capacity: 5
 	flags: none
-	assign_radius: 20.000
+	assign_radius: 32.000
 
 	slots:
 	[

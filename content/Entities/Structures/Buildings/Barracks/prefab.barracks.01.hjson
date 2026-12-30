@@ -59,6 +59,11 @@ faction:
 
 }
 
+claimable:
+{
+	flags: allow_owner_unclaim
+}
+
 transform:
 {
 
@@ -108,7 +113,7 @@ storage:
 
 personnel:
 {
-	assign_radius: 20.000
+	assign_radius: 24.000
 	slots:
 	[
 		{
@@ -220,101 +225,3 @@ squad:
 	movement_flags: open_doors
 	combat_flags: attack_visible, attack_when_hit, cover, flee, defend, form_groups, assist_work
 }
-
-// laboratory:
-// {
-// 	blueprints_capacity: 2
-// 	augments_capacity: 8
-// 	filter_tags:
-// 	{
-// 		include: construction, architecture
-// 		exclude: complex, advanced, vehicle, machinery, blacksmithing, smelting, processing
-// 	}
-// }
-
-// body:
-// {
-// 	type: static
-	
-// 	@shape.box:
-// 	{
-// 		size: [6.000, 5.000]
-// 		offset: [0.000, 0.000]
-// 		mass: 1000.000
-// 		friction: 0.500
-// 		elasticity: 0.500
-// 		material: stone
-// 		layer: entity, building, support, ignore_melee, storage
-// 		mask: world
-// 	}
-// }
-
-// health:
-// {
-// 	max: 22000.000
-// }
-
-// animated.renderer:
-// {
-// 	sprite:
-// 	{
-// 		texture: "barracks.00"
-// 	}
-// 	z: -300.000
-// }
-
-// transform:
-// {
-
-// }
-
-// building:
-// {
-
-// }
-
-// interactable:
-// {
-// 	flags: no_tab
-// 	priority: 2.750
-// 	window_size: [750.000, 500.000]
-// }
-
-// nameable:
-// {
-// 	flags: randomize
-// }
-
-// faction:
-// {
-
-// }
-
-// claimable:
-// {
-// 	flags: no_menu
-// }
-
-// dormitory:
-// {
-// 	species: "human"
-// 	flags: no_repopulate, no_kit_selection, repopulate_needs_faction
-// 	asset_flags: recycle
-// 	kit_default: "null"
-// 	characters_capacity: 4
-// 	characters_initial_count: 0
-// 	repopulate_num: 0
-// 	repopulate_interval: 0.000
-// 	move_radius: 16.000
-// }
-
-// minimap.marker:
-// {
-// 	sprite:
-// 	{
-// 		texture: "ui_icons_minimap"
-// 		size: [16, 16]
-// 		frame: [1, 0]
-// 	}
-// 	flags: faction, spawner
-// }

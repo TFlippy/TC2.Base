@@ -229,7 +229,7 @@ address:
 
 personnel:
 {
-	assign_radius: 20.000
+	assign_radius: 24.000
 	slots:
 	[
 		{
