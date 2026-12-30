@@ -21,7 +21,7 @@ body:
 			[-0.250, 0.875]
 		]
 		
-		mass: 65.000
+		mass: 85.000
 		radius: 0.250
 		friction: 0.400
 		elasticity: 0.600
@@ -46,7 +46,7 @@ control:
 
 health:
 {
-	max: 22000.000
+	max: 25000.000
 }
 
 interactable:
@@ -132,28 +132,25 @@ crucible:
 
 shop:
 {
-	name: "Crucible"
-	
 	tags_filter:
 	{
 		require: heating
-		include: metalworking, heating, smelting
+		include: metalworking, smelting, heating
 		exclude: assembling, tailoring, social, drying
 	}
 	
 	tools: none
-	machinery: none
 	infrastructure: crucible
-	environment: container, waterproof, mobile, dirty, ugly, scary
+	environment: container, mobile, dirty, ugly, scary, waterproof
+	connotations: none
+	
+	flags: complete_on_rmb, embed_gui
+	menu_columns: 5
 	recipe_type: workshop
 	
-	flags: embed_gui, complete_on_rmb
-	menu_columns: 5
-	blueprints_capacity: 0
-	amount_multiplier: 1.000
-	step_multiplier: 1.000
-	
 	offset_spawn: [0.000, 0.500]
+	
+	name: "Crucible"
 }
 
 workshop:
