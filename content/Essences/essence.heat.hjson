@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.68.1"
+	$version: "0.1.78.1"
 	name: "Heat"
 	desc:
 		'''
@@ -26,11 +26,11 @@
 	sound_drain_loop: essence.drain.loop.00
 	
 	sound_emit_pulser_loop: essence.emit.heat.loop.00
-	sound_emit_stressor_loop: propeller.idle.loop.00
+	sound_emit_stressor_loop: welder.loop.01
 	sound_emit_impactor_loop: tank.engine.loop.01
 	sound_emit_cycler_loop: tank.engine.loop.00
 	sound_emit_oscillator_loop: essence.emit.heat.loop.00
-	sound_emit_ambient_loop: propeller.idle.loop.00
+	sound_emit_ambient_loop: welder.loop.01
 	sound_emit_projector_loop: missing
 	
 	sound_collapse: essence.collapse.heat.00
