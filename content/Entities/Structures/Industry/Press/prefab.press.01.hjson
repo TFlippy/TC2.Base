@@ -185,7 +185,7 @@ crafter:
 	flags: assignable, automatic, machine
 	distance_max: 7.000
 	temperature_max: 1243.000
-	pressure_max: 0.000
+	pressure_max: 500.000
 	
 	tools: none
 	infrastructure: anvil, forge, vise, shaping_mould, hard_surface, heater, stamping_press, press, form, structure, machine
@@ -398,7 +398,7 @@ heat:
 	temperature_high: 1200.000
 	temperature_ignite: 1337.000
 	temperature_operating: 1243.150
-	temperature_breakdown: 1950.000
+	temperature_breakdown: 3143.000
 	cool_rate: 12.000
 	heat_capacity_extra: 200.000
 	heat_damage_mult: 0.100

@@ -354,8 +354,8 @@ heat:
 	temperature_medium: 600.000
 	temperature_high: 1000.000
 	temperature_ignite: 1615.000
-	temperature_operating: 1537.000
-	temperature_breakdown: 1850.000
+	temperature_operating: 1500.000
+	temperature_breakdown: 3143.000
 	cool_rate: 11.500
 	heat_capacity_extra: 150.000
 	heat_damage_mult: 0.180
@@ -425,7 +425,7 @@ air.vent|"intake":
 
 air.container:
 {
-	volume: 0.400
+	volume: 0.800
 }
 
 burner:
@@ -433,9 +433,9 @@ burner:
 	flags: show_misc, faction
 	type: liquid
 	area_fuel: 0.800
-	area_aux: 0.010
-	temperature_max: 2200.000
-	insulation: 0.750
+	area_aux: 0.014
+	temperature_max: 1500.000
+	insulation: 0.900
 
 	// @inventory1:
 	// {

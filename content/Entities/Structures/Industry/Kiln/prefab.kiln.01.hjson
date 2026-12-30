@@ -191,7 +191,7 @@ air.vent|"intake":
 
 air.container:
 {
-	volume: 0.400
+	volume: 0.800
 }
 
 burner:
@@ -199,7 +199,7 @@ burner:
 	flags: show_misc
 	type: liquid
 	area_fuel: 0.300
-	area_aux: 0.006854
+	area_aux: 0.014
 	temperature_max: 1579.000
 	pressure_max: 3.000
 	insulation: 0.680

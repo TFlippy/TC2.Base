@@ -246,8 +246,8 @@ heat:
 	temperature_high: 951.993
 	temperature_ignite: 1207.770
 	temperature_operating: 998.3445
-	temperature_melt: 1457.770
-	temperature_breakdown: 1835.000
+	temperature_melt: 1957.770
+	temperature_breakdown: 3143.000
 	cool_rate: 20.000
 	heat_capacity_extra: 300.000
 	heat_capacity_mult: 1.200

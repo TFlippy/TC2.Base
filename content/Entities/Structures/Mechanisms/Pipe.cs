@@ -886,8 +886,8 @@ namespace TC2.Base.Components
 				vent.particulates = default;
 			}
 
-			vent.flow_rate = Maths.Lerp(vent.flow_rate, flow_rate, 0.10f);
-			vent.velocity = Maths.Lerp(vent.velocity, velocity, 0.10f);
+			vent.flow_rate = Maths.Lerp(vent.flow_rate, flow_rate, 0.10f).FixNaN();
+			vent.velocity = Maths.Lerp(vent.velocity, velocity, 0.10f).FixNaN();
 
 #if DEBUG
 			end:

@@ -194,7 +194,7 @@ heat:
 	temperature_medium: 750.000
 	temperature_high: 1100.000
 	temperature_operating: 1400.000
-	temperature_breakdown: 1750.000
+	temperature_breakdown: 3143.000
 	cool_rate: 13.000
 	heat_capacity_extra: 80.000
 	heat_capacity_mult: 3.000
@@ -238,7 +238,7 @@ crafter:
 	environment: workshop, stationary, dirty, noisy, reinforced, durable, sturdy
 	
 	temperature_max: 1400.000
-	pressure_max: 0.000
+	pressure_max: 3.000
 
 	@inventory8:
 	{

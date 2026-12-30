@@ -95,11 +95,9 @@ shop:
 }
 
 crafter:
-{
-	flags: no_gui
-	
-	temperature_max: 1249.000
-	pressure_max: 3.000
+{	
+	temperature_max: 1549.000
+	pressure_max: 2.500
 	
 	offset: [-0.375, -0.125]
 
@@ -184,7 +182,7 @@ air.vent|"intake":
 
 air.container:
 {
-	volume: 0.240
+	volume: 0.300
 }
 
 burner:
@@ -192,9 +190,9 @@ burner:
 	flags: show_misc
 	type: liquid
 	area_fuel: 0.250
-	area_aux: 0.008854
-	temperature_max: 1249.000
-	pressure_max: 3.000
+	area_aux: 0.014
+	temperature_max: 1549.000
+	pressure_max: 2.500
 	insulation: 0.710
 
 	// @inventory1:

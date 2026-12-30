@@ -122,7 +122,7 @@ crafter:
 {
 	h_crafter: distillation.oven.00
 	flags: assignable
-	distance_max: 4.000
+	distance_max: 6.000
 	temperature_max: 1579.000
 	pressure_max: 50.000
 	
@@ -259,7 +259,7 @@ air.vent|"intake":
 
 air.container:
 {
-	volume: 0.700
+	volume: 1.100
 }
 
 burner:
@@ -267,9 +267,9 @@ burner:
 	flags: show_misc, faction
 	type: liquid
 	area_fuel: 0.300
-	area_aux: 0.006854
+	area_aux: 0.014
 	temperature_max: 1579.000
-	pressure_max: 3.000
+	pressure_max: 50.000
 	insulation: 0.680
 
 	// @inventory1:

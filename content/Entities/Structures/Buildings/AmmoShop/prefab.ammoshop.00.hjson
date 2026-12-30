@@ -182,8 +182,9 @@ heat:
 {
 	temperature_medium: 550.000
 	temperature_high: 750.000
-	temperature_operating: 798.150
-	temperature_breakdown: 900.000
+	temperature_operating: 998.150
+	temperature_ignite: 1615.000
+	temperature_breakdown: 3143.000
 	cool_rate: 8.000
 	heat_capacity_extra: 80.000
 	heat_capacity_mult: 3.000
@@ -285,7 +286,7 @@ crafter:
 	environment: none
 	
 	distance_max: 2.000
-	temperature_max: 900.000
+	temperature_max: 1100.000
 	pressure_max: 0.000
 	
 	offset: [-0.250, 0.750]

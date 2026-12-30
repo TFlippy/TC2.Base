@@ -158,12 +158,11 @@ shop:
 {
 	tags_filter:
 	{
-		require: manual
-		include: manual, dumb, crude, agriculture, cooking, salvaging, social, forestry, messy
-		exclude: complex, advanced, medium, large, huge, vehicle, blacksmithing, architecture, smelting, drying, fermenting, heating, moulding
+		include: manual, crafting, dumb, crude, basic, simple, raw, agriculture, filtering, woodworking, assembling, cooking, salvaging, gathering, forestry, separation, messy, dangerous
+		exclude: automated, complex, advanced, large, huge, vehicle, delicate, blacksmithing, engineering, medical, research, social, science, architecture, smelting, drying, fermenting, heating
 	}
 	
-	tools: hammer, screwdriver, pliers, cleaver, bucket, paintbrush, shovel, towel, spatula, knife, sandpaper
+	tools: hammer, saw, screwdriver, pliers, cleaver, bucket, paintbrush, shovel, file, chisel, towel, spatula, knife, sandpaper, needle
 	infrastructure: bottle, barrel, table, chair, rack, bed, bucket, surface, hard_surface, structure, kitchen, building, workbench
 	environment: stationary, dirty, contaminated, polluted, smelly, ugly, noisy, sturdy, flammable, crappy, enclosed, cramped, kitchen, building
 	connotations: junk, inaccurate, construction, painful, loud, funny, cheap, dumb, civilian, crappy, ugly, sus, smelly, disgusting
@@ -233,17 +232,15 @@ dormitory:
 	repopulate_interval_extra: 300.000
 	repopulate_character_flags_add: recruitable
 	
-	kit_categories_filter:
-	{
-		require: none
-		exclude: rare, explosive, gun, advanced, powerful, expensive, military, arcane
-	}
-
 	asset_flags: recycle
 	character_flags_filter:
 	{
-		include: construction, artisan, farmer, laborer, civillian, culinary, nomad, entertainer, artist, lower_class, lower_middle_class, middle_class
+		include: slave, laborer, poor, soldier, insane, alcoholic, nomad, pet, entertainer, illiterate, brawler, outdoor, strong, dumb, lower_class, lower_middle_class, middle_class
 		exclude: upper_middle_class, upper_class, elite_class
+	}
+	kit_categories_filter:
+	{
+		exclude: rare, explosive, gun, advanced, expensive, arcane
 	}
 }
 
