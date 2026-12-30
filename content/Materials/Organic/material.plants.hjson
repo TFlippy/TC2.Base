@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.1"
 	name: "Plantstuff"
 	name_short: "Plants"
 	name_imperial: "Strdi"
@@ -20,7 +20,7 @@
 	
 	// Inventory material type.
 	type: foliage
-	flags: soft, malleable, granular, organic, small, raw, flammable, waste, flexible, solid
+	flags: scrap, soft, malleable, granular, organic, small, raw, flammable, waste, flexible, solid
 	display_flags: none
 	spawn_flags:
 	{

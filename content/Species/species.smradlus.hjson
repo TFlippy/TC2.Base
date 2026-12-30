@@ -9,7 +9,7 @@
 	
 	prefab_male: essence_node.motion
 	prefab_female: essence_node.motion
-	prefab_unit: unit.guy
+	prefab_unit: unit.essence.00
 	flags: incorporeal, extradimensional, anomaly, sentient
 	industries: arcane, experimental
 	

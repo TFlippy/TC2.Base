@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.1"
 	name: "Mushroom Scraps"
 	name_short: "Mushrooms"
 	name_imperial: "Houbus"
@@ -21,7 +21,7 @@
 	
 	// Inventory material type.
 	type: mushroom
-	flags: granular, organic, small, raw, solid
+	flags: scrap, soft, granular, organic, small, raw, solid, smelly
 	display_flags: none
 	hints: none
 	

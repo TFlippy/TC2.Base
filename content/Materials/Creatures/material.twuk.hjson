@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.1"
 	name: "Twuk Bits"
 	name_short: "Twuk"
 	name_imperial: "Twuk"
@@ -20,7 +20,7 @@
 	
 	// Inventory material type.
 	type: fabric
-	flags: soft, granular, organic, small, raw, flammable, flexible, solid, primary
+	flags: soft, malleable, granular, organic, small, raw, flammable, flexible, solid, smelly, primary
 	display_flags: none
 	spawn_flags:
 	{
