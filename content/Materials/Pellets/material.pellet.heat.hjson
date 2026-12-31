@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.1"
 	name: "EC-TH Pellets"
 	name_short: "EC-TH Pt."
 	name_imperial: "Tepehlo-Arkpelet"
@@ -71,8 +71,8 @@
 		flags: none
 		categories: components, finished_products, arcane, manufactured, smirglum
 		
-		market_price: 95.000
-		market_price_per_kg_auto: 53.34082
+		market_price: 135.000
+		market_price_per_kg_auto: 75.80011
 		market_supply_initial_ratio: 0.922
 		
 		industries_produce: high_tech, power, arcane, research, experimental
@@ -93,6 +93,6 @@
 		geography_positive: none
 		geography_negative: none
 		
-		availability: 0.260
+		availability: 0.279
 	}
 }

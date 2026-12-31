@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.1"
 	$note:
 		'''
 		- Hexagonal prism shape, roughly 4.3cm wide, 5cm high, with each side being about 2.15cm
@@ -76,8 +76,8 @@
 		flags: none
 		categories: components, finished_products, arcane, manufactured, smirglum
 		
-		market_price: 20.000
-		market_price_per_kg_auto: 11.22965
+		market_price: 35.000
+		market_price_per_kg_auto: 19.65188
 		market_supply_initial_ratio: 0.732
 		
 		industries_produce: financial, manufacturing, high_tech, metallurgy, scrap, arcane, engineering
@@ -97,6 +97,8 @@
 		
 		geography_positive: none
 		geography_negative: none
+		
+		availability: 0.314
 	}
 	
 	// Info regarding relations of other materials towards this material.

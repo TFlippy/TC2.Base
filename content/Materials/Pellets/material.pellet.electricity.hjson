@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.1"
 	name: "EC-EL Pellets"
 	name_short: "EC-EL Pt."
 	name_imperial: "Elektro-Arkpelet"
@@ -71,8 +71,8 @@
 		flags: none
 		categories: components, finished_products, arcane, technology, manufactured, smirglum
 		
-		market_price: 200.000
-		market_price_per_kg_auto: 112.2965
+		market_price: 320.000
+		market_price_per_kg_auto: 179.6743
 		market_supply_initial_ratio: 0.273
 		
 		industries_produce: high_tech, power, arcane, research, experimental
@@ -92,5 +92,7 @@
 		
 		geography_positive: none
 		geography_negative: none
+		
+		availability: 0.255
 	}
 }

@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.1"
 	name: "EC-CG Pellets"
 	name_short: "EC-CG Pt."
 	name_imperial: "Carogejsk-Arkpelet"
@@ -95,5 +95,7 @@
 		
 		geography_positive: none
 		geography_negative: none
+		
+		availability: 0.178
 	}
 }

@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.1"
 	name: "Smirglum Sheet"
 	name_short: "Sg.Sheet"
 	name_imperial: "Smirglplat"
@@ -114,8 +114,8 @@
 		flags: none
 		categories: metals, components, refined, construction_materials, processed, smirglum
 		
-		market_price: 158.000
-		market_price_per_kg_auto: 17.60179
+		market_price: 188.000
+		market_price_per_kg_auto: 20.9439
 		market_supply_initial_ratio: 0.445
 		
 		industries_produce: manufacturing, high_tech, metallurgy, arcane

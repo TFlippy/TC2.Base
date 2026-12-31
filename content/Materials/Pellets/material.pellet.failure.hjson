@@ -71,8 +71,8 @@
 		flags: none
 		categories: components, finished_products, arcane, waste, manufactured, smirglum
 		
-		market_price: 33.000
-		market_price_per_kg_auto: 18.52892
+		market_price: 67.000
+		market_price_per_kg_auto: 37.61932
 		market_supply_initial_ratio: 0.449
 		
 		industries_produce: scrap, arcane, research, experimental
@@ -92,5 +92,7 @@
 		
 		geography_positive: none
 		geography_negative: none
+		
+		availability: 0.375
 	}
 }

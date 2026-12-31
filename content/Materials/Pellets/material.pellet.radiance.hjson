@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.1"
 	name: "EC-RD Pellets"
 	name_short: "EC-RD Pt."
 	name_imperial: "Radio-Arkpelet"
@@ -71,8 +71,8 @@
 		flags: none
 		categories: components, finished_products, arcane, technology, consumer, manufactured, smirglum
 		
-		market_price: 140.000
-		market_price_per_kg_auto: 78.60752
+		market_price: 240.000
+		market_price_per_kg_auto: 134.7558
 		market_supply_initial_ratio: 0.245
 		
 		industries_produce: high_tech, arcane, research, engineering, experimental
@@ -92,5 +92,7 @@
 		
 		geography_positive: none
 		geography_negative: none
+		
+		availability: 0.247
 	}
 }

@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.1"
 	$note: "- They're cheaper than their base materials due to government subsidies "
 	name: "Limelights"
 	name_short: "Limelights"
@@ -62,9 +62,9 @@
 		flags: subsidized
 		categories: components, finished_products, arcane, construction_materials, toys
 		
-		market_price: 92.000
-		market_price_per_kg_auto: 26.90058
-		market_supply_initial_ratio: 0.991
+		market_price: 132.000
+		market_price_per_kg_auto: 38.59649
+		market_supply_initial_ratio: 0.291
 		
 		industries_produce: manufacturing, high_tech, chemical, arcane
 		industries_consume: mining, military, entertainment, hospitality, exploration, security, media, railway
