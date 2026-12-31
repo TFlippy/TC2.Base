@@ -1,11 +1,18 @@
 ﻿{
-	$version: "0.1.74.0"
-	$author: "KoreZack"
-	name: "Side Propeller"
-	desc:
-		'''
-		TODO
-		'''
+	$version: "0.1.78.1"
+	$author: "KoreZack, minor edits by TFlippy"
+	name: "EC-Propeller (Side)"
+	
+	related_materials:
+	{
+		steel.frames: input, auto_generated
+		directors: input, auto_generated
+		actuator: input, auto_generated
+		machine_parts: input, auto_generated
+		lubricant: liquid, input, auto_generated
+		steel.plate: input, auto_generated
+		steel.rod: input, auto_generated
+	}
 	
 	stages:
 	[
@@ -16,7 +23,7 @@
 			flags: part
 			tags: frame, shell, metal
 			// Damage type used for discarding leftover resources.
-			discard_damage_type: none
+			discard_damage_type: sledgehammer
 			
 			options:
 			[
@@ -32,39 +39,54 @@
 							type: resource
 							material: steel.frames
 							amount: 2.500
+							snapping: 0.500
 							loss: 0.102
 							group: 0
 							flags: prerequisite
 						}
 						{
 							type: resource
-							material: steel.plate
-							amount: 2.200
-							loss: 0.118
+							material: directors
+							amount: 1.500
+							snapping: 1.000
+							loss: 0.251
 							group: 0
 							flags: prerequisite
+						}
+						{
+							type: work
+							work: metal.forming
+							amount: 160.000
+							amount_min: 40.000
+							difficulty: 8
+							snapping: 25.000
+							ratio: 0.176
+							group: 0
+							flags: simultaneous, conditional
 						}
 						{
 							type: work
 							work: assembling
 							amount: 180.000
 							amount_min: 50.000
-							difficulty: 10
-							ratio: 0.200
-							group: 0
-							flags: simultaneous, conditional
-						}
-						{
-							type: work
-							work: snipping.metal
-							amount: 120.000
-							amount_min: 30.000
-							difficulty: 8
-							ratio: 0.102
+							difficulty: 9
+							snapping: 25.000
+							ratio: 0.239
 							group: 0
 							flags: simultaneous, conditional
 						}
 					]
+					
+					filter_tools:
+					{
+						require: hammer, screwdriver, wrench
+						include: pencil, ruler, hammer, cutters, saw, hand_drill, screwdriver, wrench, pliers, stapler, file, chisel, towel, tongs, pick, crowbar, knife
+					}
+					filter_infrastructure:
+					{
+						require: surface, hard_surface
+						include: anvil, table, chair, vise, rack, dies, workbench
+					}
 				}
 			]
 		}
@@ -75,7 +97,7 @@
 			flags: part
 			tags: mechanism, functional, small, machinery
 			// Damage type used for discarding leftover resources.
-			discard_damage_type: none
+			discard_damage_type: sledgehammer
 			
 			options:
 			[
@@ -90,17 +112,18 @@
 						{
 							type: resource
 							material: actuator
-							amount: 0.500
+							amount: 1.200
+							snapping: 0.500
+							loss: 0.165
 							group: 0
 							flags: prerequisite
 						}
 						{
 							type: resource
 							material: machine_parts
-							amount: 7.000
+							amount: 11.000
 							snapping: 0.500
-							falloff: 0.950
-							loss: 0.200
+							loss: 0.220
 							group: 0
 							flags: prerequisite
 						}
@@ -109,19 +132,20 @@
 							work: assembling
 							amount: 220.000
 							amount_min: 75.000
-							difficulty: 14
-							ratio: 0.165
+							difficulty: 12
+							snapping: 25.000
+							ratio: 0.267
 							group: 0
 							flags: simultaneous, conditional
 						}
 						{
 							type: work
 							work: calibration
-							amount: 320.000
-							amount_min: 250.000
-							difficulty: 12
+							amount: 370.000
+							amount_min: 280.000
+							difficulty: 11
 							snapping: 5.000
-							falloff: 0.950
+							falloff: 0.930
 							group: 0
 							flags: simultaneous, conditional
 						}
@@ -139,11 +163,23 @@
 							work: smearing
 							amount: 60.000
 							amount_min: 20.000
-							difficulty: 0
+							difficulty: 5
+							snapping: 25.000
 							group: 1
 							flags: conditional
 						}
 					]
+					
+					filter_tools:
+					{
+						require: ruler, screwdriver, wrench
+						include: pencil, paper, ruler, hammer, cutters, saw, hand_drill, screwdriver, wrench, tweezers, magnifying_glass, paintbrush, syringe, stapler, file, towel, spatula, tongs, pick, crowbar, knife
+					}
+					filter_environment:
+					{
+						include: workshop, office, stationary, clean, fancy, cozy, safe, illuminated, quiet, dry
+						exclude: scary
+					}
 				}
 			]
 		}
@@ -154,7 +190,7 @@
 			flags: none
 			tags: none
 			// Damage type used for discarding leftover resources.
-			discard_damage_type: none
+			discard_damage_type: sledgehammer
 			
 			options:
 			[
@@ -169,10 +205,10 @@
 						{
 							type: resource
 							material: steel.plate
-							amount: 8.000
+							amount: 7.000
 							snapping: 0.100
 							falloff: 0.980
-							loss: 0.145
+							loss: 0.220
 							group: 0
 							flags: prerequisite
 						}
@@ -180,7 +216,8 @@
 							type: resource
 							material: steel.rod
 							amount: 1.000
-							loss: 0.757
+							snapping: 0.500
+							loss: 0.725
 							group: 0
 							flags: prerequisite
 						}
@@ -192,52 +229,67 @@
 							difficulty: 8
 							snapping: 10.000
 							falloff: 0.950
-							ratio: 0.259
+							ratio: 0.227
 							group: 0
 							flags: simultaneous, conditional
 						}
 						{
 							type: work
-							work: hammering
-							amount: 360.000
-							amount_min: 170.000
-							difficulty: 9
-							snapping: 10.000
-							falloff: 0.950
-							group: 0
-							flags: simultaneous, conditional
-						}
-						{
-							type: work
-							work: filing
+							work: snipping.metal
 							amount: 450.000
 							amount_min: 370.000
 							difficulty: 8
 							snapping: 5.000
 							falloff: 0.900
-							ratio: 1.000
+							ratio: 0.549
 							group: 0
-							flags: conditional
+							flags: simultaneous, conditional
 						}
 						{
 							type: resource
 							material: machine_parts
 							amount: 5.000
+							snapping: 1.000
+							loss: 0.255
 							group: 1
 							flags: prerequisite
 						}
 						{
 							type: work
-							work: bolting
-							amount: 255.000
-							amount_min: 75.000
-							difficulty: 6
+							work: metal.forming
+							amount: 355.000
+							amount_min: 175.000
+							difficulty: 8
 							snapping: 10.000
 							falloff: 0.980
+							ratio: 0.173
 							group: 1
-							flags: conditional
+							flags: simultaneous, conditional
+						}
+						{
+							type: work
+							work: assembling
+							amount: 280.000
+							amount_min: 110.000
+							difficulty: 7
+							snapping: 10.000
+							falloff: 0.950
+							ratio: 1.000
+							group: 1
+							flags: simultaneous, conditional
 						}
 					]
+					
+					filter_tools:
+					{
+						require: hammer, cutters, saw, screwdriver, wrench
+						include: pencil, ruler, hammer, cutters, saw, hand_drill, screwdriver, wrench, pliers, stapler, file, chisel, towel, tongs, pick, crowbar, knife, scissors
+					}
+					filter_infrastructure:
+					{
+						require: surface, hard_surface
+						include: anvil, table, chair, vise, rack, surface, dies, workbench
+					}
 				}
 			]
 		}
@@ -250,17 +302,17 @@
 			prefab: propeller.side.00
 			amount: 1.000
 			group: 0
-			flags: primary
+			flags: primary, compact
 		}
 	]
 	
 	type: workshop
-	flags: no_amount_multiplier, blueprintable, debug, disabled, wip, needs_review
-	tags: manual, crafting, complex, medium, device, vehicle, machinery, assembling, metalworking, engineering
+	flags: blueprintable, item, manufacturing
+	tags: manual, crafting, complex, medium, device, essence, vehicle, machinery, assembling, metalworking, engineering, construction
 	hints: none
 	connotations: none
-	infrastructure: none
-	infrastructure_exclude: none
+	infrastructure: table, vise, rack, pulley, surface, hard_surface, workbench
+	infrastructure_exclude: personal
 	
 	icon:
 	{
@@ -269,7 +321,7 @@
 		frame: [5, 0]
 	}
 	
-	color_frame: "0xffaeb59a"
+	color_frame: "0xff19e2b1"
 	color_button: "0xff9dd80f"
 	rank: 2500.000
 	frame_size: [64.000, 48.000]
@@ -278,5 +330,5 @@
 	max: 4
 	step: 1
 	
-	version: 0
+	version: 1
 }

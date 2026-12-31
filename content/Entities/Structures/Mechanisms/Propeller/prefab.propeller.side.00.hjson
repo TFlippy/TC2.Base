@@ -18,14 +18,23 @@ body:
 
 	@shape.circle:
 	{
-		mass: 35.000
-		radius: 1.000
-		friction: 0.550
-		elasticity: 0.850
 		material: device
+		miss_chance: 0.000
+		flags: none
+		tags: none
+		
 		layer: entity, solid, item, conductive, magnetic
 		mask: world
 		exclude: tree, attached
+		
+		mass: 38.000
+		radius: 1.000
+		friction: 0.550
+		elasticity: 0.850
+		
+		cog_offset: [0.000, 0.000]
+		
+		offset: [0.000, 0.000]
 	}
 }
 
