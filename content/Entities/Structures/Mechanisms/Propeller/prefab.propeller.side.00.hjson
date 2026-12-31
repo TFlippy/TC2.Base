@@ -1,0 +1,118 @@
+$name: "EC-Propeller (Side)"
+$desc:
+	'''
+	Small side propeller powered by EC-MT actuators. 
+	Provides angular thrust and tilt control.
+	'''
+$tags: []
+
+body:
+{
+	type: dynamic
+	flags: none
+	tags: thin, complex, flexible
+	damage_ignore: ""
+
+	fall_damage_multiplier: 0.150
+	damping: 0.968
+
+	@shape.circle:
+	{
+		mass: 35.000
+		radius: 1.000
+		friction: 0.550
+		elasticity: 0.850
+		material: device
+		layer: entity, solid, item, conductive, magnetic
+		mask: world
+		exclude: tree, attached
+	}
+}
+
+health:
+{
+	max: 8000.000
+}
+
+animated.renderer:
+{
+	sprite:
+	{
+		texture: "propeller.side.00"
+		size: [32, 32]
+	}
+	
+	z: 100.000
+}
+
+transform:
+{
+
+}
+
+holdable:
+{
+	offset: [0.000, 0.000]
+	radius: 0.000
+	flags: disable_parent_facing, disable_control
+	stress_multiplier: 0.500
+}
+
+attachment:
+{
+	offset: [0.000, 0.000]
+	radius: 0.000
+	flags: disable_parent_facing
+}
+
+norotate:
+{
+	rotation: 0.000
+	bias: 0.010
+	speed: 1.000
+	multiplier: 30.000
+	mass_multiplier: 80.000
+	flags: none
+}
+
+// vibrate:
+// {
+// 	frequency: 50.000
+// 	modifier: 1.000
+// 	rotation_mult: 0.045
+// 	position_mult: [0.040, 0.060]
+// 	flags: shared
+// }
+
+control:
+{
+
+}
+
+propeller:
+{
+	speed_step: 4.000
+	speed_max: 15.000
+	animation_modifier: 4.000
+	max_tilt: 1.000
+	force_modifier: 100.000
+	flags: side
+
+	@sound.emitter:
+	{
+		file: "propeller.idle.loop.00"
+		flags: start_muted
+		volume: 1.000
+		pitch: 1.150
+		size: 4.000
+		size_max_modifier: 2.000
+	}
+}
+
+// sound.emitter:
+// {
+// 	file: "balloon.burner.loop.00"
+// 	volume: 0.500
+// 	pitch: 1.000
+// 	size: 0.800
+// }
