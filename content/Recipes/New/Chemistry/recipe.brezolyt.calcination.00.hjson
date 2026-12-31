@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.72.1"
+	$version: "0.1.78.1"
 	$note: "Needs to be updated to reflect the changes made to Brezolyt's composition."
 	name: "Brezolyt Calcination"
 	desc:
@@ -228,7 +228,7 @@
 	
 	color_frame: "0xffb45630"
 	color_button: "0xff9dd80f"
-	rank: -157.000
+	rank: -160.000
 	frame_size: [64.000, 48.000]
 	
 	min: 10

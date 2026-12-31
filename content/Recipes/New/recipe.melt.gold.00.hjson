@@ -68,7 +68,7 @@
 							difficulty: 8
 							step_max: 20
 							snapping: 10.000
-							falloff: 0.800
+							falloff: 0.900
 							group: 1
 							flags: conditional
 						}
@@ -122,12 +122,12 @@
 						{
 							type: work
 							work: melting
-							amount: 85.000
-							amount_min: 85.000
+							amount: 165.000
+							amount_min: 215.000
 							difficulty: 5
 							step_max: 20
 							snapping: 10.000
-							falloff: 0.766
+							falloff: 0.866
 							group: 1
 							flags: conditional
 						}
@@ -167,12 +167,12 @@
 						{
 							type: work
 							work: melting
-							amount: 105.000
+							amount: 125.000
 							amount_min: 215.000
 							difficulty: 8
 							step_max: 20
 							snapping: 10.000
-							falloff: 0.800
+							falloff: 0.900
 							group: 1
 							flags: conditional
 						}
@@ -258,30 +258,32 @@
 						{
 							type: resource
 							material: gold.ingot
-							amount: 0.978
-							amount_extra: 0.107
+							amount: 0.970
+							amount_extra: 0.020
 							snapping: 0.100
 							group: 0
-							ratio: 0.976
+							ratio: 0.994
 							flags: primary, compact, use_temperature, scale_to_mass
+						}
+						{
+							type: resource
+							material: gold.powder
+							amount: 0.138417
+							amount_extra: 0.053618
+							snapping: 0.010
+							group: 0
+							ratio: 0.990
+							flags: residue, compact, use_temperature, scale_to_mass
 						}
 						{
 							type: resource
 							material: gold.gravel
 							amount: 0.138417
 							amount_extra: 0.123618
-							group: 0
-							ratio: 0.165
-							flags: waste, use_temperature, scale_to_mass
-						}
-						{
-							type: resource
-							material: gold.powder
-							amount: 0.138417
-							amount_extra: 0.123618
+							snapping: 0.010
 							group: 0
 							ratio: 1.000
-							flags: residue, compact, use_temperature, scale_to_mass
+							flags: waste, use_temperature, scale_to_mass
 						}
 					]
 					
