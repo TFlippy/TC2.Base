@@ -144,7 +144,7 @@ personnel:
 {
 	characters_capacity: 5
 	flags: none
-	assign_radius: 32.000
+	assign_radius: 40.000
 
 	slots:
 	[

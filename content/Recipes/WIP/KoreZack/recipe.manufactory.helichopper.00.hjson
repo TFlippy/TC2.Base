@@ -10,6 +10,8 @@
 		machine_parts: input, auto_generated
 		steel.rod: input, auto_generated
 		directors: input, auto_generated
+		copper.plate: input, auto_generated
+		computer: input, auto_generated
 	}
 	
 	stages:
@@ -35,19 +37,19 @@
 					[
 						{
 							type: resource
-							material: steel.frames
-							amount: 42.000
-							snapping: 0.500
-							loss: 0.220
+							material: steel.rod
+							amount: 20.000
+							snapping: 1.000
+							loss: 0.294
 							group: 0
 							flags: prerequisite
 						}
 						{
 							type: resource
-							material: steel.plate
-							amount: 38.000
-							snapping: 1.000
-							loss: 0.294
+							material: copper.plate
+							amount: 15.000
+							snapping: 0.500
+							loss: 0.271
 							group: 0
 							flags: prerequisite
 						}
@@ -57,7 +59,7 @@
 							amount: 900.000
 							difficulty: 10
 							snapping: 25.000
-							ratio: 0.141
+							ratio: 0.239
 							group: 0
 							flags: simultaneous, conditional
 						}
@@ -67,7 +69,7 @@
 							amount: 650.000
 							difficulty: 9
 							snapping: 25.000
-							ratio: 0.169
+							ratio: 0.271
 							group: 0
 							flags: simultaneous, conditional
 						}
@@ -77,6 +79,15 @@
 							amount: 20.000
 							snapping: 1.000
 							loss: 0.271
+							group: 1
+							flags: prerequisite
+						}
+						{
+							type: resource
+							material: steel.frames
+							amount: 42.000
+							snapping: 0.500
+							loss: 0.220
 							group: 1
 							flags: prerequisite
 						}
@@ -184,7 +195,7 @@
 			options:
 			[
 				{
-					name: "Rods"
+					name: "Standard"
 					
 					type: undefined
 					flags: none
@@ -193,17 +204,17 @@
 					[
 						{
 							type: resource
-							material: steel.rod
-							amount: 12.000
-							snapping: 0.500
-							loss: 0.184
+							material: computer
+							amount: 1.000
+							snapping: 1.000
+							loss: 0.102
 							group: 0
 							flags: prerequisite
 						}
 						{
 							type: resource
 							material: machine_parts
-							amount: 35.000
+							amount: 30.000
 							snapping: 1.000
 							loss: 0.529
 							group: 0

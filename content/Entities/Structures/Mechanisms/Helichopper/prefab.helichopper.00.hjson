@@ -22,13 +22,13 @@ body:
 			[3.125, 1.625]
 			[0.750, 1.500]
 		]
-		mass: 210.000
+		mass: 270.000
 		radius: 0.250
 		friction: 0.250
 		elasticity: 0.850
 		rigidity_static: 1.000
 		rigidity_dynamic: 1.000
-		material: metal_frame
+		material: machine
 		layer: entity, solid, vehicle
 		mask: world
 		exclude: tree, attached
@@ -57,19 +57,19 @@ body:
 
 health:
 {
-	max: 19000.000
+	max: 15000.000
 }
 
 armor:
 {
-	toughness: 800.000
+	toughness: 350.000
 	protection: 0.750
 	coverage: 0.765
 	
 	knockback_modifier: 1.300
 	pain_modifier: 0.000
 
-	material_type: metal
+	material_type: metal_sheet
 	flags: no_damage_type_conversion
 }
 
