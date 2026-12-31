@@ -1,7 +1,16 @@
 ﻿{
-	$version: "0.1.74.0"
+	$version: "0.1.78.1"
 	$author: "KoreZack"
 	name: "Helichopper"
+	
+	related_materials:
+	{
+		steel.frames: input, auto_generated
+		steel.plate: input, auto_generated
+		machine_parts: input, auto_generated
+		steel.rod: input, auto_generated
+		directors: input, auto_generated
+	}
 	
 	stages:
 	[
@@ -12,7 +21,7 @@
 			flags: none
 			tags: none
 			// Damage type used for discarding leftover resources.
-			discard_damage_type: none
+			discard_damage_type: sledgehammer
 			
 			options:
 			[
@@ -28,6 +37,7 @@
 							type: resource
 							material: steel.frames
 							amount: 42.000
+							snapping: 0.500
 							loss: 0.220
 							group: 0
 							flags: prerequisite
@@ -36,6 +46,7 @@
 							type: resource
 							material: steel.plate
 							amount: 38.000
+							snapping: 1.000
 							loss: 0.294
 							group: 0
 							flags: prerequisite
@@ -45,6 +56,7 @@
 							work: metal.forming
 							amount: 900.000
 							difficulty: 10
+							snapping: 25.000
 							ratio: 0.141
 							group: 0
 							flags: simultaneous, conditional
@@ -54,37 +66,52 @@
 							work: snipping.metal
 							amount: 650.000
 							difficulty: 9
+							snapping: 25.000
 							ratio: 0.169
 							group: 0
 							flags: simultaneous, conditional
+						}
+						{
+							type: resource
+							material: machine_parts
+							amount: 20.000
+							snapping: 1.000
+							loss: 0.271
+							group: 1
+							flags: prerequisite
 						}
 						{
 							type: work
 							work: assembling
 							amount: 840.000
 							difficulty: 8
+							snapping: 25.000
 							ratio: 0.110
-							group: 0
-							flags: conditional
-						}
-						{
-							type: resource
-							material: machine_parts
-							amount: 20.000
-							loss: 0.271
-							group: 0
-							flags: prerequisite
+							group: 1
+							flags: simultaneous, conditional
 						}
 						{
 							type: work
 							work: bolting
 							amount: 620.000
 							difficulty: 8
+							snapping: 25.000
 							ratio: 0.086
-							group: 0
-							flags: conditional
+							group: 1
+							flags: simultaneous, conditional
 						}
 					]
+					
+					filter_tools:
+					{
+						require: hammer, cutters, screwdriver, wrench
+						include: pencil, ruler, hammer, cutters, saw, hand_drill, screwdriver, wrench, spanner, pliers, stapler, file, chisel, towel, tongs, pick, crowbar, knife, scissors
+					}
+					filter_infrastructure:
+					{
+						require: surface, hard_surface
+						include: anvil, table, chair, vise, rack, surface, dies, workbench
+					}
 				}
 			]
 		}
@@ -95,7 +122,7 @@
 			flags: none
 			tags: none
 			// Damage type used for discarding leftover resources.
-			discard_damage_type: none
+			discard_damage_type: sledgehammer
 			
 			options:
 			[
@@ -110,7 +137,17 @@
 						{
 							type: resource
 							material: machine_parts
-							amount: 46.000
+							amount: 40.000
+							snapping: 1.000
+							loss: 0.220
+							group: 0
+							flags: prerequisite
+						}
+						{
+							type: resource
+							material: directors
+							amount: 4.000
+							snapping: 1.000
 							loss: 0.220
 							group: 0
 							flags: prerequisite
@@ -120,11 +157,18 @@
 							work: assembling
 							amount: 760.000
 							difficulty: 7
+							snapping: 25.000
 							ratio: 0.102
 							group: 0
 							flags: conditional
 						}
 					]
+					
+					filter_tools:
+					{
+						require: screwdriver, wrench
+						include: pencil, ruler, hammer, cutters, saw, hand_drill, screwdriver, wrench, stapler, towel, tongs, pick, crowbar, knife
+					}
 				}
 			]
 		}
@@ -135,7 +179,7 @@
 			flags: none
 			tags: none
 			// Damage type used for discarding leftover resources.
-			discard_damage_type: none
+			discard_damage_type: sledgehammer
 			
 			options:
 			[
@@ -151,6 +195,7 @@
 							type: resource
 							material: steel.rod
 							amount: 12.000
+							snapping: 0.500
 							loss: 0.184
 							group: 0
 							flags: prerequisite
@@ -159,15 +204,17 @@
 							type: resource
 							material: machine_parts
 							amount: 35.000
+							snapping: 1.000
 							loss: 0.529
 							group: 0
 							flags: prerequisite
 						}
 						{
 							type: work
-							work: sawing.metal
+							work: metal.forming
 							amount: 820.000
 							difficulty: 12
+							snapping: 25.000
 							ratio: 0.118
 							group: 0
 							flags: conditional
@@ -177,11 +224,38 @@
 							work: assembling
 							amount: 650.000
 							difficulty: 8
+							snapping: 25.000
 							ratio: 0.173
-							group: 0
-							flags: conditional
+							group: 1
+							flags: simultaneous, conditional
+						}
+						{
+							type: work
+							work: calibration
+							amount: 400.000
+							difficulty: 11
+							snapping: 25.000
+							ratio: 0.173
+							group: 1
+							flags: simultaneous, conditional
 						}
 					]
+					
+					filter_tools:
+					{
+						require: ruler, hammer, screwdriver, wrench
+						include: pencil, paper, ruler, hammer, cutters, saw, hand_drill, screwdriver, wrench, pliers, tweezers, magnifying_glass, syringe, stapler, file, chisel, towel, tongs, pick, crowbar, knife
+					}
+					filter_infrastructure:
+					{
+						require: surface, hard_surface
+						include: anvil, table, chair, vise, rack, dies, workbench
+					}
+					filter_environment:
+					{
+						include: workshop, office, stationary, clean, fancy, cozy, safe, illuminated, quiet, dry
+						exclude: scary
+					}
 				}
 			]
 		}
@@ -194,12 +268,12 @@
 			prefab: helichopper.00
 			amount: 1.000
 			group: 0
-			flags: primary
+			flags: primary, compact
 		}
 	]
 	
 	type: workshop
-	flags: no_amount_multiplier, blueprintable, debug, disabled, wip, needs_review
+	flags: no_amount_multiplier, blueprintable, item, manufacturing, wip
 	tags: advanced, large, vehicle, machinery, assembling, metalworking, engineering
 	hints: none
 	connotations: none
@@ -211,7 +285,7 @@
 		texture: helichopper.00.bg
 	}
 	
-	color_frame: "0xffaeb59a"
+	color_frame: "0xff19e2b1"
 	color_button: "0xff9dd80f"
 	rank: 2500.000
 	
@@ -219,5 +293,5 @@
 	max: 1
 	step: 1
 	
-	version: 0
+	version: 1
 }

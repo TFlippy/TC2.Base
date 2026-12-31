@@ -1,0 +1,522 @@
+$name: "Helichopper"
+$desc:
+	'''
+	Lightweight rotorcraft capable of high-speed flight. 
+	However, it's rather fragile and needs careful handling.
+	'''
+$tags: []
+
+body:
+{
+	inventory_weight_multiplier: 0.750
+	fall_damage_multiplier: 1.950
+	damping: 0.978
+	// type: static
+
+	@shape.polygon:
+	{
+		points: 
+		[
+			[-0.125, 0.000]
+			[1.125, -1.750]
+			[3.125, 1.625]
+			[0.750, 1.500]
+		]
+		mass: 210.000
+		radius: 0.250
+		friction: 0.250
+		elasticity: 0.850
+		rigidity_static: 1.000
+		rigidity_dynamic: 1.000
+		material: metal_frame
+		layer: entity, solid, vehicle
+		mask: world
+		exclude: tree, attached
+
+		miss_chance: 0.320
+	}
+
+	@shape.line:
+	{
+		a: [-2.750, 0.000]
+		b: [2.750, 1.000]
+		mass: 45.000
+		radius: 0.610
+		friction: 0.850
+		elasticity: 0.650
+		rigidity_static: 1.000
+		rigidity_dynamic: 1.000
+		material: metal_pole
+		layer: entity, solid, vehicle
+		mask: world
+		exclude: tree, attached
+
+		miss_chance: 0.514
+	}
+}
+
+health:
+{
+	max: 19000.000
+}
+
+armor:
+{
+	toughness: 800.000
+	protection: 0.750
+	coverage: 0.765
+	
+	knockback_modifier: 1.300
+	pain_modifier: 0.000
+
+	material_type: metal
+	flags: no_damage_type_conversion
+}
+
+animated.renderer:
+{
+	sprite:
+	{
+		texture: "helichopper.00.fg"
+		mask: "helichopper.00.fg.mask"
+		size: [64, 40]
+	}
+	offset: [0.000, 0.000]
+	z: 200.000
+	flags: has_damage
+}
+
+damage.effects:
+{
+	frame_count: 7
+}
+
+control:
+{
+	@net.synchronized:
+	{
+		interval: 0.080
+	}
+}
+
+transform:
+{
+
+}
+
+vehicle:
+{
+	@animated.renderer:
+	{
+		sprite:
+		{
+			texture: "helichopper.00.bg"
+			size: [64, 40]
+		}
+		offset: [0.000, 0.000]
+		z: 50.000
+		flags: has_damage
+	}
+}
+
+holdable:
+{
+	force_multiplier: 3.500
+	torque_multiplier: 3.500
+	stress_multiplier: 0.100
+	radius: 0.000
+	flags: disable_parent_facing, disable_control
+}
+
+faction:
+{
+
+}
+
+faction.colorable:
+{
+	intensity_a: 0.600
+	intensity_b: 0.500
+}
+
+helichopper:
+{
+
+}
+
+claimable:
+{
+	flags: none
+}
+
+analog.relay:
+{
+	@sound.emitter:
+	{
+		
+	}
+}
+
+// analog.controller:
+// {
+// 	signals_cached: [0.000, 0.000, 0.000, 0.000]
+// 	binds:
+// 	[
+// 		{
+// 			keys_positive: moveup
+// 			keys_negative: movedown
+// 			freq: 0.000
+// 			gain: 1.000
+// 			ramp: 0.500
+// 			decay: 0.500
+// 			blend: 0.000
+// 		}
+// 		{
+// 			keys_positive: none
+// 			keys_negative: none
+// 			freq: 0.000
+// 			gain: 1.000
+// 			ramp: 0.000
+// 			decay: 0.000
+// 			blend: 0.000
+// 		}
+// 		{
+// 			keys_positive: none
+// 			keys_negative: none
+// 			freq: 0.000
+// 			gain: 1.000
+// 			ramp: 0.000
+// 			decay: 0.000
+// 			blend: 0.000
+// 		}
+// 		{
+// 			keys_positive: none
+// 			keys_negative: none
+// 			freq: 0.000
+// 			gain: 1.000
+// 			ramp: 0.000
+// 			decay: 0.000
+// 			blend: 0.000
+// 		}
+// 	]
+// 	flags: none
+// }
+
+// norotate:
+// {
+// 	rotation: 0.000
+// 	bias: 0.300
+// 	speed: 3.000
+// 	multiplier: 3.000
+// 	mass_multiplier: 7.000
+// 	flags: none
+// }
+
+// vibrate:
+// {
+// 	frequency: 50.000
+// 	modifier: 1.000
+// 	rotation_mult: 0.045
+// 	position_mult: [0.040, 0.060]
+// }
+
+storage:
+{
+	@inventory8:
+	{
+		type: vehicle
+		flags: standalone, no_auto_pickup, faction, vertical
+		stack_size_multiplier: 1.000
+		
+		filter:
+		{
+			exclude: gas
+		}
+		offset: [0.375, 0.375]
+	}
+}
+
+interactable:
+{
+	priority: 2.000
+	window_size: [384.000, 320.000]
+	window_size_misc: [96.000, 0.000]
+}
+
++slot.cab|instance:
+{
+	joint.base:
+	{
+		offset_a: [2.250, 0.750]
+		max_force: 10000000.000
+		max_torque: 2000000.000
+		z: -5.000
+		material_type: metal
+		flags: no_wrap, attachment, allow_dragging, control_read, force_facing, use_proxy_body
+	}
+
+	joint.pivot:
+	{
+		error_bias: 0.0001
+		max_bias: 50.000
+	}
+
+	joint.gear:
+	{
+		error_bias: 0.00001
+		max_bias: 10.000
+		min: 0.000
+		max: 0.000
+	}
+
+	attachment.slot:
+	{
+		name: "Cabin Mount"
+		identifier: "cabin"
+
+		flags: keyboard_read, mouse_read
+		flags_editable: locked, disabled, offset
+
+		rank: 1.000
+		gui_size: [144.000, 128.000]
+		offset_bounds: [-0.500, -0.500, 0.500, 0.500]
+	}
+}
+
++slot.tail|instance:
+{
+	joint.base:
+	{
+		offset_a: [-2.875, 0.000]
+		max_force: 10000000.000
+		max_torque: 2000000.000
+		flags: control_write, no_wrap, force_facing, attachment
+		z: -200.000
+		material_type: metal
+	}
+
+	joint.pivot:
+	{
+		error_bias: 0.0001
+		max_bias: 100.000
+	}
+
+	joint.gear:
+	{
+		step: 1000.000
+		error_bias: 0.150
+		max_bias: 100.000
+		min: 0.000
+		max: 0.000
+	}
+
+	attachment.slot:
+	{
+		name: "Rotor (Tail)"
+		identifier: "rotor.side"
+
+		flags: keyboard_write, mouse_write
+		flags_editable: locked, disabled, keyboard_write, mouse_write
+
+		gui_size: [96.000, 96.000]
+	}
+}
+
++slot.top|instance:
+{
+	joint.base:
+	{
+		offset_a: [1.125, -2.000]
+		max_force: 10000000.000
+		max_torque: 2000000.000
+		flags: no_aiming, attachment, control_write, force_facing
+		z: 0.000
+		material_type: metal
+	}
+
+	joint.pivot:
+	{
+		error_bias: 0.0001
+		max_bias: 100.000
+	}
+
+	joint.gear:
+	{
+		rotation: 0.000
+		ratio: 1.000
+		min: 0.000
+		max: 0.000
+		step: 100.000
+		error_bias: 0.001
+		max_bias: 10.000
+		max_bias_bounce: 2.000
+		max_torque: 0.000
+		bounce: 1.000
+		j_mult_a: 1.000
+		j_mult_b: 1.000
+		modifier: 1.000
+		stress_mult: 1.000
+	}
+
+	attachment.slot:
+	{
+		name: "Rotor (Top)"
+		identifier: "rotor.top"
+
+		flags: keyboard_write, mouse_write
+		flags_editable: locked, disabled, hold, invert, keyboard_write, mouse_write, offset, rotation
+
+		gui_size: [96.000, 96.000]
+	}
+}
+
+// +slot_tool|instance:
+// {
+// 	joint.base:
+// 	{
+// 		offset_a: [0.000, 0.375]
+// 		max_force: 850000.000
+// 		max_torque: 150000.000
+// 		max_stress: 3.000
+// 		stress_threshold: 1.500
+// 		flags: control_write, force_facing
+// 		z: 50.000
+// 		material_type: metal
+// 	}
+
+// 	joint.pivot:
+// 	{
+// 		error_bias: 0.01
+// 		max_bias: 10.000
+// 	}
+
+// 	joint.gear:
+// 	{
+// 		error_bias: 0.001
+// 		max_bias: 5.000
+// 		min: -3.141
+// 		max: 3.141
+// 		stress_mult: 0.500
+// 	}
+
+// 	attachment.slot:
+// 	{
+// 		name: "Mount (Back)"
+// 		identifier: "back"
+
+// 		flags: keyboard_write, mouse_write
+// 		flags_editable: locked, disabled, hold, invert, cycle, keyboard_write, mouse_write, offset, rotation
+
+// 		rank: 10.000
+// 		gui_size: [224.000, 64.000]
+// 		offset_bounds: [0.000, -0.750, 0.000, 0.500]
+// 	}
+// }
+
++slot.wheel.0|instance:
+{
+	wheel.slot:
+	{
+
+	}
+
+	attachment.slot:
+	{
+		name: "Wheel (Front)"
+		identifier: "wheel.0"
+		flags_editable: locked, offset
+	}
+
+	joint.base:
+	{
+		offset_a: [3.000, 1.875]
+		flags: no_sync
+		z: -109.000
+		material_type: metal
+	}
+
+	joint.wheel:
+	{
+		error_bias: 0.010
+		max_bias: 5.000
+		groove_force: 800000.000
+		spring_force: 4000.000
+		length: 1.500
+		rest_length: 1.250
+		stiffness: 50000.000
+		damping: 600.000
+		stress_mult: 0.000
+	}
+}
+
++slot.wheel.1|instance:
+{
+	wheel.slot:
+	{
+		
+	}
+
+	attachment.slot:
+	{
+		name: "Wheel (Rear, A)"
+		identifier: "wheel.1"
+		flags_editable: locked, offset
+	}
+
+	joint.base:
+	{
+		offset_a: [0.375, 2.000]
+		flags: no_sync
+		z: 109.000
+		material_type: metal
+	}
+
+	joint.wheel:
+	{
+		error_bias: 0.010
+		max_bias: 5.000
+		groove_force: 800000.000
+		spring_force: 1000.000
+		length: 1.600
+		rest_length: 1.350
+		stiffness: 40000.000
+		damping: 800.000
+		stress_mult: 0.000
+	}
+}
+
++slot.wheel.2|instance:
+{
+	wheel.slot:
+	{
+
+	}
+
+	attachment.slot:
+	{
+		name: "Wheel (Rear, B)"
+		identifier: "wheel.2"
+		flags_editable: locked, offset
+	}
+
+	joint.base:
+	{
+		offset_a: [0.875, 2.000]
+		flags: no_sync
+		z: -110.000
+		material_type: metal
+	}
+
+	joint.wheel:
+	{
+		error_bias: 0.010
+		max_bias: 5.000
+		groove_force: 800000.000
+		spring_force: 1000.000
+		length: 1.600
+		rest_length: 1.350
+		stiffness: 40000.000
+		damping: 800.000
+		stress_mult: 0.000
+	}
+}
