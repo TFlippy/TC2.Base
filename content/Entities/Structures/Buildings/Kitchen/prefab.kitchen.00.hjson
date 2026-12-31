@@ -148,8 +148,8 @@ crafter:
 {
 	flags: no_gui
 	
-	temperature_max: 959.000
-	pressure_max: 3.000
+	temperature_max: 1159.000
+	pressure_max: 10.000
 	
 	spawn_offset: [1.000, -0.375]
 
@@ -252,14 +252,14 @@ air.container:
 
 burner:
 {
-	flags: show_misc
+	flags: show_misc, faction
 	type: solid
-	area_fuel: 0.100
+	area_fuel: 0.150
 	area_aux: 0.0032
-	fuel_amount_mult: 0.010
-	temperature_max: 959.000
-	pressure_max: 3.000
-	insulation: 0.420
+	fuel_amount_mult: 0.040
+	pressure_max: 10.000
+	temperature_max: 1159.000
+	insulation: 0.350
 
 	@inventory1:
 	{
@@ -322,6 +322,46 @@ shipment:
 	layout: square
 	flags: keep_items, allow_deposit, use_misc, no_empty_deposit, crafting, no_body_mass, faction
 	color: "0xfff0c63e"
+}
+
+heat:
+{
+	temperature_medium: 600.000
+	temperature_high: 1250.000
+	temperature_ignite: 985.000
+	temperature_operating: 800.000
+	temperature_breakdown: 3143.000
+	cool_rate: 10.000
+	heat_capacity_extra: 100.000
+	heat_capacity_mult: 2.000
+	heat_damage_mult: 0.400
+	smoke_size_mult: 0.700
+	smoke_speed_mult: 0.010
+	smoke_rise_mult: 0.100
+	flags: exclude_body_mass
+	fire_flags: none
+	offset: [-0.875, -0.250]
+	smoke_offset: [-0.875, -0.250]
+	size: [0.875, 0.500]
+
+	@light:
+	{
+		offset: [-0.875, -0.125]
+		scale: [28.000, 26.000]
+		intensity: 1.000
+		texture: light.circle.03
+	}
+		
+	@sound.emitter:
+	{
+		flags: start_muted
+		file: mount.turn.loop.02
+		volume: 1.100
+		pitch: 1.100
+		size_max_modifier: 0.850
+		priority: 0.550
+		offset: [-0.625, -0.125]
+	}
 }
 
 // heat:

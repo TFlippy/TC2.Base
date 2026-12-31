@@ -78,14 +78,7 @@ faction:
 
 claimable:
 {
-	// flags: no_menu
-	// requirements:
-	// [
-	// 	{
-	// 		type: money
-	// 		amount: 749.990
-	// 	}
-	// ]
+	flags: no_menu, enable_wololo
 }
 
 // mine:

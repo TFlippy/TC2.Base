@@ -201,8 +201,11 @@
 
 					case Type.Control:
 					{
-						data.flags.ToggleFlag(Flags.Control_Auto);
-						sync = true;
+						if (false)
+						{
+							data.flags.ToggleFlag(Flags.Control_Auto);
+							sync = true;
+						}
 					}
 					break;
 				}

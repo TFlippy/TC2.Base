@@ -189,10 +189,10 @@ stockpile:
 	capacity_shipments: 9
 }
 
-address:
-{
+// address:
+// {
 	
-}
+// }
 
 // market:
 // {
@@ -228,6 +228,7 @@ address:
 zeppelin:
 {
 	unused_00: 2.000
+	unused_01: 1.000
 	
 	flags: control_auto
 	combat_flags: point_defense, close_range
@@ -243,9 +244,11 @@ zeppelin:
 	speed_skyhook_crane: 4.000
 	offset_skyhook_crane_a: [-12.000, 16.000]
 	offset_skyhook_crane_b: [18.000, 16.000]
-
 	
-
+	h_soundmix_arrive: zeppelin.arrive.00
+	h_soundmix_depart: zeppelin.depart.00
+	h_soundmix_skyhook: zeppelin.skyhook.00
+	h_soundmix_airstrike: zeppelin.airstrike.00
 
 	// @sound.emitter:
 	// {
@@ -269,7 +272,7 @@ zeppelin:
 		pitch: 0.400
 		offset: [23.500, 21.125]
 		size: 20.000
-		size_max_modifier: 2.000
+		size_max_modifier: 1.800
 		spread: 100.000
 		doppler: 1.500
 		priority: 0.900
@@ -418,10 +421,6 @@ storage:
 			{
 				material: ammo.mg.ap
 				quantity: 400.000
-			}
-			{
-				material: ammo.hw.kinetic
-				quantity: 20.000
 			}
 			{
 				material: ammo.ac.hv

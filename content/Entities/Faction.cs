@@ -4,6 +4,28 @@ namespace TC2.Base.Components
 	// TODO: refactor this - just moved it from engine code, uses some pretty old stuff
 	public static partial class FactionExt
 	{
+		[ISystem.Event<ICharacter.RefreshEvent>(ISystem.Mode.Single, ISystem.Scope.Global | ISystem.Scope.Region, ISystem.Flags.Instanced)]
+		public static void OnCharacterRefreshEvent_Faction(ISystem.Info.Common info, Entity ent_faction,
+		[Source.Owned] ref ICharacter.RefreshEvent ev, [Source.Owned] ref Faction.Data faction, 
+		[Source.Owned, Optional(true)] ref Company.Data company)
+		{
+			if (faction.flags.HasAny(Faction.Data.Flags.Use_Asset))
+			{
+				faction.id = ev.data.faction;
+#if SERVER
+				faction.Modified(ent_faction, sync: true);
+#endif
+			}
+
+			if (company.IsNotNull())
+			{
+				company.h_company = ev.data.h_company;
+#if SERVER
+				company.Modified(ent_faction, sync: true);
+#endif
+			}
+		}
+
 #if CLIENT
 		public partial struct FactionHUD: IGUICommand
 		{
