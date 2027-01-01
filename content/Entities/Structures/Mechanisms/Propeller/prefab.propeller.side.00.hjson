@@ -69,8 +69,7 @@ holdable:
 
 attachment:
 {
-	offset: [0.000, 0.000]
-	radius: 0.000
+	tags: medium, propulsion, device, rotary, propeller
 	flags: disable_parent_facing
 }
 

@@ -367,6 +367,11 @@ interactable:
 	{
 		flags: keyboard_write, mouse_write
 		flags_editable: locked, disabled, hold, invert, cycle, keyboard_read, keyboard_write, mouse_read, mouse_write
+		tags_filter:
+		{
+			include: medium, large, propulsion, rotary
+			exclude: huge, platform
+		}
 		
 		rank: 11.000
 		

@@ -57,7 +57,7 @@ body:
 
 health:
 {
-	max: 22000.000
+	max: 27000.000
 }
 
 armor:
@@ -248,11 +248,13 @@ interactable:
 	joint.base:
 	{
 		offset_a: [2.250, 0.750]
-		max_force: 10000000.000
-		max_torque: 2000000.000
 		z: -5.000
+		max_force: 2000000.000
+		max_torque: 2000000.000
+		
 		material_type: metal
-		flags: no_wrap, attachment, allow_dragging, control_read, force_facing, use_proxy_body
+		
+		flags: no_wrap, attachment, allow_dragging, control_read, facing_reset_pos, force_facing, no_attached_collide
 	}
 
 	joint.pivot:
@@ -280,6 +282,13 @@ interactable:
 		rank: 1.000
 		gui_size: [144.000, 128.000]
 		offset_bounds: [-0.500, -0.500, 0.500, 0.500]
+
+		tags_filter:
+		{
+			require: fixed
+			include: medium, large, turret, cabin, mount
+			exclude: none
+		}
 	}
 }
 
@@ -312,13 +321,17 @@ interactable:
 
 	attachment.slot:
 	{
-		name: "Rotor (Tail)"
-		identifier: "rotor.side"
-
 		flags: keyboard_write, mouse_write
 		flags_editable: locked, disabled, keyboard_write, mouse_write
-
-		gui_size: [96.000, 96.000]
+		tags_filter:
+		{
+			require: rotary
+			include: tiny, small, medium, propulsion, propeller
+			exclude: platform
+		}
+		
+		identifier: "rotor.side"
+		name: "Rotor (Tail)"
 	}
 }
 
@@ -360,13 +373,17 @@ interactable:
 
 	attachment.slot:
 	{
-		name: "Rotor (Top)"
-		identifier: "rotor.top"
-
 		flags: keyboard_write, mouse_write
 		flags_editable: locked, disabled, hold, invert, keyboard_write, mouse_write, offset, rotation
-
-		gui_size: [96.000, 96.000]
+		tags_filter:
+		{
+			require: propulsion
+			include: medium, large, huge, propulsion, long, propeller
+			exclude: wheel, platform, box
+		}
+		
+		identifier: "rotor.top"
+		name: "Rotor (Top)"
 	}
 }
 
@@ -425,6 +442,12 @@ interactable:
 		name: "Wheel (Front)"
 		identifier: "wheel.0"
 		flags_editable: locked, offset
+
+		tags_filter:
+		{
+			include: small, medium, large, wheel
+			exclude: platform, box, fixed, long, gun
+		}
 	}
 
 	joint.base:
@@ -461,6 +484,12 @@ interactable:
 		name: "Wheel (Rear, A)"
 		identifier: "wheel.1"
 		flags_editable: locked, offset
+
+		tags_filter:
+		{
+			include: small, medium, large
+			exclude: platform, box, fixed, long, gun
+		}
 	}
 
 	joint.base:
@@ -497,6 +526,12 @@ interactable:
 		name: "Wheel (Rear, B)"
 		identifier: "wheel.2"
 		flags_editable: locked, offset
+
+		tags_filter:
+		{
+			include: small, medium, large
+			exclude: platform, box, fixed, long, gun
+		}
 	}
 
 	joint.base:

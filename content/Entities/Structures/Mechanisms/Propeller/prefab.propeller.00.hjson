@@ -73,8 +73,7 @@ holdable:
 
 attachment:
 {
-	offset: [0.000, 0.000]
-	radius: 0.000
+	tags: large, propulsion, device, fixed, long, propeller
 	flags: disable_parent_facing
 }
 

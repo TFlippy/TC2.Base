@@ -156,7 +156,7 @@
 			propeller_state.current_atmospheric_modifier = (pressure.m_value - (altitude * altitude_penalty) + (transform.position.Y * 0.0015f)).Clamp01().Pow2();
 		}
 
-		[ISystem.Update.A(ISystem.Mode.Single, ISystem.Scope.Region)]
+		[ISystem.Update.A(ISystem.Mode.Single, ISystem.Scope.Region), HasTag("wrecked", false, Source.Modifier.Parent)]
 		public static void OnUpdate(ISystem.Info info, ref Region.Data region, Entity entity, ref XorRandom random,
 		[Source.Owned] ref Transform.Data transform, [Source.Owned] in Control.Data control, [Source.Owned] ref Body.Data body,
 		[Source.Owned] ref Propeller.Data propeller, [Source.Owned] ref Propeller.State propeller_state,
