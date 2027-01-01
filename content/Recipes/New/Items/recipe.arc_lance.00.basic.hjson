@@ -1,5 +1,5 @@
 ﻿{
-	$version: "0.1.77.0"
+	$version: "0.1.78.1"
 	name: "Arc Lance"
 	tips: []
 	
@@ -30,9 +30,9 @@
 						{
 							type: resource
 							material: smirglum.plate
-							amount: 0.334211
-							snapping: 1.000
-							loss: 0.431
+							amount: 0.384211
+							snapping: 0.500
+							loss: 0.400
 							group: 0
 							flags: prerequisite
 						}
@@ -115,7 +115,7 @@
 						{
 							type: resource
 							material: pellet.electricity
-							amount: 2.000
+							amount: 1.000
 							snapping: 0.500
 							group: 0
 							flags: prerequisite
@@ -176,9 +176,9 @@
 						{
 							type: resource
 							material: timber.maple
-							amount: 0.224235
-							snapping: 0.500
-							loss: 0.282
+							amount: 0.3435
+							snapping: 0.100
+							loss: 0.100
 							group: 0
 							flags: prerequisite
 						}
@@ -187,7 +187,7 @@
 							material: steel.frames
 							amount: 0.200
 							snapping: 0.100
-							loss: 0.333
+							loss: 0.300
 							group: 0
 							flags: prerequisite
 						}
@@ -234,8 +234,8 @@
 						{
 							type: resource
 							material: glue
-							amount: 7.360
-							snapping: 0.500
+							amount: 4.360
+							snapping: 0.100
 							falloff: 0.950
 							group: 0
 							flags: prerequisite
@@ -295,7 +295,7 @@
 		size: [40, 8]
 	}
 	
-	color_frame: "0xffaeb59a"
+	color_frame: "0xff19e2b1"
 	color_button: "0xff9dd80f"
 	rank: 0.000
 	frame_size: [80.000, 48.000]
