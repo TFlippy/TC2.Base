@@ -7,8 +7,8 @@ $tags: []
 
 body:
 {
-	inventory_weight_multiplier: 0.650
-	fall_damage_multiplier: 1.150
+	inventory_weight_multiplier: 0.850
+	fall_damage_multiplier: 1.250
 
 	@shape.polygon:
 	{

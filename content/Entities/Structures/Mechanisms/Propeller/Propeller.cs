@@ -15,12 +15,12 @@
 
 			public float speed_step = 1.00f;
 			public float speed_max = 20.00f;
-			public float animation_modifier = 1.00f;
-
 			public float max_tilt = 0.200f;
+			public float unused_00;
 
+			public float animation_modifier = 1.00f;
 			public float force_modifier = 100.00f;
-
+			public uint unused_02;
 			public Propeller.Data.Flags flags;
 		}
 
@@ -33,10 +33,15 @@
 				None = 0u,
 			}
 
-			public float target_speed;
-			public float current_speed;
-
+			[Asset.Ignore] public float target_speed;
+			[Asset.Ignore] public float current_speed;
+			public float unused_00;
 			public Propeller.State.Flags flags;
+
+			[Net.Ignore, Save.Ignore, Asset.Ignore] public uint unused_01;
+			[Net.Ignore, Save.Ignore, Asset.Ignore] public uint unused_02;
+			[Net.Ignore, Save.Ignore, Asset.Ignore] public float current_altitude;
+			[Net.Ignore, Save.Ignore, Asset.Ignore] public float current_atmospheric_modifier;
 		}
 
 		[ISystem.EarlyUpdate(ISystem.Mode.Single, ISystem.Scope.Region)]
@@ -60,14 +65,14 @@
 		}
 
 #if CLIENT
-		[ISystem.Update.A(ISystem.Mode.Single, ISystem.Scope.Region)]
-		public static void OnUpdateEffects(ISystem.Info info, ref Region.Data region, Entity entity, ref XorRandom random,
+		[ISystem.Update.A(ISystem.Mode.Single, ISystem.Scope.Region, flags: ISystem.Flags.Instanced)]
+		public static void OnUpdateEffects(ISystem.Info info, ref Region.Data region, ref XorRandom random,
 		[Source.Owned] ref Transform.Data transform,
 		[Source.Owned] ref Propeller.Data propeller, [Source.Owned] ref Propeller.State propeller_state,
 		[Source.Owned, Optional(true)] ref Vibrate.Data vibrate,
 		[Source.Owned, Optional(true)] ref Animated.Renderer.Data renderer,
-		[Source.Owned, Pair.Component<Propeller.Data>, Optional(true)] ref Sound.Emitter sound_emitter,
-		[Source.Parent, Optional(true)] ref Attachment.Slot attachment_slot)
+		[Source.Owned, Pair.Component<Propeller.Data>, Optional(true)] ref Sound.Emitter sound_emitter)
+		//[Source.Parent, Optional(true)] ref Attachment.Slot attachment_slot)
 		{
 			var dt = info.DeltaTime;
 			var t = Maths.Normalize01(propeller_state.current_speed, propeller.speed_max);
@@ -95,7 +100,7 @@
 			{
 				if (renderer.IsNotNull())
 				{
-					renderer.sprite.fps = MathF.Ceiling(t_sqrt * propeller.animation_modifier);
+					renderer.sprite.fps = Maths.Ceil(t_sqrt * propeller.animation_modifier);
 
 					//renderer.sprite.fps = 0.00f;
 					//if ((region.GetCurrentTick() % ((ulong)Maths.Lerp01(50, 1, t_sqrt * propeller.animation_modifiers))) == 0)
@@ -108,7 +113,7 @@
 				{
 					var particle_size = 0.80f;
 					var alpha = 0.50f;
-					var dir = transform.GetInterpolatedDirection() * MathF.Sin(info.WorldTime * 40.00f);
+					var dir = transform.GetInterpolatedDirection() * Maths.Sin(info.WorldTime * 40.00f);
 					dir += new Vector2(0.00f, random.NextFloatRange(0.10f, 0.80f));
 
 					var len = 1.00f;
@@ -117,7 +122,7 @@
 					{
 						texture = Levitator.texture_smoke,
 						lifetime = random.NextFloatRange(0.50f, 1.00f) * particle_size,
-						pos = transform.LocalToWorldInterpolated(new Vector2(MathF.Sin(info.WorldTime * 40.00f) * 4, 0.20f)),
+						pos = transform.LocalToWorldInterpolated(new Vector2(Maths.Sin(info.WorldTime * 40.00f) * 4, 0.20f)),
 						vel = dir.RotateByRad(random.NextFloatRange(-0.10f, 0.10f)) * random.NextFloatRange(0.10f, 1.00f) * Maths.Max(len, 10.00f) * 3.00f,
 						force = new Vector2(0.00f, -0.10f) + dir.RotateByRad(random.NextFloatRange(-1.00f, 1.00f)) * random.NextFloatRange(0.90f, 1.00f) * Maths.Max(len, 1.00f),
 						fps = random.NextByteRange(3, 5),
@@ -137,6 +142,19 @@
 			}
 		}
 #endif
+
+		[ISystem.EarlyUpdate(ISystem.Mode.Single, ISystem.Scope.Region)]
+		public static void OnUpdate_Altitude(ISystem.Info info, ref Region.Data region, Entity ent_transform, ref XorRandom random,
+		[Source.Owned] ref Transform.Data transform,
+		[Source.Owned] ref Propeller.Data propeller, [Source.Owned] ref Propeller.State propeller_state)
+		{
+			const float altitude_penalty = 0.00070f;
+
+			//region.GetAltitude(transform.position.Y);
+			region.GetAtmosphericInfo(transform.position.Y, out var altitude, out var temperature, out var pressure);
+			propeller_state.current_altitude = altitude;
+			propeller_state.current_atmospheric_modifier = (pressure.m_value - (altitude * altitude_penalty) + (transform.position.Y * 0.0015f)).Clamp01().Pow2();
+		}
 
 		[ISystem.Update.A(ISystem.Mode.Single, ISystem.Scope.Region)]
 		public static void OnUpdate(ISystem.Info info, ref Region.Data region, Entity entity, ref XorRandom random,
@@ -199,8 +217,8 @@
 					{
 						var t = Maths.Normalize01(propeller_state.current_speed, propeller.speed_max);
 
-						var force = new Vector2(0.00f, -t.Pow2() * propeller.force_modifier) * tilt_norm;
-						body.AddForceLocal(force, Vector2.Zero);
+						var force = new Vector2(0.00f, -t.Pow2() * propeller.force_modifier) * tilt_norm * propeller_state.current_atmospheric_modifier;
+						body.AddForceLocal(force, Vector2.Zero); // using AddForceLocal instead of AddForce because the force needs to adjusted by body's rotation
 					}
 				}
 			}
@@ -214,7 +232,7 @@
 			if (attachment_slot.IsNotNull())
 			{
 				// TODO: sync it properly
-				if (region.GetCurrentTick() % 64 == 0)
+				if (info.Tick % 64 == 0)
 				{
 					propeller_state.Sync(entity);
 				}
