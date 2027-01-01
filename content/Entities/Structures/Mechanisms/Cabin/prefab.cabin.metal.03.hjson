@@ -40,7 +40,7 @@ body:
 
 health:
 {
-	max: 55500.000
+	max: 35500.000
 }
 
 damage.effects:
@@ -50,7 +50,7 @@ damage.effects:
 
 armor:
 {
-	toughness: 450.000
+	toughness: 320.000
 	protection: 0.900
 	coverage: 0.655
 	

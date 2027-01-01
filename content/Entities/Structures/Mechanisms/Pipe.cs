@@ -1165,7 +1165,7 @@ namespace TC2.Base.Components
 						vent.color_smoke = color_smoke;
 
 						var flow_rate_abs = vent.flow_rate_old.m_value.Abs();
-						var modifier = MathF.Sqrt(flow_rate_abs * 2.00f) * 0.30f;
+						var modifier = Maths.Sqrt(flow_rate_abs * 2.00f) * 0.30f;
 						if (modifier > 0.02f && color_smoke.IsVisible())
 						{
 							var dir = Maths.RadToDir(transform.LocalToWorldRotation(vent.rotation));

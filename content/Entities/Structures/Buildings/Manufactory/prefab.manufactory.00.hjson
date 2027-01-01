@@ -107,8 +107,9 @@ shop:
 	}
 	
 	tools: pencil, paper, ruler, hammer, cutters, saw, hand_drill, screwdriver, wrench, spanner, pliers, cleaver, tweezers, magnifying_glass, bucket, paintbrush, axe, shovel, syringe, stapler, file, chisel, towel, spatula, tongs, pick, crowbar, knife, sandpaper, needle, pins, scissors, ladle, calculator
-	infrastructure: dishes, bottle, barrel, table, chair, vise, rack, shaping_mould, pulley, bucket, surface, hard_surface, structure, building, workbench
+	infrastructure: dishes, bottle, barrel, table, chair, vise, rack, shaping_mould, pulley, bucket, surface, large_surface, hard_surface, structure, building, workbench
 	environment: workshop, stationary, dirty, cozy, noisy, durable, sturdy, flammable
+	connotations: none
 	
 	flags: embed_gui
 	menu_columns: 6
